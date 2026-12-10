@@ -160,3 +160,13 @@
   .mk-top { position: static; }
   .rp-print { display: none; }
 }
+
+/* Past results with a lecturer share button (mocks page) */
+.mk-past { margin-top: 36px; }
+.mk-past h2 { font: 500 24px var(--serif); margin: 0 0 4px; }
+.mk-past ul { list-style: none; padding: 0; margin: 14px 0 0; display: grid; gap: 10px; }
+.mk-past li { display: grid; grid-template-columns: minmax(140px, 1fr) auto minmax(0, 1.6fr); align-items: center; gap: 12px 18px; margin: 0; }
+.mk-past li > div { display: grid; }
+.mk-share.compact { display: grid; gap: 6px; justify-items: end; }
+.mk-share.compact .mk-share-row { width: 100%; }
+@media (max-width: 700px) { .mk-past li { grid-template-columns: 1fr auto; } .mk-past li .mk-share { grid-column: 1 / -1; justify-items: stretch; } }

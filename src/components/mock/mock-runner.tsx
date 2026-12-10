@@ -398,7 +398,7 @@ function Review({ attemptId }: { attemptId: string }) {
 }
 
 /** Private link to a read-only report a lecturer can open without signing in. */
-export function ShareReport({ attemptId }: { attemptId: string }) {
+export function ShareReport({ attemptId, compact = false }: { attemptId: string; compact?: boolean }) {
   const { user } = useUser();
   const [url, setUrl] = useState('');
   const [busy, setBusy] = useState(false);
@@ -416,11 +416,11 @@ export function ShareReport({ attemptId }: { attemptId: string }) {
   }
   async function copy() { try { await navigator.clipboard.writeText(url); setCopied(true); setTimeout(() => setCopied(false), 2000); } catch { /* the link is still shown to copy by hand */ } }
   return (
-    <section className="mk-card mk-share">
-      <div><h3>Share with your lecturer</h3><p className="muted">A private link to your bands, an AI review, every Listening and Reading question with your answers, and your Writing feedback. Anyone with the link can open it.</p></div>
+    <section className={compact ? 'mk-share compact' : 'mk-card mk-share'}>
+      {!compact && <div><h3>Share with your lecturer</h3><p className="muted">A private link to your bands, an AI review, every Listening and Reading question with your answers, and your Writing feedback. Anyone with the link can open it.</p></div>}
       {url
         ? <div className="mk-share-row"><input readOnly value={url} onFocus={e => e.currentTarget.select()} aria-label="Report link" /><button type="button" className="btn accent small" onClick={copy}>{copied ? 'Copied' : 'Copy link'}</button><a className="btn secondary small" href={url} target="_blank" rel="noreferrer">Open</a></div>
-        : <button type="button" className="btn accent small" onClick={make} disabled={busy}>{busy ? 'Making the report… (up to a minute)' : 'Get the report link'}</button>}
+        : <button type="button" className={compact ? 'btn secondary small' : 'btn accent small'} onClick={make} disabled={busy}>{busy ? 'Making the report… (up to a minute)' : compact ? 'Share with lecturer' : 'Get the report link'}</button>}
       {error && <p role="alert" className="form-error">{error}</p>}
     </section>
   );

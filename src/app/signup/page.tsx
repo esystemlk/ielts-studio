@@ -85,7 +85,7 @@ export default function StudioSignupPage() {
           </div>
           {error && <p role="alert" className="form-error">{error}</p>}
           <button className="btn block" type="submit" disabled={busy}>{busy ? 'Creating your account…' : 'Create account'}</button>
-          <p className="muted" style={{ fontSize: 13, marginTop: 14 }}>By creating an account you agree to the <Link href="/policies">Terms</Link> and <Link href="/policies">Privacy Policy</Link>.</p>
+          <p className="muted" style={{ fontSize: 13, marginTop: 14 }}>By creating an account you agree to the <a href="https://www.smartlabs.lk/policies#terms" target="_blank" rel="noreferrer">Terms</a> and <a href="https://www.smartlabs.lk/policies#privacy" target="_blank" rel="noreferrer">Privacy Policy</a>.</p>
         </form>
         <AuthFooter />
       </main>

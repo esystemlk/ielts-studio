@@ -8,10 +8,11 @@ import { RequireAuth } from '@/components/require-auth';
 import { Wordmark } from '@/components/ui';
 import { ThemeToggle } from '@/components/theme-toggle';
 import { BuyButton } from '@/components/buy-button';
-import { IELTS_MOCKS } from '@/lib/ielts-mock/mocks';
+import { IELTS_MOCKS, getMock } from '@/lib/ielts-mock/mocks';
+import { ShareReport } from '@/components/mock/mock-runner';
 import '@/components/mock/mock.css';
 
-interface Attempt { mockId: string; status: string; overall?: number }
+interface Attempt { id: string; mockId: string; status: string; overall?: number; at: Date | null }
 
 function Mocks() {
   const db = useFirestore();
@@ -25,11 +26,12 @@ function Mocks() {
     user.getIdToken().then(t => fetch('/api/mock/balance', { headers: { authorization: `Bearer ${t}` } }))
       .then(r => r.json()).then(d => { if (live && typeof d.remaining === 'number') setCredits(d); }).catch(() => {});
     getDocs(query(collection(db, 'users', user.uid, 'ielts_mock_attempts'), orderBy('startedAt', 'desc')))
-      .then(s => live && setAttempts(s.docs.map(d => ({ mockId: d.data().mockId, status: d.data().status, overall: d.data().overall }))))
+      .then(s => live && setAttempts(s.docs.map(d => ({ id: d.id, mockId: d.data().mockId, status: d.data().status, overall: d.data().overall ?? d.data().result?.overall, at: d.data().completedAt?.toDate?.() ?? d.data().startedAt?.toDate?.() ?? null }))))
       .catch(() => live && setAttempts([]));
     return () => { live = false; };
   }, [user, db]);
 
+  const finished = (attempts ?? []).filter(a => a.status === 'completed' && typeof a.overall === 'number');
   const done = (id: string) => (attempts ?? []).filter(a => a.mockId === id && a.status === 'completed' && typeof a.overall === 'number');
 
   return (
@@ -70,6 +72,17 @@ function Mocks() {
             );
           })}
         </div>
+        {finished.length > 0 && <section className="mk-past" aria-labelledby="past-h">
+          <h2 id="past-h">Your results</h2>
+          <p className="muted">Share any finished mock with your lecturer: they get a private link with your bands, an AI review, every answer and your Writing feedback.</p>
+          <ul>{finished.map(a => (
+            <li key={a.id} className="mk-card">
+              <div><b>{getMock(a.mockId)?.title ?? 'Mock test'}</b><small className="muted">{a.at ? a.at.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : ''}</small></div>
+              <span className="mk-done">Band <b className="num">{a.overall}</b></span>
+              <ShareReport attemptId={a.id} compact />
+            </li>
+          ))}</ul>
+        </section>}
       </div>
     </div>
   );
