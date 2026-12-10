@@ -6,6 +6,7 @@ import { collection, getDocs, orderBy, query } from 'firebase/firestore';
 import { useFirestore, useUser } from '@/firebase';
 import { RequireAuth } from '@/components/require-auth';
 import { Wordmark } from '@/components/ui';
+import { ThemeToggle } from '@/components/theme-toggle';
 import { BuyButton } from '@/components/buy-button';
 import { IELTS_MOCKS } from '@/lib/ielts-mock/mocks';
 import '@/components/mock/mock.css';
@@ -33,7 +34,7 @@ function Mocks() {
 
   return (
     <div className="mk">
-      <header className="mk-top"><Wordmark /><div className="mk-title"><small>IELTS Studio</small><b>Mock tests</b></div><Link className="btn secondary small" href="/dashboard">Dashboard</Link></header>
+      <header className="mk-top"><Wordmark /><div className="mk-title"><small>IELTS Studio</small><b>Mock tests</b></div><ThemeToggle /><Link className="btn secondary small" href="/dashboard">Dashboard</Link></header>
       <div className="mk-body">
         <section className="mk-hero">
           {/* eslint-disable-next-line @next/next/no-img-element */}

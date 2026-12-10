@@ -6,6 +6,7 @@ import { collection, getDocs, limit, orderBy, query } from 'firebase/firestore';
 import { useFirestore, useUser } from '@/firebase';
 import { RequireAuth } from '@/components/require-auth';
 import { Wordmark } from '@/components/ui';
+import { ThemeToggle } from '@/components/theme-toggle';
 import { SPEAKING_TESTS } from '@/lib/speaking/questions';
 import type { Allowance } from '@/lib/writing/limits';
 import '@/components/mock/mock.css';
@@ -33,7 +34,7 @@ function Speaking() {
   const locked = info?.plan === 'free';
   return (
     <div className="mk">
-      <header className="mk-top"><Wordmark /><div className="mk-title"><small>Practice</small><b>Speaking</b></div><Link className="btn secondary small" href="/dashboard">Dashboard</Link></header>
+      <header className="mk-top"><Wordmark /><div className="mk-title"><small>Practice</small><b>Speaking</b></div><ThemeToggle /><Link className="btn secondary small" href="/dashboard">Dashboard</Link></header>
       <div className="mk-body">
         <section className="wr-intro sp-intro">
           <div>

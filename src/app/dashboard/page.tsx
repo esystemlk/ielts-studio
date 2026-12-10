@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
+import { ThemeToggle } from '@/components/theme-toggle';
 import { useRouter } from 'next/navigation';
 import { signOut } from 'firebase/auth';
 import { collection, doc, getDoc, getDocs, limit, orderBy, query } from 'firebase/firestore';
@@ -77,6 +78,7 @@ function Dashboard() {
           <Link href="/mocks"><span className="nl"><Pic name="mocks" />Mock tests</span><small>${PLAN_PRICES.mock}</small></Link>
           <p>Account</p>
           <Link href="/?plans"><span className="nl"><Pic name="credits" />Plans</span></Link>
+          <ThemeToggle className="nav-button" withLabel />
           <button type="button" className="nav-button" onClick={() => signOut(auth).then(() => router.replace('/login'))}><span className="nl"><Pic name="signout" />Sign out</span></button>
         </nav>
         <div className="me">
@@ -86,7 +88,7 @@ function Dashboard() {
       </aside>
 
       <div>
-        <div className="topbar"><Wordmark badge={false} /><span className="top-right"><Pic name={badge} className="top-badge" alt={`${planLabel[plan]} plan`} /><Link className="btn secondary small" href="/?plans">Plans</Link></span></div>
+        <div className="topbar"><Wordmark badge={false} /><span className="top-right"><ThemeToggle /><Pic name={badge} className="top-badge" alt={`${planLabel[plan]} plan`} /><Link className="btn secondary small" href="/?plans">Plans</Link></span></div>
         <div className="dash-grid">
         <main className="main">
           <section className="greeting" aria-labelledby="hello">

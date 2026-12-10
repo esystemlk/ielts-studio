@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { Headphones, Printer } from 'lucide-react';
 import { Wordmark } from '@/components/ui';
+import { ThemeToggle } from '@/components/theme-toggle';
 import { PaperProvider, QuestionGroup } from '@/components/ielts/exam-paper';
 import { EssayFeedback } from '@/components/mock/mock-runner';
 import type { MockReport, ReportSkill } from '@/lib/mock-share.server';
@@ -43,7 +44,7 @@ export function MockReportView({ r }: { r: MockReport }) {
   return (
     <div className="mk rp">
       <header className="mk-top"><Wordmark /><div className="mk-title"><small>Mock test report</small><b>{r.student}</b></div>
-        <button type="button" className="btn secondary small rp-print" onClick={() => window.print()}><Printer size={15} /> Print</button></header>
+        <ThemeToggle /><button type="button" className="btn secondary small rp-print" onClick={() => window.print()}><Printer size={15} /> Print</button></header>
       <div className="mk-body"><div className="mk-narrow wide mk-result">
         <section className="mk-card mk-overall">
           <p className="label">{r.title}{date ? ` · ${date}` : ''}</p>

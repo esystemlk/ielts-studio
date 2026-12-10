@@ -3,6 +3,7 @@ import './globals.css';
 import './motion.css';
 import { Robot } from '@/components/robot';
 import { SpotlightFx } from '@/components/motion';
+import { THEME_SCRIPT } from '@/components/theme-toggle';
 
 export const metadata: Metadata = {
   title: { default: 'IELTS Studio', template: '%s · IELTS Studio' },
@@ -14,8 +15,9 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
         {/* Fonts load in the browser (no next/font): build-time Google Fonts downloads broke deploys. */}
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />

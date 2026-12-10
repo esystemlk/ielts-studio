@@ -6,6 +6,7 @@ import { collection, getDocs, limit, orderBy, query } from 'firebase/firestore';
 import { useFirestore, useUser } from '@/firebase';
 import { RequireAuth } from '@/components/require-auth';
 import { Wordmark } from '@/components/ui';
+import { ThemeToggle } from '@/components/theme-toggle';
 import { CAMBRIDGE_21_WRITING } from '@/lib/ielts-writing/cambridge-21';
 import type { Allowance } from '@/lib/writing/limits';
 import '@/components/mock/mock.css';
@@ -34,7 +35,7 @@ function Writing() {
   const free = allow?.plan === 'free';
   return (
     <div className="mk">
-      <header className="mk-top"><Wordmark /><div className="mk-title"><small>Practice</small><b>Writing</b></div><Link className="btn secondary small" href="/dashboard">Dashboard</Link></header>
+      <header className="mk-top"><Wordmark /><div className="mk-title"><small>Practice</small><b>Writing</b></div><ThemeToggle /><Link className="btn secondary small" href="/dashboard">Dashboard</Link></header>
       <div className="mk-body">
         <section className="wr-intro">
           <div>

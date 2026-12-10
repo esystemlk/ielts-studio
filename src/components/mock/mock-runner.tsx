@@ -6,6 +6,7 @@ import { useRouter } from 'next/navigation';
 import { doc, getDoc } from 'firebase/firestore';
 import { useFirestore, useUser } from '@/firebase';
 import { Wordmark } from '@/components/ui';
+import { ThemeToggle } from '@/components/theme-toggle';
 import { BuyButton } from '@/components/buy-button';
 import { READING_MINUTES, WRITING_MINUTES, LISTENING_PART_GAP_SECONDS, type IeltsMockDef } from '@/lib/ielts-mock/mocks';
 import type { IeltsMockResult, IeltsMockReview, MockReviewQuestion } from '@/lib/ielts-mock/types';
@@ -168,6 +169,7 @@ export function MockRunner({ mock, listening, reading, writing }: { mock: IeltsM
         <ol className="mk-steps" aria-label="Sections">
           {steps.map(s => <li key={s} className={phase === s ? 'on' : order.indexOf(s) < order.indexOf(phase) ? 'done' : ''} aria-current={phase === s ? 'step' : undefined}>{s[0].toUpperCase() + s.slice(1)}</li>)}
         </ol>
+        <ThemeToggle />
       </header>
       <div className="mk-body">
         {phase === 'intro' && <Intro mock={mock} onStart={start} starting={starting} error={error} needCredits={needCredits} />}

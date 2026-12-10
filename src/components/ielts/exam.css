@@ -243,3 +243,7 @@
   .exam-nav-label small { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .paper-slot.is-ready > button { animation: none; } }
+
+/* Dark theme: deeper right/wrong washes so marked answers stay readable. */
+:root[data-theme="dark"] .exam { --e-right: #3ecf8e; --e-right-wash: #10261c; --e-wrong: #ff6a70; --e-wrong-wash: #2b1213; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .exam { --e-right: #3ecf8e; --e-right-wash: #10261c; --e-wrong: #ff6a70; --e-wrong-wash: #2b1213; } }
