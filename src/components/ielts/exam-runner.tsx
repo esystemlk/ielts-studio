@@ -238,7 +238,7 @@ export function ExamRunner(props: Props) {
 
     {ai && <aside className="exam-ai" role="dialog" aria-label={`AI feedback for question ${ai.q}`}>
       <header><span><Sparkles size={16} /> AI feedback · Question {ai.q}</span><button type="button" onClick={() => setAi(null)} aria-label="Close"><X size={18} /></button></header>
-      {results?.[ai.q] && <p className="exam-ai-answers"><span>Your answer: <b>{results[ai.q].answer || 'blank'}</b></span><span>Correct: <b>{results[ai.q].accepted.join(' / ')}</b></span></p>}
+      {results?.[ai.q] && <p className="exam-ai-answers"><span>Your answer: <b>{results[ai.q].answer || 'blank'}</b></span><span>Correct: <b>{results[ai.q].accepted.join(' or ')}</b></span></p>}
       {ai.loading && <p className="exam-ai-loading">Thinking about this question…</p>}
       {ai.text && <p className="exam-ai-text">{ai.text}</p>}
       {ai.error && <p className="exam-error">{ai.error}</p>}

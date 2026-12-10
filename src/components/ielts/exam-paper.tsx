@@ -59,7 +59,7 @@ function Key({ q }: { q: number }) {
   if (!r) return null;
   return <>{r.correct
     ? <span className="paper-key is-right" aria-label="Correct"><Check size={14} /></span>
-    : <span className="paper-key is-wrong"><X size={14} /> {r.accepted.join(' / ')}</span>}<Why q={q} /></>;
+    : <span className="paper-key is-wrong"><X size={14} /> {r.accepted.join(' or ')}</span>}<Why q={q} /></>;
 }
 
 function Gap({ q }: { q: number }) {
@@ -138,7 +138,7 @@ function Choice({ c }: { c: ChoiceData }) {
           <b>{o.l}</b><span>{o.t || o.v}</span></button>;
       })}
     </div>
-    {results.length > 0 && <p className={`paper-choice-result ${results.every(r => r.correct) ? 'is-right' : ''}`}>{results.every(r => r.correct) ? <><Check size={14} /> Correct</> : <><X size={14} /> Answer: {c.multi ? [...new Set(results.flatMap(r => r.accepted))].join(', ') : results[0].accepted.join(' / ')}</>}{c.q.map(q => <Why key={q} q={q} />)}</p>}
+    {results.length > 0 && <p className={`paper-choice-result ${results.every(r => r.correct) ? 'is-right' : ''}`}>{results.every(r => r.correct) ? <><Check size={14} /> Correct</> : <><X size={14} /> Answer: {c.multi ? [...new Set(results.flatMap(r => r.accepted))].join(', ') : results[0].accepted.join(' or ')}</>}{c.q.map(q => <Why key={q} q={q} />)}</p>}
   </div>;
 }
 
@@ -149,7 +149,7 @@ function Match({ m }: { m: MatchData }) {
     <tbody>{m.rows.map(r => {
       const res = p.results?.[r.q];
       return <tr key={r.q} id={`q-${r.q}`} className={`${p.current === r.q ? 'is-current' : ''} ${state(p, r.q)}`}>
-        <th scope="row"><span className="paper-num">{r.q}</span> <Nodes nodes={r.text} />{res && !res.correct && <span className="paper-key is-wrong"><X size={14} /> {res.accepted.join(' / ')}</span>}<Why q={r.q} /></th>
+        <th scope="row"><span className="paper-num">{r.q}</span> <Nodes nodes={r.text} />{res && !res.correct && <span className="paper-key is-wrong"><X size={14} /> {res.accepted.join(' or ')}</span>}<Why q={r.q} /></th>
         {m.letters.map(l => {
           const on = p.answers[r.q] === l;
           const mark = res ? (res.accepted.some(a => a.toLowerCase() === l.toLowerCase()) ? 'is-right' : on ? 'is-wrong' : '') : '';

@@ -388,7 +388,7 @@ function Review({ attemptId }: { attemptId: string }) {
         <ul className="mk-review">{(review[skill] ?? []).map(q => (
           <li key={q.id} className={q.correct ? 'right' : 'wrong'}>
             <span className="mk-qn">{q.id}</span>
-            <div><p>{q.prompt || `Gap ${q.id}`}</p><p className="muted">Your answer: <b>{q.given.trim() ? label(q, q.given) : 'No answer'}</b>{!q.correct && <> · Correct: <b>{q.accepted.map(a => label(q, a)).join(' / ')}</b></>}</p></div>
+            <div><p>{q.prompt || `Gap ${q.id}`}</p><p className="muted">Your answer: <b>{q.given.trim() ? label(q, q.given) : 'No answer'}</b>{!q.correct && <> · Correct: <b>{q.accepted.map(a => label(q, a)).join(' or ')}</b></>}</p></div>
             <span className="mk-mark">{q.correct ? '✓' : '✗'}</span>
           </li>
         ))}</ul>
