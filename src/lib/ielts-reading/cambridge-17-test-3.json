@@ -765,5 +765,1121 @@
       "title": "The bedrock myth",
       "text": "In chapter seven, Barr indicates how the lack of bedrock close to the surface does not explain why skyscrapers are absent from {36}. He points out that although the cost of foundations increases when bedrock is deep below the surface, this cannot be regarded as {37}, especially when compared to {38}. A particularly enjoyable part of the chapter was Barr's account of how foundations are built. He describes not only how {39} are made possible by the use of caissons, but he also discusses their {40}. The chapter is well researched but relatively easy to understand."
     }
+  ],
+  "layout": [
+    {
+      "part": 0,
+      "from": 1,
+      "to": 5,
+      "nodes": [
+        [
+          "p",
+          [
+            "em",
+            "Complete the notes below."
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Choose ",
+            [
+              "strong",
+              "ONE WORD ONLY"
+            ],
+            " from the passage for each answer."
+          ]
+        ],
+        [
+          "p",
+          {
+            "sub": 1
+          },
+          [
+            "strong",
+            [
+              "strong",
+              "The thylacine"
+            ]
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Appearance and behaviour"
+          ]
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "looked rather like a dog"
+          ],
+          " ",
+          [
+            "li",
+            "had a series of stripes along its body and tail"
+          ],
+          " ",
+          [
+            "li",
+            "ate an entirely  ",
+            {
+              "gap": 1
+            },
+            " diet"
+          ],
+          " ",
+          [
+            "li",
+            "probably depended mainly on  ",
+            {
+              "gap": 2
+            },
+            " when hunting"
+          ],
+          " ",
+          [
+            "li",
+            "young spent first months of life inside its mother’s  ",
+            {
+              "gap": 3
+            }
+          ],
+          " "
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Decline and extinction"
+          ]
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "last evidence in mainland Australia is a 3,100-year-old  ",
+            {
+              "gap": 4
+            }
+          ],
+          " ",
+          [
+            "li",
+            "probably went extinct in mainland Australia due to animals known as dingoes"
+          ],
+          " ",
+          [
+            "li",
+            "reduction in  ",
+            {
+              "gap": 5
+            },
+            " and available sources of food were partly responsible for decline in Tasmania"
+          ],
+          " "
+        ]
+      ]
+    },
+    {
+      "part": 0,
+      "from": 6,
+      "to": 13,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the information given in the Reading Passage?"
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write"
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            [
+              "strong",
+              "TRUE"
+            ],
+            " if the statement agrees with the information"
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            [
+              "strong",
+              "FALSE"
+            ],
+            " if the statement contradicts the information"
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            [
+              "strong",
+              "NOT"
+            ],
+            " ",
+            [
+              "strong",
+              "GIVEN"
+            ],
+            " if there is no information on this"
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              6
+            ],
+            "multi": false,
+            "text": [
+              "Significant numbers of thylacines were killed by humans from the 1830s onwards."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              7
+            ],
+            "multi": false,
+            "text": [
+              "Several thylacines were born in zoos during the late 1800s."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              8
+            ],
+            "multi": false,
+            "text": [
+              "John Gould’s prediction about the thylacine surprised some biologists."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              9
+            ],
+            "multi": false,
+            "text": [
+              "In the early 1900s, many scientists became worried about the possible extinction of the thylacine."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              10
+            ],
+            "multi": false,
+            "text": [
+              "T.T. Flynn’s proposal to rehome captive thylacines on an island proved to be impractical."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              11
+            ],
+            "multi": false,
+            "text": [
+              "There were still reasonable numbers of thylacines in existence when a piece of legislation protecting the species during their breeding season was passed."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              12
+            ],
+            "multi": false,
+            "text": [
+              "From 1930 to 1936, the only known living thylacines were all in captivity."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              13
+            ],
+            "multi": false,
+            "text": [
+              "Attempts to find living thylacines are now rarely made."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 14,
+      "to": 20,
+      "nodes": [
+        [
+          "p",
+          "The Reading Passage has eight paragraphs, ",
+          [
+            "strong",
+            "A-H"
+          ],
+          "."
+        ],
+        [
+          "p",
+          "Which section contains the following information?"
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letter, ",
+            [
+              "strong",
+              "A-H"
+            ],
+            "."
+          ]
+        ],
+        {
+          "match": {
+            "letters": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H"
+            ],
+            "rows": [
+              {
+                "q": 14,
+                "text": [
+                  "examples of a range of potential environmental advantages of oil palm tree cultivation"
+                ]
+              },
+              {
+                "q": 15,
+                "text": [
+                  "description of an organisation which controls the environmental impact of palm oil production"
+                ]
+              },
+              {
+                "q": 16,
+                "text": [
+                  "examples of the widespread global use of palm oil"
+                ]
+              },
+              {
+                "q": 17,
+                "text": [
+                  "reference to a particular species which could benefit the ecosystem of oil palm plantations"
+                ]
+              },
+              {
+                "q": 18,
+                "text": [
+                  "figures illustrating the rapid expansion of the palm oil industry"
+                ]
+              },
+              {
+                "q": 19,
+                "text": [
+                  "an economic justification for not opposing the palm oil industry"
+                ]
+              },
+              {
+                "q": 20,
+                "text": [
+                  "examples of creatures badly affected by the establishment of oil palm plantations"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 21,
+      "to": 22,
+      "nodes": [
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "TWO"
+          ],
+          " letters, ",
+          [
+            "strong",
+            "A-E"
+          ],
+          "."
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letters."
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              21,
+              22
+            ],
+            "multi": true,
+            "text": [
+              "Which",
+              [
+                "strong",
+                "TWO"
+              ],
+              "statements are made about the Roundtable on Sustainable Palm Oil (RSPO)?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Its membership has grown steadily over the course of the last decade."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "It demands that certified producers be open and honest about their practices."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "It took several years to establish its set of criteria for sustainable palm oil certification."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "Its regulations regarding sustainability are stricter than those governing other industries."
+              },
+              {
+                "l": "E",
+                "v": "E",
+                "t": "It was formed at the request of environmentalists concerned about the loss of virgin forests."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 23,
+      "to": 26,
+      "nodes": [
+        [
+          "p",
+          [
+            "em",
+            "Complete the sentences below."
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Choose ",
+            [
+              "strong",
+              "NO MORE THAN TWO WORDS"
+            ],
+            " from the passage for each answer."
+          ]
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "One advantage of palm oil for manufacturers is that it stays  ",
+            {
+              "gap": 23
+            },
+            " even when not refrigerated."
+          ],
+          " ",
+          [
+            "li",
+            "The  ",
+            {
+              "gap": 24
+            },
+            " is the best known of the animals suffering habitat loss as a result of the spread of oil palm plantations."
+          ],
+          " ",
+          [
+            "li",
+            "As one of its criteria for the certification of sustainable palm oil, the RSPO insists that growers check  ",
+            {
+              "gap": 25
+            },
+            " on a routine basis."
+          ],
+          " ",
+          [
+            "li",
+            "Ellwood and his researchers are looking into whether the bird’s nest fern could restore  ",
+            {
+              "gap": 26
+            },
+            " in areas where oil palm trees are grown."
+          ],
+          " "
+        ]
+      ]
+    },
+    {
+      "part": 2,
+      "from": 27,
+      "to": 31,
+      "nodes": [
+        [
+          "p",
+          "Choose the correct letter, ",
+          [
+            "strong",
+            "A"
+          ],
+          ", ",
+          [
+            "strong",
+            "B"
+          ],
+          ", ",
+          [
+            "strong",
+            "C"
+          ],
+          " or ",
+          [
+            "strong",
+            "D"
+          ],
+          "."
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letter."
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              27
+            ],
+            "multi": false,
+            "text": [
+              "What point does Shester make about Barr’s book in the first paragraph?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "It gives a highly original explanation for urban development."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Elements of Barr’s research papers are incorporated throughout the book."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Other books that are available on the subject have taken a different approach."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "It covers a range of factors that affected the development of New York."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              28
+            ],
+            "multi": false,
+            "text": [
+              "How does Shester respond to the information in the book about tenements?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "She describes the reasons for Barr’s interest."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "She indicates a potential problem with Barr’s analysis."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "She compares Barr’s conclusion with that of other writers."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "She provides details about the sources Barr used for his research."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              29
+            ],
+            "multi": false,
+            "text": [
+              "What does Shester say about chapter six of the book?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "It contains conflicting data."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "It focuses too much on possible trends."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "It is too specialised for most readers."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "It draws on research that is out of date."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              30
+            ],
+            "multi": false,
+            "text": [
+              "What does Shester suggest about the chapters focusing on the 1920s building boom?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "The information should have been organised differently."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "More facts are needed about the way construction was financed."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "The explanation that is given for the building boom is unlikely."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "Some parts will have limited appeal to certain people."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              31
+            ],
+            "multi": false,
+            "text": [
+              "What impresses Shester the most about the chapter on land values?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "the broad time period that is covered"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "the interesting questions that Barr asks"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "the nature of the research into the topic"
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "the recommendations Barr makes for the future"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 32,
+      "to": 35,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the claims of the writer in the Reading Passage?"
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write"
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            [
+              "strong",
+              "YES"
+            ],
+            " if the statement agrees with the claims of the writer"
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            [
+              "strong",
+              "NO"
+            ],
+            " if the statement contradicts the claims of the writer"
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            [
+              "strong",
+              "NOT"
+            ],
+            " ",
+            [
+              "strong",
+              "GIVEN"
+            ],
+            " if it is impossible to say what the writer thinks about this"
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              32
+            ],
+            "multi": false,
+            "text": [
+              "The description in the first chapter of how New York probably looked from the air in the early 1600s lacks interest."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              33
+            ],
+            "multi": false,
+            "text": [
+              "Chapters two and three prepare the reader well for material yet to come."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              34
+            ],
+            "multi": false,
+            "text": [
+              "The biggest problem for many nineteenth-century New York immigrant neighbourhoods was a lack of amenities."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              35
+            ],
+            "multi": false,
+            "text": [
+              "In the nineteenth century, New York’s immigrant neighbourhoods tended to concentrate around the harbour."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 36,
+      "to": 40,
+      "nodes": [
+        [
+          "p",
+          [
+            "em",
+            "Complete the summary using the list of phrases, ",
+            [
+              "strong",
+              "A-J"
+            ],
+            ", below."
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letter, ",
+            [
+              "strong",
+              "A-J"
+            ],
+            "."
+          ]
+        ],
+        [
+          "p",
+          {
+            "sub": 1
+          },
+          [
+            "strong",
+            [
+              "strong",
+              "The bedrock myth"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "In chapter seven, Barr indicates how the lack of bedrock close to the surface does not explain why skyscrapers are absent from ",
+          {
+            "drop": 36
+          },
+          ". He points out that although the cost of foundations increases when bedrock is deep below the surface, this cannot be regarded as ",
+          {
+            "drop": 37
+          },
+          ", especially when compared to ",
+          {
+            "drop": 38
+          },
+          "."
+        ],
+        [
+          "p",
+          "A particularly enjoyable part of the chapter was Barr’s account of how foundations are built. He describes not only how ",
+          {
+            "drop": 39
+          },
+          " are made possible by the use of caissons, but he also discusses their ",
+          {
+            "drop": 40
+          },
+          ". The chapter is well researched but relatively easy to understand."
+        ],
+        {
+          "cards": [
+            {
+              "v": "A",
+              "t": "development plans"
+            },
+            {
+              "v": "B",
+              "t": "deep excavations"
+            },
+            {
+              "v": "C",
+              "t": "great distance"
+            },
+            {
+              "v": "D",
+              "t": "excessive expense"
+            },
+            {
+              "v": "E",
+              "t": "impossible tasks"
+            },
+            {
+              "v": "F",
+              "t": "associated risks"
+            },
+            {
+              "v": "G",
+              "t": "water level"
+            },
+            {
+              "v": "H",
+              "t": "specific areas"
+            },
+            {
+              "v": "I",
+              "t": "total expenditure"
+            },
+            {
+              "v": "J",
+              "t": "construction guidelines"
+            }
+          ]
+        }
+      ]
+    }
   ]
 }

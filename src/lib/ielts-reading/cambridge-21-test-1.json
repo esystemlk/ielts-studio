@@ -773,5 +773,899 @@
       "title": "Sugar cultivation and production",
       "text": "The book The World of Sugar points out the similarities in the way that sugar was cultivated around the world. In the big industries in both Germany and the US, sugar farming depended on {31}. However, in other parts of the world such as South Asia and Latin America, {32} continued. Sugar production has also involved {33} who were eager to protect their markets. In countries such as Cuba the sugar industry therefore had a major influence on {34}. To support the interests of sugar producers, {35} were established. As a result of this, {36} were penalised."
     }
+  ],
+  "layout": [
+    {
+      "part": 0,
+      "from": 1,
+      "to": 7,
+      "nodes": [
+        [
+          "p",
+          "Complete the notes below."
+        ],
+        [
+          "p",
+          "Choose ONE WORD ONLY from the passage for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Gwendoline and Margaret Davies"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Family and early life"
+          ]
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "their grandfather's wealth came from  ",
+            {
+              "gap": 1
+            },
+            " and transportation businesses"
+          ],
+          " ",
+          [
+            "li",
+            "their upbringing gave them a sense of social responsibility"
+          ],
+          " ",
+          [
+            "li",
+            "their  ",
+            {
+              "gap": 2
+            },
+            " was designed to give them an interest in activities such as collecting art"
+          ],
+          " ",
+          [
+            "li",
+            "their governess took them on trips to art galleries"
+          ],
+          " ",
+          [
+            "li",
+            "they took lengthy  ",
+            {
+              "gap": 3
+            },
+            " about the things they saw in art galleries"
+          ],
+          " "
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "The sisters as art collectors"
+          ]
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "their  ",
+            {
+              "gap": 4
+            },
+            " showed they liked Old Master paintings, but they were expensive to buy"
+          ],
+          " ",
+          [
+            "li",
+            "their early purchases were safe, popular paintings"
+          ],
+          " ",
+          [
+            "li",
+            "the first Impressionist paintings they bought showed places in  ",
+            {
+              "gap": 5
+            }
+          ],
+          " "
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Impact of First World War"
+          ]
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "they helped bring artists from Belgium to Wales"
+          ],
+          " ",
+          [
+            "li",
+            "they worked in a  ",
+            {
+              "gap": 6
+            },
+            " for soldiers in France"
+          ],
+          " "
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Opinions about the sisters as art collectors"
+          ]
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "were not considered typical collectors - they lived in isolation in the countryside and did not have any  ",
+            {
+              "gap": 7
+            },
+            " who were artists"
+          ],
+          " "
+        ]
+      ]
+    },
+    {
+      "part": 0,
+      "from": 8,
+      "to": 13,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the information given in Reading Passage 1?"
+        ],
+        [
+          "p",
+          "TRUE if the statement agrees with the information"
+        ],
+        [
+          "p",
+          "FALSE if the statement contradicts the information"
+        ],
+        [
+          "p",
+          "NOT GIVEN if there is no information on this"
+        ],
+        {
+          "choice": {
+            "q": [
+              8
+            ],
+            "multi": false,
+            "text": [
+              "The Davies sisters' childhood influenced the way they decided to use their wealth."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              9
+            ],
+            "multi": false,
+            "text": [
+              "The Jean-Baptiste-Camille Corot paintings in the Davies sisters' collection were purchased from a gallery in France."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              10
+            ],
+            "multi": false,
+            "text": [
+              "Hugh Blaker opposed the Davies sisters' decision to buy art by French Impressionists."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              11
+            ],
+            "multi": false,
+            "text": [
+              "The exhibition of Cézanne paintings at the Bath gallery was very popular with the public."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              12
+            ],
+            "multi": false,
+            "text": [
+              "The impact of the First World War encouraged Gwendoline to reconsider her interest in collecting art."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              13
+            ],
+            "multi": false,
+            "text": [
+              "The Davies sisters bought French Impressionist art during a period when very few people were doing so."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 14,
+      "to": 17,
+      "nodes": [
+        [
+          "p",
+          "Reading Passage 2 has seven sections, A-G."
+        ],
+        [
+          "p",
+          "Which section contains the following information?"
+        ],
+        {
+          "match": {
+            "letters": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G"
+            ],
+            "rows": [
+              {
+                "q": 14,
+                "text": [
+                  "examples of strategies to decrease the noise that the public are exposed to"
+                ]
+              },
+              {
+                "q": 15,
+                "text": [
+                  "data indicating the extent of the problem of excessive noise"
+                ]
+              },
+              {
+                "q": 16,
+                "text": [
+                  "a description of physiological changes in our bodies when we hear sudden noises"
+                ]
+              },
+              {
+                "q": 17,
+                "text": [
+                  "evidence that a relatively quiet environment can be more beneficial than a totally silent one"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 18,
+      "to": 21,
+      "nodes": [
+        [
+          "p",
+          "Complete the summary below."
+        ],
+        [
+          "p",
+          "Choose ONE WORD ONLY from the passage for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Flotation Tanks"
+          ]
+        ],
+        [
+          "p",
+          "According to Justin Feinstein, flotation tanks allow people to concentrate on their own  ",
+          {
+            "gap": 18
+          },
+          ", which helps them relax and enables them to meditate."
+        ],
+        [
+          "p",
+          "Feinstein and his colleagues conducted an experiment in which 50 people, who were all suffering from stress and related issues, were given a  ",
+          {
+            "gap": 19
+          },
+          " to complete before and after using a flotation tank. Participants reported a reduction in their symptoms after an hour in the tank, together with signs of relaxation and improved general  ",
+          {
+            "gap": 20
+          },
+          " ."
+        ],
+        [
+          "p",
+          "In another experiment, the researchers had 48 people spend periods of 90 minutes either lying back in a chair or floating in a tank. Brain scans then revealed that those people who had been in a tank had decreased activity in parts of the brain associated with  ",
+          {
+            "gap": 21
+          },
+          " ."
+        ]
+      ]
+    },
+    {
+      "part": 1,
+      "from": 22,
+      "to": 26,
+      "nodes": [
+        [
+          "p",
+          "Look at the following statements and the list of people below."
+        ],
+        [
+          "p",
+          "Match each statement with the correct person, A, B, C or D."
+        ],
+        [
+          "p",
+          "NB You may use any letter more than once."
+        ],
+        [
+          "p",
+          "A. Nick Antonio"
+        ],
+        [
+          "p",
+          "B. Justin Feinstein"
+        ],
+        [
+          "p",
+          "C. Tal Dotan Ben-Soussan"
+        ],
+        [
+          "p",
+          "D. Eric Pfeifer"
+        ],
+        {
+          "match": {
+            "letters": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ],
+            "rows": [
+              {
+                "q": 22,
+                "text": [
+                  "It is unpleasant and upsetting for people to be placed in a silent environment against their will."
+                ]
+              },
+              {
+                "q": 23,
+                "text": [
+                  "The trend towards creating quieter urban locations is likely to increase in the coming years."
+                ]
+              },
+              {
+                "q": 24,
+                "text": [
+                  "When our body's senses are completely deprived of input, our minds compensate for this by creating the illusion of images and sounds."
+                ]
+              },
+              {
+                "q": 25,
+                "text": [
+                  "Even a short amount of silent time can have a positive impact."
+                ]
+              },
+              {
+                "q": 26,
+                "text": [
+                  "External and internal quietness makes us more conscious of events occurring in our surroundings and helps us react appropriately to these events."
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 27,
+      "to": 30,
+      "nodes": [
+        [
+          "p",
+          "Choose the correct letter, A, B, C or D."
+        ],
+        {
+          "choice": {
+            "q": [
+              27
+            ],
+            "multi": false,
+            "text": [
+              "What does the reviewer suggest about the cultivation and trading of sugar in the first paragraph?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Sugar has played a major role in international relations."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Beet sugar has been made more internationally competitive."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Cane sugar is thought to be of superior quality to beet sugar."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "New locations for cultivating sugar have increased production."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              28
+            ],
+            "multi": false,
+            "text": [
+              "In the second paragraph, when discussing the sugar market in Britain, the reviewer stresses"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "how the sources used changed over time."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "how developments in agriculture affected trade."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "the increased demand for sugar over the years."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "the growing support for ethical methods of cultivation."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              29
+            ],
+            "multi": false,
+            "text": [
+              "What is the reviewer doing in the third paragraph?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "describing an efficient approach to sugar cultivation"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "explaining why the use of sugar plantations declined"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "addressing a misconception about the growing of sugar cane"
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "evaluating different approaches to the cultivation of sugar cane"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              30
+            ],
+            "multi": false,
+            "text": [
+              "In the final paragraph, what does the reviewer suggest is the overall message of Bosma's book?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Sugar is a harmful and unnecessary product."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Economic pressure is needed to control sugar production."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Conditions for workers in sugar production should be improved."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "Intensive marketing of sugar has had disastrous consequences."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 31,
+      "to": 36,
+      "nodes": [
+        [
+          "p",
+          "Complete the summary using the list of words, A-I, below."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Sugar cultivation and production"
+          ]
+        ],
+        [
+          "p",
+          "The book The World of Sugar points out the similarities in the way that sugar was cultivated around the world. In the big industries in both Germany and the US, sugar farming depended on ",
+          {
+            "drop": 31
+          },
+          " . However, in other parts of the world such as South Asia and Latin America, ",
+          {
+            "drop": 32
+          },
+          " continued."
+        ],
+        [
+          "p",
+          "Sugar production has also involved ",
+          {
+            "drop": 33
+          },
+          " who were eager to protect their markets. In countries such as Cuba the sugar industry therefore had a major influence on ",
+          {
+            "drop": 34
+          },
+          " ."
+        ],
+        [
+          "p",
+          "To support the interests of sugar producers, ",
+          {
+            "drop": 35
+          },
+          " were established. As a result of this, ",
+          {
+            "drop": 36
+          },
+          " were penalised."
+        ],
+        {
+          "cards": [
+            {
+              "v": "A",
+              "t": "national governments"
+            },
+            {
+              "v": "B",
+              "t": "agricultural developments"
+            },
+            {
+              "v": "C",
+              "t": "less wealthy nations"
+            },
+            {
+              "v": "D",
+              "t": "untrained workers"
+            },
+            {
+              "v": "E",
+              "t": "small-scale cultivation"
+            },
+            {
+              "v": "F",
+              "t": "outdated methods"
+            },
+            {
+              "v": "G",
+              "t": "financial controls"
+            },
+            {
+              "v": "H",
+              "t": "migrant workers"
+            },
+            {
+              "v": "I",
+              "t": "powerful individuals and businesses"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 37,
+      "to": 40,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the views of the writer in Reading Passage 3?"
+        ],
+        [
+          "p",
+          "YES if the statement agrees with the views of the writer"
+        ],
+        [
+          "p",
+          "NO if the statement contradicts the views of the writer"
+        ],
+        [
+          "p",
+          "NOT GIVEN if it is impossible to say what the writer thinks about this"
+        ],
+        {
+          "choice": {
+            "q": [
+              37
+            ],
+            "multi": false,
+            "text": [
+              "Sugar has now become available in large quantities due to a range of agricultural developments."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              38
+            ],
+            "multi": false,
+            "text": [
+              "Advertisers initially marketed sugar as a luxury product."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              39
+            ],
+            "multi": false,
+            "text": [
+              "The invention of high-fructose corn syrup was a positive development."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              40
+            ],
+            "multi": false,
+            "text": [
+              "High-fructose corn syrup is an ingredient in many processed foods."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    }
   ]
 }

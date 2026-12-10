@@ -4,85 +4,1485 @@
   "version": 1,
   "endpoint": "/api/ielts-listening/cambridge-20-test-2",
   "sections": [
-    { "part": 1, "title": "Part 1", "subtitle": "Support for carers of elderly people", "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-20%2Ftest-2%2Fpart-1.mp3?alt=media" },
-    { "part": 2, "title": "Part 2", "subtitle": "Community volunteering in Elmley", "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-20%2Ftest-2%2Fpart-2.mp3?alt=media" },
-    { "part": 3, "title": "Part 3", "subtitle": "Human geography assignment", "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-20%2Ftest-2%2Fpart-3.mp3?alt=media" },
-    { "part": 4, "title": "Part 4", "subtitle": "Developing food trends", "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-20%2Ftest-2%2Fpart-4.mp3?alt=media" }
+    {
+      "part": 1,
+      "title": "Part 1",
+      "subtitle": "Support for carers of elderly people",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-20%2Ftest-2%2Fpart-1.mp3?alt=media"
+    },
+    {
+      "part": 2,
+      "title": "Part 2",
+      "subtitle": "Community volunteering in Elmley",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-20%2Ftest-2%2Fpart-2.mp3?alt=media"
+    },
+    {
+      "part": 3,
+      "title": "Part 3",
+      "subtitle": "Human geography assignment",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-20%2Ftest-2%2Fpart-3.mp3?alt=media"
+    },
+    {
+      "part": 4,
+      "title": "Part 4",
+      "subtitle": "Developing food trends",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-20%2Ftest-2%2Fpart-4.mp3?alt=media"
+    }
   ],
   "groups": {
-    "1": { "title": "Questions 1–10 · Note completion", "instructions": "Complete the notes below (Local councils can arrange practical support to help those caring for elderly people at home). Write ONE WORD AND/OR A NUMBER for each answer." },
+    "1": {
+      "title": "Questions 1–10 · Note completion",
+      "instructions": "Complete the notes below (Local councils can arrange practical support to help those caring for elderly people at home). Write ONE WORD AND/OR A NUMBER for each answer."
+    },
     "11": {
       "title": "Questions 11–16 · Matching",
       "instructions": "What is the role of the volunteers in each of the following activities? Choose SIX answers from the box and drag the correct letter, A–I, onto each activity — or tap an activity, then tap an option.",
       "matchOptions": [
-        { "letter": "A", "text": "providing entertainment" },
-        { "letter": "B", "text": "providing publicity about a council service" },
-        { "letter": "C", "text": "contacting local businesses" },
-        { "letter": "D", "text": "giving advice to visitors" },
-        { "letter": "E", "text": "collecting feedback on events" },
-        { "letter": "F", "text": "selling tickets" },
-        { "letter": "G", "text": "introducing guest speakers at an event" },
-        { "letter": "H", "text": "encouraging cooperation between local organisations" },
-        { "letter": "I", "text": "helping people find their seats" }
+        {
+          "letter": "A",
+          "text": "providing entertainment"
+        },
+        {
+          "letter": "B",
+          "text": "providing publicity about a council service"
+        },
+        {
+          "letter": "C",
+          "text": "contacting local businesses"
+        },
+        {
+          "letter": "D",
+          "text": "giving advice to visitors"
+        },
+        {
+          "letter": "E",
+          "text": "collecting feedback on events"
+        },
+        {
+          "letter": "F",
+          "text": "selling tickets"
+        },
+        {
+          "letter": "G",
+          "text": "introducing guest speakers at an event"
+        },
+        {
+          "letter": "H",
+          "text": "encouraging cooperation between local organisations"
+        },
+        {
+          "letter": "I",
+          "text": "helping people find their seats"
+        }
       ]
     },
-    "17": { "title": "Questions 17–20 · Multiple choice", "instructions": "Choose the correct letter, A, B or C." },
+    "17": {
+      "title": "Questions 17–20 · Multiple choice",
+      "instructions": "Choose the correct letter, A, B or C."
+    },
     "21": {
       "title": "Questions 21–25 · Matching",
       "instructions": "What is Rosie and Colin's opinion about each of the following aspects of human geography? Choose FIVE answers from the box and drag the correct letter, A–G, onto each aspect — or tap an aspect, then tap an option.",
       "matchOptions": [
-        { "letter": "A", "text": "The information given about this was too vague." },
-        { "letter": "B", "text": "This may not be relevant to their course." },
-        { "letter": "C", "text": "This will involve only a small number of statistics." },
-        { "letter": "D", "text": "It will be easy to find facts about this." },
-        { "letter": "E", "text": "The facts about this may not be reliable." },
-        { "letter": "F", "text": "No useful research has been done on this." },
-        { "letter": "G", "text": "The information provided about this was interesting." }
+        {
+          "letter": "A",
+          "text": "The information given about this was too vague."
+        },
+        {
+          "letter": "B",
+          "text": "This may not be relevant to their course."
+        },
+        {
+          "letter": "C",
+          "text": "This will involve only a small number of statistics."
+        },
+        {
+          "letter": "D",
+          "text": "It will be easy to find facts about this."
+        },
+        {
+          "letter": "E",
+          "text": "The facts about this may not be reliable."
+        },
+        {
+          "letter": "F",
+          "text": "No useful research has been done on this."
+        },
+        {
+          "letter": "G",
+          "text": "The information provided about this was interesting."
+        }
       ]
     },
-    "26": { "title": "Questions 26–30 · Multiple choice", "instructions": "Choose the correct letter, A, B or C." },
-    "31": { "title": "Questions 31–40 · Note completion", "instructions": "Complete the notes below (Developing Food Trends). Write ONE WORD ONLY for each answer." }
+    "26": {
+      "title": "Questions 26–30 · Multiple choice",
+      "instructions": "Choose the correct letter, A, B or C."
+    },
+    "31": {
+      "title": "Questions 31–40 · Note completion",
+      "instructions": "Complete the notes below (Developing Food Trends). Write ONE WORD ONLY for each answer."
+    }
   },
   "questions": [
-    { "id": 1, "part": 1, "kind": "text", "prompt": "Practical support can give the carer time for other responsibilities and a … ", "wordLimit": 1 },
-    { "id": 2, "part": 1, "kind": "text", "prompt": "Assessment of mother's needs: how much … the caring involves", "wordLimit": 1 },
-    { "id": 3, "part": 1, "kind": "text", "prompt": "Types of tasks involved: helping her have a … ", "wordLimit": 1 },
-    { "id": 4, "part": 1, "kind": "text", "prompt": "Types of tasks involved: dealing with … ", "wordLimit": 1 },
-    { "id": 5, "part": 1, "kind": "text", "prompt": "Especially difficult aspects: loss of … ", "wordLimit": 1 },
-    { "id": 6, "part": 1, "kind": "text", "prompt": "Especially difficult aspects: … her (physically)", "wordLimit": 1 },
-    { "id": 7, "part": 1, "kind": "text", "prompt": "Especially difficult aspects: preventing a … ", "wordLimit": 1 },
-    { "id": 8, "part": 1, "kind": "text", "prompt": "Support for carers — transport costs, e.g. cost of a … ", "wordLimit": 1 },
-    { "id": 9, "part": 1, "kind": "text", "prompt": "Support for carers — car-related costs, e.g. fuel and … ", "wordLimit": 1 },
-    { "id": 10, "part": 1, "kind": "text", "prompt": "Support for carers — help to reduce … ", "wordLimit": 1 },
-    { "id": 11, "part": 2, "kind": "choice", "prompt": "walking around the town centre", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I"] },
-    { "id": 12, "part": 2, "kind": "choice", "prompt": "helping at concerts", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I"] },
-    { "id": 13, "part": 2, "kind": "choice", "prompt": "getting involved with community groups", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I"] },
-    { "id": 14, "part": 2, "kind": "choice", "prompt": "helping with a magazine", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I"] },
-    { "id": 15, "part": 2, "kind": "choice", "prompt": "participating at lunches for retired people", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I"] },
-    { "id": 16, "part": 2, "kind": "choice", "prompt": "helping with the website", "options": ["A", "B", "C", "D", "E", "F", "G", "H", "I"] },
-    { "id": 17, "part": 2, "kind": "choice", "prompt": "Which event requires the largest number of volunteers?", "options": ["A", "B", "C"], "choices": [{ "letter": "A", "text": "the music festival" }, { "letter": "B", "text": "the science festival" }, { "letter": "C", "text": "the book festival" }] },
-    { "id": 18, "part": 2, "kind": "choice", "prompt": "What is the most important requirement for volunteers at the festivals?", "options": ["A", "B", "C"], "choices": [{ "letter": "A", "text": "interpersonal skills" }, { "letter": "B", "text": "personal interest in the event" }, { "letter": "C", "text": "flexibility" }] },
-    { "id": 19, "part": 2, "kind": "choice", "prompt": "New volunteers will start working in the week beginning", "options": ["A", "B", "C"], "choices": [{ "letter": "A", "text": "2 September" }, { "letter": "B", "text": "9 September" }, { "letter": "C", "text": "23 September" }] },
-    { "id": 20, "part": 2, "kind": "choice", "prompt": "What is the next annual event for volunteers?", "options": ["A", "B", "C"], "choices": [{ "letter": "A", "text": "a boat trip" }, { "letter": "B", "text": "a barbecue" }, { "letter": "C", "text": "a party" }] },
-    { "id": 21, "part": 3, "kind": "choice", "prompt": "Population", "options": ["A", "B", "C", "D", "E", "F", "G"] },
-    { "id": 22, "part": 3, "kind": "choice", "prompt": "Health", "options": ["A", "B", "C", "D", "E", "F", "G"] },
-    { "id": 23, "part": 3, "kind": "choice", "prompt": "Economies", "options": ["A", "B", "C", "D", "E", "F", "G"] },
-    { "id": 24, "part": 3, "kind": "choice", "prompt": "Culture", "options": ["A", "B", "C", "D", "E", "F", "G"] },
-    { "id": 25, "part": 3, "kind": "choice", "prompt": "Poverty", "options": ["A", "B", "C", "D", "E", "F", "G"] },
-    { "id": 26, "part": 3, "kind": "choice", "prompt": "Rosie says that in her own city the main problem is", "options": ["A", "B", "C"], "choices": [{ "letter": "A", "text": "crime." }, { "letter": "B", "text": "housing." }, { "letter": "C", "text": "unemployment." }] },
-    { "id": 27, "part": 3, "kind": "choice", "prompt": "What recent additions to the outskirts of their cities are both students happy about?", "options": ["A", "B", "C"], "choices": [{ "letter": "A", "text": "conference centres" }, { "letter": "B", "text": "sports centres" }, { "letter": "C", "text": "retail centres" }] },
-    { "id": 28, "part": 3, "kind": "choice", "prompt": "The students agree that developing disused industrial sites may", "options": ["A", "B", "C"], "choices": [{ "letter": "A", "text": "have unexpected costs." }, { "letter": "B", "text": "damage the urban environment." }, { "letter": "C", "text": "destroy valuable historical buildings." }] },
-    { "id": 29, "part": 3, "kind": "choice", "prompt": "The students will mention Masdar City as an example of an attempt to achieve", "options": ["A", "B", "C"], "choices": [{ "letter": "A", "text": "daily collections for waste recycling." }, { "letter": "B", "text": "sustainable energy use." }, { "letter": "C", "text": "free transport for everyone." }] },
-    { "id": 30, "part": 3, "kind": "choice", "prompt": "When discussing the ecotown of Greenhill Abbots, Colin is uncertain about", "options": ["A", "B", "C"], "choices": [{ "letter": "A", "text": "what its objectives were." }, { "letter": "B", "text": "why there was opposition to it." }, { "letter": "C", "text": "how much of it has actually been built." }] },
-    { "id": 31, "part": 4, "kind": "text", "prompt": "The growth in interest started with … of food being shared on social media", "wordLimit": 1 },
-    { "id": 32, "part": 4, "kind": "text", "prompt": "Sales of … food brands have grown rapidly this way", "wordLimit": 1 },
-    { "id": 33, "part": 4, "kind": "text", "prompt": "Famous … are influential", "wordLimit": 1 },
-    { "id": 34, "part": 4, "kind": "text", "prompt": "The avocado: … were invited to visit growers in South Africa", "wordLimit": 1 },
-    { "id": 35, "part": 4, "kind": "text", "prompt": "The avocado: advertising focused on its … benefits", "wordLimit": 1 },
-    { "id": 36, "part": 4, "kind": "text", "prompt": "Oat milk: promotion in the USA through … shops reduced the need for advertising", "wordLimit": 1 },
-    { "id": 37, "part": 4, "kind": "text", "prompt": "Oat milk: appealed to consumers who are concerned about the … ", "wordLimit": 1 },
-    { "id": 38, "part": 4, "kind": "text", "prompt": "Norwegian skrei: has helped strengthen the … of Norwegian seafood", "wordLimit": 1 },
-    { "id": 39, "part": 4, "kind": "text", "prompt": "Quinoa: its success led to an increase in its … ", "wordLimit": 1 },
-    { "id": 40, "part": 4, "kind": "text", "prompt": "Quinoa: overuse of resources resulted in poor quality … ", "wordLimit": 1 }
+    {
+      "id": 1,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Practical support can give the carer time for other responsibilities and a … ",
+      "wordLimit": 1
+    },
+    {
+      "id": 2,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Assessment of mother's needs: how much … the caring involves",
+      "wordLimit": 1
+    },
+    {
+      "id": 3,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Types of tasks involved: helping her have a … ",
+      "wordLimit": 1
+    },
+    {
+      "id": 4,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Types of tasks involved: dealing with … ",
+      "wordLimit": 1
+    },
+    {
+      "id": 5,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Especially difficult aspects: loss of … ",
+      "wordLimit": 1
+    },
+    {
+      "id": 6,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Especially difficult aspects: … her (physically)",
+      "wordLimit": 1
+    },
+    {
+      "id": 7,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Especially difficult aspects: preventing a … ",
+      "wordLimit": 1
+    },
+    {
+      "id": 8,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Support for carers — transport costs, e.g. cost of a … ",
+      "wordLimit": 1
+    },
+    {
+      "id": 9,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Support for carers — car-related costs, e.g. fuel and … ",
+      "wordLimit": 1
+    },
+    {
+      "id": 10,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Support for carers — help to reduce … ",
+      "wordLimit": 1
+    },
+    {
+      "id": 11,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "walking around the town centre",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ]
+    },
+    {
+      "id": 12,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "helping at concerts",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ]
+    },
+    {
+      "id": 13,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "getting involved with community groups",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ]
+    },
+    {
+      "id": 14,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "helping with a magazine",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ]
+    },
+    {
+      "id": 15,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "participating at lunches for retired people",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ]
+    },
+    {
+      "id": 16,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "helping with the website",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ]
+    },
+    {
+      "id": 17,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Which event requires the largest number of volunteers?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "the music festival"
+        },
+        {
+          "letter": "B",
+          "text": "the science festival"
+        },
+        {
+          "letter": "C",
+          "text": "the book festival"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "What is the most important requirement for volunteers at the festivals?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "interpersonal skills"
+        },
+        {
+          "letter": "B",
+          "text": "personal interest in the event"
+        },
+        {
+          "letter": "C",
+          "text": "flexibility"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "New volunteers will start working in the week beginning",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "2 September"
+        },
+        {
+          "letter": "B",
+          "text": "9 September"
+        },
+        {
+          "letter": "C",
+          "text": "23 September"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "What is the next annual event for volunteers?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "a boat trip"
+        },
+        {
+          "letter": "B",
+          "text": "a barbecue"
+        },
+        {
+          "letter": "C",
+          "text": "a party"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Population",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ]
+    },
+    {
+      "id": 22,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Health",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ]
+    },
+    {
+      "id": 23,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Economies",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ]
+    },
+    {
+      "id": 24,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Culture",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ]
+    },
+    {
+      "id": 25,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Poverty",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ]
+    },
+    {
+      "id": 26,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Rosie says that in her own city the main problem is",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "crime."
+        },
+        {
+          "letter": "B",
+          "text": "housing."
+        },
+        {
+          "letter": "C",
+          "text": "unemployment."
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "What recent additions to the outskirts of their cities are both students happy about?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "conference centres"
+        },
+        {
+          "letter": "B",
+          "text": "sports centres"
+        },
+        {
+          "letter": "C",
+          "text": "retail centres"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "The students agree that developing disused industrial sites may",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "have unexpected costs."
+        },
+        {
+          "letter": "B",
+          "text": "damage the urban environment."
+        },
+        {
+          "letter": "C",
+          "text": "destroy valuable historical buildings."
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "The students will mention Masdar City as an example of an attempt to achieve",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "daily collections for waste recycling."
+        },
+        {
+          "letter": "B",
+          "text": "sustainable energy use."
+        },
+        {
+          "letter": "C",
+          "text": "free transport for everyone."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "When discussing the ecotown of Greenhill Abbots, Colin is uncertain about",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "what its objectives were."
+        },
+        {
+          "letter": "B",
+          "text": "why there was opposition to it."
+        },
+        {
+          "letter": "C",
+          "text": "how much of it has actually been built."
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "part": 4,
+      "kind": "text",
+      "prompt": "The growth in interest started with … of food being shared on social media",
+      "wordLimit": 1
+    },
+    {
+      "id": 32,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Sales of … food brands have grown rapidly this way",
+      "wordLimit": 1
+    },
+    {
+      "id": 33,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Famous … are influential",
+      "wordLimit": 1
+    },
+    {
+      "id": 34,
+      "part": 4,
+      "kind": "text",
+      "prompt": "The avocado: … were invited to visit growers in South Africa",
+      "wordLimit": 1
+    },
+    {
+      "id": 35,
+      "part": 4,
+      "kind": "text",
+      "prompt": "The avocado: advertising focused on its … benefits",
+      "wordLimit": 1
+    },
+    {
+      "id": 36,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Oat milk: promotion in the USA through … shops reduced the need for advertising",
+      "wordLimit": 1
+    },
+    {
+      "id": 37,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Oat milk: appealed to consumers who are concerned about the … ",
+      "wordLimit": 1
+    },
+    {
+      "id": 38,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Norwegian skrei: has helped strengthen the … of Norwegian seafood",
+      "wordLimit": 1
+    },
+    {
+      "id": 39,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Quinoa: its success led to an increase in its … ",
+      "wordLimit": 1
+    },
+    {
+      "id": 40,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Quinoa: overuse of resources resulted in poor quality … ",
+      "wordLimit": 1
+    }
+  ],
+  "layout": [
+    {
+      "part": 0,
+      "from": 1,
+      "to": 10,
+      "nodes": [
+        [
+          "p",
+          [
+            "strong",
+            "Complete the notes below."
+          ]
+        ],
+        [
+          "p",
+          "Write ",
+          [
+            "strong",
+            "ONE WORD AND/OR A NUMBER"
+          ],
+          " for each answer."
+        ],
+        [
+          "p",
+          "Local Councils can Arrange Practical Support to Help those Caring for Elderly people at Home.This can give the carer:"
+        ],
+        [
+          "p",
+          "– time for other responsibilities"
+        ],
+        [
+          "p",
+          "– a  ",
+          {
+            "gap": 1
+          }
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Assessment of mother’s needs"
+          ]
+        ],
+        [
+          "strong",
+          " "
+        ],
+        [
+          "p",
+          "This may include discussion of:"
+        ],
+        [
+          "p",
+          "– how much  ",
+          {
+            "gap": 2
+          },
+          " the caring involves"
+        ],
+        [
+          "p",
+          "What types of tasks are involved, e.g.:"
+        ],
+        [
+          "p",
+          "– help with dressing"
+        ],
+        [
+          "p",
+          "– helping her have a  ",
+          {
+            "gap": 3
+          }
+        ],
+        [
+          "p",
+          "– shopping"
+        ],
+        [
+          "p",
+          "– helping with meals"
+        ],
+        [
+          "p",
+          "– dealing with  ",
+          {
+            "gap": 4
+          }
+        ],
+        [
+          "p",
+          "Any aspects of caring that are especially difficult, e.g.:– loss of  ",
+          {
+            "gap": 5
+          }
+        ],
+        [
+          "p",
+          "–  ",
+          {
+            "gap": 6
+          },
+          " her"
+        ],
+        [
+          "p",
+          "– preventing a  ",
+          {
+            "gap": 7
+          }
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Types of support that may be offered to carers"
+          ]
+        ],
+        [
+          "p",
+          "– transport costs, e.g. cost of a  ",
+          {
+            "gap": 8
+          }
+        ],
+        [
+          "p",
+          "– car-related costs, e.g. fuel and  ",
+          {
+            "gap": 9
+          }
+        ],
+        [
+          "p",
+          "– help with housework"
+        ],
+        [
+          "p",
+          "– help to reduce  ",
+          {
+            "gap": 10
+          }
+        ]
+      ]
+    },
+    {
+      "part": 1,
+      "from": 11,
+      "to": 16,
+      "nodes": [
+        [
+          "p",
+          "What is the role of the volunteers in each of the following activities?"
+        ],
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "SIX"
+          ],
+          " answers from the box and write the correct letter,",
+          [
+            "strong",
+            " A-I,"
+          ],
+          " next to Questions"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Community Volunteering and Local Festival Events"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Information"
+          ]
+        ],
+        {
+          "cards": [
+            {
+              "v": "A",
+              "t": "providing entertainment"
+            },
+            {
+              "v": "B",
+              "t": "providing publicity about a council service"
+            },
+            {
+              "v": "C",
+              "t": "contacting local businesses"
+            },
+            {
+              "v": "D",
+              "t": "giving advice to visitors"
+            },
+            {
+              "v": "E",
+              "t": "collecting feedback on events"
+            },
+            {
+              "v": "F",
+              "t": "selling tickets"
+            },
+            {
+              "v": "G",
+              "t": "introducing guest speakers at an event"
+            },
+            {
+              "v": "H",
+              "t": "encouraging cooperation between local organisations"
+            },
+            {
+              "v": "I",
+              "t": "helping people find their seats"
+            }
+          ]
+        },
+        [
+          "p",
+          " • walking around the town centre",
+          {
+            "drop": 11
+          }
+        ],
+        [
+          "p",
+          " • helping at concerts",
+          {
+            "drop": 12
+          }
+        ],
+        [
+          "p",
+          " • getting involved with community groups",
+          {
+            "drop": 13
+          }
+        ],
+        [
+          "p",
+          " • helping with a magazine",
+          {
+            "drop": 14
+          }
+        ],
+        [
+          "p",
+          " • participating at lunches for retired people",
+          {
+            "drop": 15
+          }
+        ],
+        [
+          "p",
+          " • helping with the website",
+          {
+            "drop": 16
+          }
+        ]
+      ]
+    },
+    {
+      "part": 1,
+      "from": 17,
+      "to": 20,
+      "nodes": [
+        [
+          "p",
+          "Choose the correct letter, ",
+          [
+            "strong",
+            "A, B or C."
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              17
+            ],
+            "multi": false,
+            "text": [
+              "Which event requires the largest number of volunteers?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "the music festival"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "the science festival"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "the book festival"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              18
+            ],
+            "multi": false,
+            "text": [
+              "What is the most important requirement for volunteers at the festivals?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "interpersonal skills"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "personal interest in the event"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "flexibility"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              19
+            ],
+            "multi": false,
+            "text": [
+              "New volunteers will start working in the week beginning"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "2 September"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "9 September"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "23 September"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              20
+            ],
+            "multi": false,
+            "text": [
+              "What is the next annual event for volunteers?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "a boat trip"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "a barbecue"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "a party"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 21,
+      "to": 25,
+      "nodes": [
+        [
+          "p",
+          "What is Rosie and Colin’s opinion about each of the following aspects of human geography?"
+        ],
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "FIVE"
+          ],
+          " answers from the box and write the correct letter, ",
+          [
+            "strong",
+            "A-G"
+          ],
+          ", next to Questions"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Urban Development and Human Geography Discussion"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Opinion"
+          ]
+        ],
+        {
+          "cards": [
+            {
+              "v": "A",
+              "t": "The information given about this was too vague."
+            },
+            {
+              "v": "B",
+              "t": "This may not be relevant to their course."
+            },
+            {
+              "v": "C",
+              "t": "This will involve only a small number of statistics."
+            },
+            {
+              "v": "D",
+              "t": "It will be easy to find facts about this."
+            },
+            {
+              "v": "E",
+              "t": "The facts about this may not be reliable."
+            },
+            {
+              "v": "F",
+              "t": "No useful research has been done on this."
+            },
+            {
+              "v": "G",
+              "t": "The information provided about this was interesting."
+            }
+          ]
+        },
+        [
+          "p",
+          " • Population",
+          {
+            "drop": 21
+          }
+        ],
+        [
+          "p",
+          " • Health",
+          {
+            "drop": 22
+          }
+        ],
+        [
+          "p",
+          " • Economies",
+          {
+            "drop": 23
+          }
+        ],
+        [
+          "p",
+          " • Culture",
+          {
+            "drop": 24
+          }
+        ],
+        [
+          "p",
+          " • Poverty",
+          {
+            "drop": 25
+          }
+        ]
+      ]
+    },
+    {
+      "part": 2,
+      "from": 26,
+      "to": 30,
+      "nodes": [
+        [
+          "p",
+          "Choose the correct letter, ",
+          [
+            "strong",
+            "A, B or C."
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              26
+            ],
+            "multi": false,
+            "text": [
+              "Rosie says that in her own city the main problem is"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Crime"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Housing"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Unemployment"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              27
+            ],
+            "multi": false,
+            "text": [
+              "What recent additions to the outskirts of their cities are both students happy about?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Conference centres"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Sports centres"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Retail centres"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              28
+            ],
+            "multi": false,
+            "text": [
+              "The students agree that developing disused industrial sites may"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Have unexpected costs"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Damage the urban environment"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Destroy valuable historical buildings"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              29
+            ],
+            "multi": false,
+            "text": [
+              "The students will mention Masdar City as an example of an attempt to achieve"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Daily collections for waste recycling"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Sustainable energy use"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Free transport for everyone"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              30
+            ],
+            "multi": false,
+            "text": [
+              "When discussing the ecotown of Greenhill Abbots, Colin is uncertain about"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "What its objectives were"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Why there was opposition to it"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "How much of it has actually been built"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "from": 31,
+      "to": 40,
+      "nodes": [
+        [
+          "p",
+          [
+            "strong",
+            "Complete the notes below."
+          ]
+        ],
+        [
+          "p",
+          "Write ",
+          [
+            "strong",
+            "ONE WORD ONLY"
+          ],
+          " for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Developing Food Trends"
+          ]
+        ],
+        [
+          "p",
+          "The growth in interest in food fashions started with  ",
+          {
+            "gap": 31
+          },
+          " of food being shared on social media."
+        ],
+        [
+          "p",
+          "The UK food industry is constantly developing products which are new or different."
+        ],
+        [
+          "p",
+          "Influencers on social media become ‘ambassadors’ for a brand."
+        ],
+        [
+          "p",
+          "Sales of  ",
+          {
+            "gap": 32
+          },
+          " food brands have grown rapidly this way."
+        ],
+        [
+          "p",
+          "Supermarkets track demand for ingredients on social media."
+        ],
+        [
+          "p",
+          "Famous  ",
+          {
+            "gap": 33
+          },
+          " are influential."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Marketing campaigns"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "The avocado:"
+          ]
+        ],
+        [
+          "p",
+          "—  ",
+          {
+            "gap": 34
+          },
+          " were invited to visit growers in South Africa."
+        ],
+        [
+          "p",
+          "— Advertising focused on its  ",
+          {
+            "gap": 35
+          },
+          " benefits."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Oat milk:"
+          ]
+        ],
+        [
+          "p",
+          "— A Swedish brand’s media campaign received publicity by upsetting competitors."
+        ],
+        [
+          "p",
+          "— Promotion in the USA through  ",
+          {
+            "gap": 36
+          },
+          " shops reduced the need for advertising."
+        ],
+        [
+          "p",
+          "— It appealed to consumers who are concerned about the  ",
+          {
+            "gap": 37
+          }
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Norwegian skrei:"
+          ]
+        ],
+        [
+          "p",
+          "— has helped strengthen the  ",
+          {
+            "gap": 38
+          },
+          " of Norwegian seafood."
+        ],
+        [
+          "p",
+          "Ethical concerns"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Quinoa:"
+          ]
+        ],
+        [
+          "p",
+          "— Its success led to an increase in its  ",
+          {
+            "gap": 39
+          }
+        ],
+        [
+          "p",
+          "— Overuse of resources resulted in poor quality  ",
+          {
+            "gap": 40
+          }
+        ]
+      ]
+    }
   ]
 }

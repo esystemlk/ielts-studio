@@ -4,74 +4,1449 @@
   "version": 1,
   "endpoint": "/api/ielts-listening/cambridge-20-test-4",
   "sections": [
-    { "part": 1, "title": "Part 1", "subtitle": "Advice on a family visit", "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-20%2Ftest-4%2Fpart-1.mp3?alt=media" },
-    { "part": 2, "title": "Part 2", "subtitle": "City Football Club stadium tour", "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-20%2Ftest-4%2Fpart-2.mp3?alt=media" },
-    { "part": 3, "title": "Part 3", "subtitle": "Assignment on handwriting", "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-20%2Ftest-4%2Fpart-3.mp3?alt=media" },
-    { "part": 4, "title": "Part 4", "subtitle": "Birds of prey near Chembe Bird Sanctuary", "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-20%2Ftest-4%2Fpart-4.mp3?alt=media" }
+    {
+      "part": 1,
+      "title": "Part 1",
+      "subtitle": "Advice on a family visit",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-20%2Ftest-4%2Fpart-1.mp3?alt=media"
+    },
+    {
+      "part": 2,
+      "title": "Part 2",
+      "subtitle": "City Football Club stadium tour",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-20%2Ftest-4%2Fpart-2.mp3?alt=media"
+    },
+    {
+      "part": 3,
+      "title": "Part 3",
+      "subtitle": "Assignment on handwriting",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-20%2Ftest-4%2Fpart-3.mp3?alt=media"
+    },
+    {
+      "part": 4,
+      "title": "Part 4",
+      "subtitle": "Birds of prey near Chembe Bird Sanctuary",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-20%2Ftest-4%2Fpart-4.mp3?alt=media"
+    }
   ],
   "groups": {
-    "1": { "title": "Questions 1–10 · Note completion", "instructions": "Complete the notes below (Advice on Family Visit). Write ONE WORD AND/OR A NUMBER for each answer." },
-    "11": { "title": "Questions 11–12 · Choose TWO letters", "instructions": "Which TWO things does the speaker say about visiting the football stadium with children? Choose TWO letters, A–E.  A: Children can get their photo taken with a football player. · B: There is a competition for children today. · C: Parents must stay with their children at all times. · D: Children will need sunhats and drinks. · E: The café has a special offer on meals for children." },
-    "13": { "title": "Questions 13–14 · Choose TWO letters", "instructions": "Which TWO features of the stadium tour are new this year? Choose TWO letters, A–E.  A: VIP tour · B: 360 cinema experience · C: audio guide · D: dressing room tour · E: tours in other languages." },
+    "1": {
+      "title": "Questions 1–10 · Note completion",
+      "instructions": "Complete the notes below (Advice on Family Visit). Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    "11": {
+      "title": "Questions 11–12 · Choose TWO letters",
+      "instructions": "Which TWO things does the speaker say about visiting the football stadium with children? Choose TWO letters, A–E.  A: Children can get their photo taken with a football player. · B: There is a competition for children today. · C: Parents must stay with their children at all times. · D: Children will need sunhats and drinks. · E: The café has a special offer on meals for children."
+    },
+    "13": {
+      "title": "Questions 13–14 · Choose TWO letters",
+      "instructions": "Which TWO features of the stadium tour are new this year? Choose TWO letters, A–E.  A: VIP tour · B: 360 cinema experience · C: audio guide · D: dressing room tour · E: tours in other languages."
+    },
     "15": {
       "title": "Questions 15–20 · Matching",
       "instructions": "Which event in the history of football in the UK took place in each of the following years? Choose SIX answers from the box and drag the correct letter, A–H, onto each year — or tap a year, then tap an option.",
       "matchOptions": [
-        { "letter": "A", "text": "the introduction of pay for the players" },
-        { "letter": "B", "text": "a change to the design of the goal" },
-        { "letter": "C", "text": "the first use of lights for matches" },
-        { "letter": "D", "text": "the introduction of goalkeepers" },
-        { "letter": "E", "text": "the first international match" },
-        { "letter": "F", "text": "two changes to the rules of the game" },
-        { "letter": "G", "text": "the introduction of a fee for spectators" },
-        { "letter": "H", "text": "an agreement on the length of a game" }
+        {
+          "letter": "A",
+          "text": "the introduction of pay for the players"
+        },
+        {
+          "letter": "B",
+          "text": "a change to the design of the goal"
+        },
+        {
+          "letter": "C",
+          "text": "the first use of lights for matches"
+        },
+        {
+          "letter": "D",
+          "text": "the introduction of goalkeepers"
+        },
+        {
+          "letter": "E",
+          "text": "the first international match"
+        },
+        {
+          "letter": "F",
+          "text": "two changes to the rules of the game"
+        },
+        {
+          "letter": "G",
+          "text": "the introduction of a fee for spectators"
+        },
+        {
+          "letter": "H",
+          "text": "an agreement on the length of a game"
+        }
       ]
     },
-    "21": { "title": "Questions 21–22 · Choose TWO letters", "instructions": "Which TWO benefits for children of learning to write did both students find surprising? Choose TWO letters, A–E.  A: improved fine motor skills · B: improved memory · C: improved concentration · D: improved imagination · E: improved spatial awareness." },
-    "23": { "title": "Questions 23–24 · Choose TWO letters", "instructions": "For children with dyspraxia, which TWO problems with handwriting do the students think are easiest to correct? Choose TWO letters, A–E.  A: not spacing letters correctly · B: not writing in a straight line · C: applying too much pressure when writing · D: confusing letter shapes · E: writing very slowly." },
-    "25": { "title": "Questions 25–30 · Multiple choice", "instructions": "Choose the correct letter, A, B or C." },
-    "31": { "title": "Questions 31–40 · Note completion", "instructions": "Complete the notes below (Research in the Area Around the Chembe Bird Sanctuary). Write ONE WORD ONLY for each answer." }
+    "21": {
+      "title": "Questions 21–22 · Choose TWO letters",
+      "instructions": "Which TWO benefits for children of learning to write did both students find surprising? Choose TWO letters, A–E.  A: improved fine motor skills · B: improved memory · C: improved concentration · D: improved imagination · E: improved spatial awareness."
+    },
+    "23": {
+      "title": "Questions 23–24 · Choose TWO letters",
+      "instructions": "For children with dyspraxia, which TWO problems with handwriting do the students think are easiest to correct? Choose TWO letters, A–E.  A: not spacing letters correctly · B: not writing in a straight line · C: applying too much pressure when writing · D: confusing letter shapes · E: writing very slowly."
+    },
+    "25": {
+      "title": "Questions 25–30 · Multiple choice",
+      "instructions": "Choose the correct letter, A, B or C."
+    },
+    "31": {
+      "title": "Questions 31–40 · Note completion",
+      "instructions": "Complete the notes below (Research in the Area Around the Chembe Bird Sanctuary). Write ONE WORD ONLY for each answer."
+    }
   },
   "questions": [
-    { "id": 1, "part": 1, "kind": "text", "prompt": "Accommodation: … Hotel on George Street", "wordLimit": 1 },
-    { "id": 2, "part": 1, "kind": "text", "prompt": "Cost of family room per night: £… (approx.)", "wordLimit": 1 },
-    { "id": 3, "part": 1, "kind": "text", "prompt": "Recommended trips: a … tour of the city centre (starts in Carlton Square)", "wordLimit": 1 },
-    { "id": 4, "part": 1, "kind": "text", "prompt": "Recommended trips: a trip by … to the old fort", "wordLimit": 1 },
-    { "id": 5, "part": 1, "kind": "text", "prompt": "Science Museum: best day to visit is … ", "wordLimit": 1 },
-    { "id": 6, "part": 1, "kind": "text", "prompt": "Science Museum: see the exhibition about … which opens soon", "wordLimit": 1 },
-    { "id": 7, "part": 1, "kind": "text", "prompt": "Clacton Market: good for … food", "wordLimit": 1 },
-    { "id": 8, "part": 1, "kind": "text", "prompt": "Clacton Market: need to have lunch before … p.m.", "wordLimit": 1 },
-    { "id": 9, "part": 1, "kind": "text", "prompt": "Theatre tickets: save up to …% on ticket prices at bargaintickets.com", "wordLimit": 1 },
-    { "id": 10, "part": 1, "kind": "text", "prompt": "Blakewell Gardens: climb Telegraph Hill to see a view of the … ", "wordLimit": 1 },
-    { "id": 11, "part": 2, "kind": "choice", "prompt": "Things the speaker says about visiting the football stadium with children (first)", "options": ["A", "B", "C", "D", "E"] },
-    { "id": 12, "part": 2, "kind": "choice", "prompt": "Things the speaker says about visiting the football stadium with children (second)", "options": ["A", "B", "C", "D", "E"] },
-    { "id": 13, "part": 2, "kind": "choice", "prompt": "Features of the stadium tour that are new this year (first)", "options": ["A", "B", "C", "D", "E"] },
-    { "id": 14, "part": 2, "kind": "choice", "prompt": "Features of the stadium tour that are new this year (second)", "options": ["A", "B", "C", "D", "E"] },
-    { "id": 15, "part": 2, "kind": "choice", "prompt": "1870", "options": ["A", "B", "C", "D", "E", "F", "G", "H"] },
-    { "id": 16, "part": 2, "kind": "choice", "prompt": "1874", "options": ["A", "B", "C", "D", "E", "F", "G", "H"] },
-    { "id": 17, "part": 2, "kind": "choice", "prompt": "1875", "options": ["A", "B", "C", "D", "E", "F", "G", "H"] },
-    { "id": 18, "part": 2, "kind": "choice", "prompt": "1877", "options": ["A", "B", "C", "D", "E", "F", "G", "H"] },
-    { "id": 19, "part": 2, "kind": "choice", "prompt": "1878", "options": ["A", "B", "C", "D", "E", "F", "G", "H"] },
-    { "id": 20, "part": 2, "kind": "choice", "prompt": "1880", "options": ["A", "B", "C", "D", "E", "F", "G", "H"] },
-    { "id": 21, "part": 3, "kind": "choice", "prompt": "Benefits of learning to write both students found surprising (first)", "options": ["A", "B", "C", "D", "E"] },
-    { "id": 22, "part": 3, "kind": "choice", "prompt": "Benefits of learning to write both students found surprising (second)", "options": ["A", "B", "C", "D", "E"] },
-    { "id": 23, "part": 3, "kind": "choice", "prompt": "Handwriting problems for children with dyspraxia that are easiest to correct (first)", "options": ["A", "B", "C", "D", "E"] },
-    { "id": 24, "part": 3, "kind": "choice", "prompt": "Handwriting problems for children with dyspraxia that are easiest to correct (second)", "options": ["A", "B", "C", "D", "E"] },
-    { "id": 25, "part": 3, "kind": "choice", "prompt": "What does the woman say about using laptops to teach writing to children with dyslexia?", "options": ["A", "B", "C"], "choices": [{ "letter": "A", "text": "Children often lack motivation to learn that way." }, { "letter": "B", "text": "Children become fluent relatively quickly." }, { "letter": "C", "text": "Children react more positively if they make a mistake." }] },
-    { "id": 26, "part": 3, "kind": "choice", "prompt": "When discussing whether to teach cursive or print writing, the woman thinks that", "options": ["A", "B", "C"], "choices": [{ "letter": "A", "text": "cursive writing disadvantages a certain group of children." }, { "letter": "B", "text": "print writing is associated with lower academic performance." }, { "letter": "C", "text": "most teachers in the UK prefer a traditional approach to handwriting." }] },
-    { "id": 27, "part": 3, "kind": "choice", "prompt": "According to the students, what impact does poor handwriting have on exam performance?", "options": ["A", "B", "C"], "choices": [{ "letter": "A", "text": "There is evidence to suggest grades are affected by poor handwriting." }, { "letter": "B", "text": "Neat handwriting is less important now than it used to be." }, { "letter": "C", "text": "Candidates write more slowly and produce shorter answers." }] },
-    { "id": 28, "part": 3, "kind": "choice", "prompt": "What prediction does the man make about the future of handwriting?", "options": ["A", "B", "C"], "choices": [{ "letter": "A", "text": "Touch typing will be taught before writing by hand." }, { "letter": "B", "text": "Children will continue to learn to write by hand." }, { "letter": "C", "text": "People will dislike handwriting on digital devices." }] },
-    { "id": 29, "part": 3, "kind": "choice", "prompt": "The woman is concerned that relying on digital devices has made it difficult for her to", "options": ["A", "B", "C"], "choices": [{ "letter": "A", "text": "take detailed notes." }, { "letter": "B", "text": "spell and punctuate." }, { "letter": "C", "text": "read old documents." }] },
-    { "id": 30, "part": 3, "kind": "choice", "prompt": "How do the students feel about their own handwriting?", "options": ["A", "B", "C"], "choices": [{ "letter": "A", "text": "concerned they are unable to write quickly" }, { "letter": "B", "text": "embarrassed by comments made about it" }, { "letter": "C", "text": "regretful that they have lost the habit" }] },
-    { "id": 31, "part": 4, "kind": "text", "prompt": "Birds of prey destroy … and other rodents", "wordLimit": 1 },
-    { "id": 32, "part": 4, "kind": "text", "prompt": "They help prevent farmers from being bitten by … ", "wordLimit": 1 },
-    { "id": 33, "part": 4, "kind": "text", "prompt": "They now support the economy by encouraging … ", "wordLimit": 1 },
-    { "id": 34, "part": 4, "kind": "text", "prompt": "Birds may be accidentally killed by … when hunting or sleeping", "wordLimit": 1 },
-    { "id": 35, "part": 4, "kind": "text", "prompt": "Killed by electrocution from power lines, especially during times of high … ", "wordLimit": 1 },
-    { "id": 36, "part": 4, "kind": "text", "prompt": "Local farmers may illegally shoot them or … them", "wordLimit": 1 },
-    { "id": 37, "part": 4, "kind": "text", "prompt": "Protecting chickens: providing a … for chickens (expensive)", "wordLimit": 1 },
-    { "id": 38, "part": 4, "kind": "text", "prompt": "Frightening birds of prey by keeping a … ", "wordLimit": 1 },
-    { "id": 39, "part": 4, "kind": "text", "prompt": "Frightening birds of prey by making a … (e.g. with metal objects)", "wordLimit": 1 },
-    { "id": 40, "part": 4, "kind": "text", "prompt": "A … of methods is usually most effective", "wordLimit": 1 }
+    {
+      "id": 1,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Accommodation: … Hotel on George Street",
+      "wordLimit": 1
+    },
+    {
+      "id": 2,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Cost of family room per night: £… (approx.)",
+      "wordLimit": 1
+    },
+    {
+      "id": 3,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Recommended trips: a … tour of the city centre (starts in Carlton Square)",
+      "wordLimit": 1
+    },
+    {
+      "id": 4,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Recommended trips: a trip by … to the old fort",
+      "wordLimit": 1
+    },
+    {
+      "id": 5,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Science Museum: best day to visit is … ",
+      "wordLimit": 1
+    },
+    {
+      "id": 6,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Science Museum: see the exhibition about … which opens soon",
+      "wordLimit": 1
+    },
+    {
+      "id": 7,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Clacton Market: good for … food",
+      "wordLimit": 1
+    },
+    {
+      "id": 8,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Clacton Market: need to have lunch before … p.m.",
+      "wordLimit": 1
+    },
+    {
+      "id": 9,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Theatre tickets: save up to …% on ticket prices at bargaintickets.com",
+      "wordLimit": 1
+    },
+    {
+      "id": 10,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Blakewell Gardens: climb Telegraph Hill to see a view of the … ",
+      "wordLimit": 1
+    },
+    {
+      "id": 11,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Things the speaker says about visiting the football stadium with children (first)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 12,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Things the speaker says about visiting the football stadium with children (second)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 13,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Features of the stadium tour that are new this year (first)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 14,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Features of the stadium tour that are new this year (second)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 15,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "1870",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 16,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "1874",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 17,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "1875",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 18,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "1877",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 19,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "1878",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 20,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "1880",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 21,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Benefits of learning to write both students found surprising (first)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 22,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Benefits of learning to write both students found surprising (second)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 23,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Handwriting problems for children with dyspraxia that are easiest to correct (first)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 24,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Handwriting problems for children with dyspraxia that are easiest to correct (second)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 25,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "What does the woman say about using laptops to teach writing to children with dyslexia?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Children often lack motivation to learn that way."
+        },
+        {
+          "letter": "B",
+          "text": "Children become fluent relatively quickly."
+        },
+        {
+          "letter": "C",
+          "text": "Children react more positively if they make a mistake."
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "When discussing whether to teach cursive or print writing, the woman thinks that",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "cursive writing disadvantages a certain group of children."
+        },
+        {
+          "letter": "B",
+          "text": "print writing is associated with lower academic performance."
+        },
+        {
+          "letter": "C",
+          "text": "most teachers in the UK prefer a traditional approach to handwriting."
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "According to the students, what impact does poor handwriting have on exam performance?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "There is evidence to suggest grades are affected by poor handwriting."
+        },
+        {
+          "letter": "B",
+          "text": "Neat handwriting is less important now than it used to be."
+        },
+        {
+          "letter": "C",
+          "text": "Candidates write more slowly and produce shorter answers."
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "What prediction does the man make about the future of handwriting?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Touch typing will be taught before writing by hand."
+        },
+        {
+          "letter": "B",
+          "text": "Children will continue to learn to write by hand."
+        },
+        {
+          "letter": "C",
+          "text": "People will dislike handwriting on digital devices."
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "The woman is concerned that relying on digital devices has made it difficult for her to",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "take detailed notes."
+        },
+        {
+          "letter": "B",
+          "text": "spell and punctuate."
+        },
+        {
+          "letter": "C",
+          "text": "read old documents."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "How do the students feel about their own handwriting?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "concerned they are unable to write quickly"
+        },
+        {
+          "letter": "B",
+          "text": "embarrassed by comments made about it"
+        },
+        {
+          "letter": "C",
+          "text": "regretful that they have lost the habit"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Birds of prey destroy … and other rodents",
+      "wordLimit": 1
+    },
+    {
+      "id": 32,
+      "part": 4,
+      "kind": "text",
+      "prompt": "They help prevent farmers from being bitten by … ",
+      "wordLimit": 1
+    },
+    {
+      "id": 33,
+      "part": 4,
+      "kind": "text",
+      "prompt": "They now support the economy by encouraging … ",
+      "wordLimit": 1
+    },
+    {
+      "id": 34,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Birds may be accidentally killed by … when hunting or sleeping",
+      "wordLimit": 1
+    },
+    {
+      "id": 35,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Killed by electrocution from power lines, especially during times of high … ",
+      "wordLimit": 1
+    },
+    {
+      "id": 36,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Local farmers may illegally shoot them or … them",
+      "wordLimit": 1
+    },
+    {
+      "id": 37,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Protecting chickens: providing a … for chickens (expensive)",
+      "wordLimit": 1
+    },
+    {
+      "id": 38,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Frightening birds of prey by keeping a … ",
+      "wordLimit": 1
+    },
+    {
+      "id": 39,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Frightening birds of prey by making a … (e.g. with metal objects)",
+      "wordLimit": 1
+    },
+    {
+      "id": 40,
+      "part": 4,
+      "kind": "text",
+      "prompt": "A … of methods is usually most effective",
+      "wordLimit": 1
+    }
+  ],
+  "layout": [
+    {
+      "part": 0,
+      "from": 1,
+      "to": 10,
+      "nodes": [
+        [
+          "p",
+          [
+            "strong",
+            "Complete the notes below."
+          ]
+        ],
+        [
+          "p",
+          "Write ",
+          [
+            "strong",
+            "ONE WORD AND/OR A NUMBER"
+          ],
+          " for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Advice on Family Visit"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Accommodation"
+          ]
+        ],
+        [
+          "p",
+          " ",
+          {
+            "gap": 1
+          },
+          " Hotel on George Street"
+        ],
+        [
+          "p",
+          "Cost of family room per night: £  ",
+          {
+            "gap": 2
+          },
+          " (approx.)"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Recommended Trips"
+          ]
+        ],
+        [
+          "p",
+          "A  ",
+          {
+            "gap": 3
+          },
+          " tour of the city centre (starts in Carlton Square)"
+        ],
+        [
+          "p",
+          "A trip by  ",
+          {
+            "gap": 4
+          },
+          " to the old fort"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Science Museum"
+          ]
+        ],
+        [
+          "p",
+          "Best day to visit:  ",
+          {
+            "gap": 5
+          }
+        ],
+        [
+          "p",
+          "See the exhibition about  ",
+          {
+            "gap": 6
+          },
+          " which opens soon"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Food"
+          ]
+        ],
+        [
+          "p",
+          "Clacton Market:"
+        ],
+        [
+          "p",
+          "– Good for  ",
+          {
+            "gap": 7
+          },
+          " food"
+        ],
+        [
+          "p",
+          "– Need to have lunch before  ",
+          {
+            "gap": 8
+          },
+          " p.m."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Theatre Tickets"
+          ]
+        ],
+        [
+          "p",
+          "Save up to  ",
+          {
+            "gap": 9
+          },
+          " % on ticket prices at bargaintickets.com"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Free Activities"
+          ]
+        ],
+        [
+          "p",
+          "Blakewell Gardens:"
+        ],
+        [
+          "p",
+          "– Roots Music Festival"
+        ],
+        [
+          "p",
+          "– Climb Telegraph Hill to see a view of the  ",
+          {
+            "gap": 10
+          }
+        ]
+      ]
+    },
+    {
+      "part": 1,
+      "from": 11,
+      "to": 12,
+      "nodes": [
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "TWO"
+          ],
+          " letters, ",
+          [
+            "strong",
+            "A-E"
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              11,
+              12
+            ],
+            "multi": true,
+            "text": [
+              "Which TWO things does the speaker say about visiting the football stadium with children?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Children can get their photo taken with a football player"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "There is a competition for children today"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Parents must stay with their children at all times"
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "Children will need sunhats and drinks"
+              },
+              {
+                "l": "E",
+                "v": "E",
+                "t": "The café has a special offer on meals for children"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 13,
+      "to": 14,
+      "nodes": [
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "TWO"
+          ],
+          " letters",
+          [
+            "strong",
+            ", A-E"
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              13,
+              14
+            ],
+            "multi": true,
+            "text": [
+              "Which TWO features of the stadium tour are new this year?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "VIP tour"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "360 cinema experience"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "audio guide"
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "dressing room tour"
+              },
+              {
+                "l": "E",
+                "v": "E",
+                "t": "tours in other languages"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 15,
+      "to": 20,
+      "nodes": [
+        [
+          "p",
+          "Which event in the history of football in the UK took place in each of the following years?"
+        ],
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "SIX"
+          ],
+          " answers from the box and write the correct letter, ",
+          [
+            "strong",
+            "A-H"
+          ],
+          ", next to Questions"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Events in the history of football"
+          ]
+        ],
+        {
+          "cards": [
+            {
+              "v": "A",
+              "t": "the introduction of pay for the players"
+            },
+            {
+              "v": "B",
+              "t": "a change to the design of the goal"
+            },
+            {
+              "v": "C",
+              "t": "the first use of lights for matches"
+            },
+            {
+              "v": "D",
+              "t": "the introduction of goalkeepers"
+            },
+            {
+              "v": "E",
+              "t": "the first international match"
+            },
+            {
+              "v": "F",
+              "t": "two changes to the rules of the game"
+            },
+            {
+              "v": "G",
+              "t": "the introduction of a fee for spectators"
+            },
+            {
+              "v": "H",
+              "t": "an agreement on the length of a game"
+            }
+          ]
+        },
+        [
+          "p",
+          " • 1870",
+          {
+            "drop": 15
+          }
+        ],
+        [
+          "p",
+          " • 1874",
+          {
+            "drop": 16
+          }
+        ],
+        [
+          "p",
+          " • 1875",
+          {
+            "drop": 17
+          }
+        ],
+        [
+          "p",
+          " • 1877",
+          {
+            "drop": 18
+          }
+        ],
+        [
+          "p",
+          " • 1878",
+          {
+            "drop": 19
+          }
+        ],
+        [
+          "p",
+          " • 1880",
+          {
+            "drop": 20
+          }
+        ]
+      ]
+    },
+    {
+      "part": 2,
+      "from": 21,
+      "to": 22,
+      "nodes": [
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "TWO"
+          ],
+          " letters,",
+          [
+            "strong",
+            " A-E"
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              21,
+              22
+            ],
+            "multi": true,
+            "text": [
+              "Which TWO benefits for children of learning to write did both students find surprising?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "improved fine motor skills"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "improved memory"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "improved concentration"
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "improved imagination"
+              },
+              {
+                "l": "E",
+                "v": "E",
+                "t": "improved spatial awareness"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 23,
+      "to": 24,
+      "nodes": [
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "TWO"
+          ],
+          " letters, ",
+          [
+            "strong",
+            "A-E"
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              23,
+              24
+            ],
+            "multi": true,
+            "text": [
+              "For children with dyspraxia, which TWO problems with handwriting do the students think are easiest to correct?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "not spacing letters correctly"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "not writing in a straight line"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "applying too much pressure when writing"
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "confusing letter shapes"
+              },
+              {
+                "l": "E",
+                "v": "E",
+                "t": "writing very slowly"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 25,
+      "to": 30,
+      "nodes": [
+        [
+          "p",
+          "Choose the correct letter, ",
+          [
+            "strong",
+            "A, B or C"
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              25
+            ],
+            "multi": false,
+            "text": [
+              "What does the woman say about using laptops to teach writing to children with dyslexia?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Children often lack motivation to learn that way"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Children become fluent relatively quickly"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Children react more positively if they make a mistake"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              26
+            ],
+            "multi": false,
+            "text": [
+              "When discussing whether to teach cursive or print writing, the woman thinks that"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "cursive writing disadvantages a certain group of children"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "print writing is associated with lower academic performance"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "most teachers in the UK prefer a traditional approach to handwriting"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              27
+            ],
+            "multi": false,
+            "text": [
+              "According to the students, what impact does poor handwriting have on exam performance?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "There is evidence to suggest grades are affected by poor handwriting"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Neat handwriting is less important now than it used to be"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Candidates write more slowly and produce shorter answers"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              28
+            ],
+            "multi": false,
+            "text": [
+              "What prediction does the man make about the future of handwriting?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Touch typing will be taught before writing by hand"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Children will continue to learn to write by hand"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "People will dislike handwriting on digital devices"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              29
+            ],
+            "multi": false,
+            "text": [
+              "The woman is concerned that relying on digital devices has made it difficult for her to"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "take detailed notes"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "spell and punctuate"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "read old documents"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              30
+            ],
+            "multi": false,
+            "text": [
+              "How do the students feel about their own handwriting?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "concerned they are unable to write quickly"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "embarrassed by comments made about it"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "regretful that they have lost the habit"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "from": 31,
+      "to": 40,
+      "nodes": [
+        [
+          "p",
+          [
+            "strong",
+            "Complete the notes below."
+          ]
+        ],
+        [
+          "p",
+          "Write ",
+          [
+            "strong",
+            "ONE WORD ONLY"
+          ],
+          " for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Research in the Area Around the Chembe Bird Sanctuary"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "The importance of birds of prey to local communities"
+          ]
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "They destroy  ",
+            {
+              "gap": 31
+            },
+            " and other rodents."
+          ],
+          " ",
+          [
+            "li",
+            "They help prevent farmers from being bitten by  ",
+            {
+              "gap": 32
+            },
+            "."
+          ],
+          " ",
+          [
+            "li",
+            "They have been an important part of local culture for many years."
+          ],
+          " ",
+          [
+            "li",
+            "They now support the economy by encouraging  ",
+            {
+              "gap": 33
+            },
+            " in the area."
+          ],
+          " "
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Falling numbers of birds of prey"
+          ]
+        ],
+        [
+          "p",
+          "– The birds may be accidentally killed:"
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "By  ",
+            {
+              "gap": 34
+            },
+            " when hunting or sleeping."
+          ],
+          " ",
+          [
+            "li",
+            "By electrocution from power lines, especially during times of high  ",
+            {
+              "gap": 35
+            },
+            "."
+          ],
+          " "
+        ],
+        [
+          "p",
+          "– Local farmers may illegally shoot them or  ",
+          {
+            "gap": 36
+          },
+          " them."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Ways of protecting chickens from birds of prey"
+          ]
+        ],
+        [
+          "p",
+          "– Clearing away vegetation (unhelpful)."
+        ],
+        [
+          "p",
+          "– Providing a  ",
+          {
+            "gap": 37
+          },
+          " for chickens (expensive)."
+        ],
+        [
+          "p",
+          "– Frightening birds of prey by:"
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "Keeping a  ",
+            {
+              "gap": 38
+            },
+            "."
+          ],
+          " ",
+          [
+            "li",
+            "Making a  ",
+            {
+              "gap": 39
+            },
+            " (e.g., with metal objects)."
+          ],
+          " "
+        ],
+        [
+          "p",
+          "– A  ",
+          {
+            "gap": 40
+          },
+          " of methods is usually most effective."
+        ]
+      ]
+    }
   ]
 }

@@ -757,5 +757,1014 @@
       "title": "AI in government, medicine and the law",
       "text": "Neural networks are a promising area of AI technology for governments. However, many politicians overestimate their capabilities, believing that the mere addition of a neural network will produce solutions and promote {30}. Most public sector organisations have not set up the necessary {31} to manage the huge amount of data required to enable AI to function. Complex bureaucracy is another issue, as each person involved needs {32} to access the relevant data, which is often spread across different departments. But the main problem is that few public sector employees have the {33} to take full advantage of machine intelligence. The medical profession experimented with an AI programme, but their experts had little faith in its {34}, and the programme was abandoned. US courts also abandoned the use of algorithms when it was found that these reflected and magnified the existing {35} within the legal profession."
     }
+  ],
+  "layout": [
+    {
+      "part": 0,
+      "from": 1,
+      "to": 5,
+      "nodes": [
+        [
+          "p",
+          "Complete the table below."
+        ],
+        [
+          "p",
+          "Choose ONE WORD ONLY from the passage for each answer."
+        ],
+        [
+          "table",
+          " ",
+          [
+            "thead",
+            " ",
+            [
+              "tr",
+              " ",
+              [
+                "th",
+                {
+                  "colspan": 3
+                },
+                "Research into sleep and dreaming"
+              ],
+              " "
+            ],
+            " ",
+            [
+              "tr",
+              " ",
+              [
+                "th"
+              ],
+              " ",
+              [
+                "th",
+                "Research findings"
+              ],
+              " ",
+              [
+                "th",
+                "Comment"
+              ],
+              " "
+            ],
+            " "
+          ],
+          " ",
+          [
+            "tbody",
+            " ",
+            [
+              "tr",
+              " ",
+              [
+                "td",
+                "Humans"
+              ],
+              " ",
+              [
+                "td",
+                " ",
+                [
+                  "ul",
+                  " ",
+                  [
+                    "li",
+                    "humans experience REM sleep and non-REM sleep"
+                  ],
+                  " ",
+                  [
+                    "li",
+                    "in REM sleep, the eyes and muscles move"
+                  ],
+                  " "
+                ],
+                " "
+              ],
+              " ",
+              [
+                "td"
+              ],
+              " "
+            ],
+            " ",
+            [
+              "tr",
+              " ",
+              [
+                "td",
+                " ",
+                {
+                  "gap": 1
+                }
+              ],
+              " ",
+              [
+                "td",
+                " ",
+                [
+                  "ul",
+                  " ",
+                  [
+                    "li",
+                    "similar brain patterns were observed when active and sleeping"
+                  ],
+                  " "
+                ],
+                " "
+              ],
+              " ",
+              [
+                "td",
+                "indicative of dreaming"
+              ],
+              " "
+            ],
+            " ",
+            [
+              "tr",
+              " ",
+              [
+                "td",
+                "Pigeons"
+              ],
+              " ",
+              [
+                "td",
+                " ",
+                [
+                  "ul",
+                  " ",
+                  [
+                    "li",
+                    "when sleeping, pigeons displayed activity in parts of the brain that deal with  ",
+                    {
+                      "gap": 2
+                    },
+                    " input"
+                  ],
+                  " "
+                ],
+                " "
+              ],
+              " ",
+              [
+                "td",
+                "may have been dreaming of flying"
+              ],
+              " "
+            ],
+            " ",
+            [
+              "tr",
+              " ",
+              [
+                "td",
+                "Whales and dolphins"
+              ],
+              " ",
+              [
+                "td",
+                " ",
+                [
+                  "ul",
+                  " ",
+                  [
+                    "li",
+                    "still have  ",
+                    {
+                      "gap": 3
+                    },
+                    " their brain awake when they sleep"
+                  ],
+                  " ",
+                  [
+                    "li",
+                    "don't experience REM sleep, as this could affect their sensitivity to  ",
+                    {
+                      "gap": 4
+                    }
+                  ],
+                  " "
+                ],
+                " "
+              ],
+              " ",
+              [
+                "td",
+                "their dreams are probably not very  ",
+                {
+                  "gap": 5
+                }
+              ],
+              " "
+            ],
+            " "
+          ],
+          " "
+        ]
+      ]
+    },
+    {
+      "part": 0,
+      "from": 6,
+      "to": 13,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the information given in Reading Passage 1?"
+        ],
+        [
+          "p",
+          "Write"
+        ],
+        [
+          "p",
+          "TRUE if the statement agrees with the information"
+        ],
+        [
+          "p",
+          "FALSE if the statement contradicts the information"
+        ],
+        [
+          "p",
+          "NOT GIVEN if there is no information on this"
+        ],
+        {
+          "choice": {
+            "q": [
+              6
+            ],
+            "multi": false,
+            "text": [
+              "Dreaming about past experiences helps us to create lasting memories of them."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              7
+            ],
+            "multi": false,
+            "text": [
+              "It is now possible to tell what type of dream a dog is having."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              8
+            ],
+            "multi": false,
+            "text": [
+              "David Scheel's documentary was influential on other research into the sleeping patterns of octopuses."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              9
+            ],
+            "multi": false,
+            "text": [
+              "While it was asleep, the octopus called Costello reacted as if it was hunting."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              10
+            ],
+            "multi": false,
+            "text": [
+              "Scheel believes more research into octopuses' dreams should be carried out."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              11
+            ],
+            "multi": false,
+            "text": [
+              "We may soon be able to share the dreams of other human beings."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              12
+            ],
+            "multi": false,
+            "text": [
+              "Hearing may be an important part of the dreams of some animals."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              13
+            ],
+            "multi": false,
+            "text": [
+              "Interest in the reasons why humans dream has increased greatly in recent times."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 14,
+      "to": 19,
+      "nodes": [
+        [
+          "p",
+          "Reading Passage 2 has seven paragraphs, A-G."
+        ],
+        [
+          "p",
+          "Which paragraph contains the following information?"
+        ],
+        {
+          "match": {
+            "letters": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G"
+            ],
+            "rows": [
+              {
+                "q": 14,
+                "text": [
+                  "a mention of the uncertainty regarding the purpose of certain objects"
+                ]
+              },
+              {
+                "q": 15,
+                "text": [
+                  "the likelihood that a climatic factor increased the problems Mapungubwe faced"
+                ]
+              },
+              {
+                "q": 16,
+                "text": [
+                  "a mention of the location where members of the king's family are thought to have lived"
+                ]
+              },
+              {
+                "q": 17,
+                "text": [
+                  "a reference to people who brought goods by ship"
+                ]
+              },
+              {
+                "q": 18,
+                "text": [
+                  "an estimate of the size to which the Mapungubwe community grew"
+                ]
+              },
+              {
+                "q": 19,
+                "text": [
+                  "a mention of agricultural produce being exchanged for other items"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 20,
+      "to": 21,
+      "nodes": [
+        [
+          "p",
+          "Choose TWO letters, A-E."
+        ],
+        {
+          "choice": {
+            "q": [
+              20,
+              21
+            ],
+            "multi": true,
+            "text": [
+              "The archaeological record reveals information about gold and the kingdom of Mapungubwe. Which TWO pieces of information are mentioned by the writer?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Not everyone in Mapungubwe used gold as a form of payment."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Items of gold were placed close to where Mapungubwe kings were buried."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "The most valuable item discovered in Mapungubwe was a sceptre made of gold."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "The way gold was decorated in Mapungubwe was also practised in another kingdom."
+              },
+              {
+                "l": "E",
+                "v": "E",
+                "t": "Working with gold was a respected occupation in the Mapungubwe community."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 22,
+      "to": 26,
+      "nodes": [
+        [
+          "p",
+          "Complete the summary below."
+        ],
+        [
+          "p",
+          "Choose ONE WORD ONLY from the passage for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Archaeological discoveries"
+          ]
+        ],
+        [
+          "p",
+          "The Mapungubwe community's  ",
+          {
+            "gap": 22
+          },
+          " is indicated by the amount of professionally made pottery discovered at the site. Many of these objects, such as beakers and bowls, are highly decorated and have been marked with stamps. Other finds include round ceramic objects,  ",
+          {
+            "gap": 23
+          },
+          " and figures of various animals, as well as models of people with stretched  ",
+          {
+            "gap": 24
+          },
+          " . It is possible that these had a role in ceremonies to honour  ",
+          {
+            "gap": 25
+          },
+          " . In addition, pieces of  ",
+          {
+            "gap": 26
+          },
+          " made from a local metal have been found at the site."
+        ]
+      ]
+    },
+    {
+      "part": 2,
+      "from": 27,
+      "to": 29,
+      "nodes": [
+        [
+          "p",
+          "Choose the correct letter, A, B, C or D."
+        ],
+        {
+          "choice": {
+            "q": [
+              27
+            ],
+            "multi": false,
+            "text": [
+              "What is the writer doing in the first paragraph?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "predicting the future impact of AI"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "describing a public perception of AI"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "outlining some possible benefits of AI"
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "highlighting the breadth of the influence of AI"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              28
+            ],
+            "multi": false,
+            "text": [
+              "When discussing AI solutionism in the second paragraph, the writer"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "points out a risk involved."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "specifies its probable origins."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "mentions its chief supporters."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "weighs up some pros and cons."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              29
+            ],
+            "multi": false,
+            "text": [
+              "In the fourth paragraph, the writer suggests that many politicians may"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "have failed to appreciate the true potential of AI initiatives."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "have misunderstood the function of the machine-learning sector."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "be unaware of the challenges of implementing national AI initiatives."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "be too keen to enter the race to dominate the machine-learning sector."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 30,
+      "to": 35,
+      "nodes": [
+        [
+          "p",
+          "Complete the summary using the list of words, A-I, below."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "AI in government, medicine and the law"
+          ]
+        ],
+        [
+          "p",
+          "Neural networks are a promising area of AI technology for governments. However, many politicians overestimate their capabilities, believing that the mere addition of a neural network will produce solutions and promote ",
+          {
+            "drop": 30
+          },
+          " ."
+        ],
+        [
+          "p",
+          "Most public sector organisations have not set up the necessary ",
+          {
+            "drop": 31
+          },
+          " to manage the huge amount of data required to enable AI to function. Complex bureaucracy is another issue, as each person involved needs ",
+          {
+            "drop": 32
+          },
+          " to access the relevant data, which is often spread across different departments. But the main problem is that few public sector employees have the ",
+          {
+            "drop": 33
+          },
+          " to take full advantage of machine intelligence."
+        ],
+        [
+          "p",
+          "The medical profession experimented with an AI programme, but their experts had little faith in its ",
+          {
+            "drop": 34
+          },
+          ", and the programme was abandoned. US courts also abandoned the use of algorithms when it was found that these reflected and magnified the existing ",
+          {
+            "drop": 35
+          },
+          " within the legal profession."
+        ],
+        {
+          "cards": [
+            {
+              "v": "A",
+              "t": "reliability"
+            },
+            {
+              "v": "B",
+              "t": "funding"
+            },
+            {
+              "v": "C",
+              "t": "skills"
+            },
+            {
+              "v": "D",
+              "t": "prejudices"
+            },
+            {
+              "v": "E",
+              "t": "computers"
+            },
+            {
+              "v": "F",
+              "t": "equality"
+            },
+            {
+              "v": "G",
+              "t": "framework"
+            },
+            {
+              "v": "H",
+              "t": "confidentiality"
+            },
+            {
+              "v": "I",
+              "t": "approval"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 36,
+      "to": 39,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the claims of the writer in Reading Passage 3?"
+        ],
+        [
+          "p",
+          "Write"
+        ],
+        [
+          "p",
+          "YES if the statement agrees with the claims of the writer"
+        ],
+        [
+          "p",
+          "NO if the statement contradicts the claims of the writer"
+        ],
+        [
+          "p",
+          "NOT GIVEN if it is impossible to say what the writer thinks about this"
+        ],
+        {
+          "choice": {
+            "q": [
+              36
+            ],
+            "multi": false,
+            "text": [
+              "Stuart Russell's proposals regarding the use of AI are impractical."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              37
+            ],
+            "multi": false,
+            "text": [
+              "Rodney Brooks' view has attracted unfair criticism from supporters of AI."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              38
+            ],
+            "multi": false,
+            "text": [
+              "Nowadays, the need to protect AI systems is always taken into account when they are set up."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              39
+            ],
+            "multi": false,
+            "text": [
+              "In order to benefit from AI and minimise the harms, we have to explore people's concerns about its use."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 40,
+      "to": 40,
+      "nodes": [
+        [
+          "p",
+          "Choose the correct letter, A, B, C or D."
+        ],
+        {
+          "choice": {
+            "q": [
+              40
+            ],
+            "multi": false,
+            "text": [
+              "What would be a suitable subtitle for Reading Passage 3?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "How to make the most of what AI has to offer"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Why AI may not be the answer to our problems"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Why governments should not invest in AI systems"
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "How AI could improve the efficiency of the public sector"
+              }
+            ]
+          }
+        }
+      ]
+    }
   ]
 }

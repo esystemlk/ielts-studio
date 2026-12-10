@@ -689,5 +689,1047 @@
       "title": "How the research was carried out",
       "text": "The researchers started by testing Gareyev's {37}; for example, he was required to recall a string of {38} in order and also in reverse order. Although his performance was normal, scans showed an unusual amount of {39} within the areas of Gareyev's brain that are concerned with directing attention. In addition, the scans raised the possibility of unusual strength in the parts of his brain that deal with {40} input."
     }
+  ],
+  "layout": [
+    {
+      "part": 0,
+      "from": 1,
+      "to": 6,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the information given in the Reading Passage?"
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write"
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            [
+              "strong",
+              "TRUE"
+            ],
+            " if the statement agrees with the information"
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            [
+              "strong",
+              "FALSE"
+            ],
+            " if the statement contradicts the information"
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            [
+              "strong",
+              "NOT"
+            ],
+            " ",
+            [
+              "strong",
+              "GIVEN"
+            ],
+            " if there is no information on this"
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              1
+            ],
+            "multi": false,
+            "text": [
+              "Many Madagascan forests are being destroyed by attacks from insects."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              2
+            ],
+            "multi": false,
+            "text": [
+              "Loss of habitat has badly affected insectivorous bats in Madagascar."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              3
+            ],
+            "multi": false,
+            "text": [
+              "Ricardo Rocha has carried out studies of bats in different parts of the world."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              4
+            ],
+            "multi": false,
+            "text": [
+              "Habitat modification has resulted in indigenous bats in Madagascar becoming useful to farmers."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              5
+            ],
+            "multi": false,
+            "text": [
+              "The Malagasy mouse-eared bat is more common than other indigenous bat species in Madagascar."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              6
+            ],
+            "multi": false,
+            "text": [
+              "Bats may feed on paddy swarming caterpillars and grass webworms."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 0,
+      "from": 7,
+      "to": 13,
+      "nodes": [
+        [
+          "p",
+          "Complete the table below."
+        ],
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "ONE WORD ONLY"
+          ],
+          " from the passage for each answer."
+        ],
+        [
+          "table",
+          " ",
+          [
+            "tbody",
+            " ",
+            [
+              "tr",
+              " ",
+              [
+                "td",
+                {
+                  "colspan": 2
+                },
+                " ",
+                [
+                  "p",
+                  {
+                    "sub": 1
+                  },
+                  [
+                    "strong",
+                    [
+                      "strong",
+                      "The study carried out by Rocha’s team"
+                    ]
+                  ]
+                ],
+                " "
+              ],
+              " "
+            ],
+            " ",
+            [
+              "tr",
+              " ",
+              [
+                "td",
+                [
+                  "strong",
+                  "Aim"
+                ]
+              ],
+              " ",
+              [
+                "td",
+                " ",
+                [
+                  "ul",
+                  " ",
+                  [
+                    "li",
+                    "to investigate the feeding habits of bats in farmland near the Ranomafana National Park"
+                  ],
+                  " "
+                ],
+                " "
+              ],
+              " "
+            ],
+            " ",
+            [
+              "tr",
+              " ",
+              [
+                "td",
+                [
+                  "strong",
+                  "Method"
+                ]
+              ],
+              " ",
+              [
+                "td",
+                " ",
+                [
+                  "ul",
+                  " ",
+                  [
+                    "li",
+                    "ultrasonic recording to identify favourite feeding spots"
+                  ],
+                  " ",
+                  [
+                    "li",
+                    "DNA analysis of bat  ",
+                    {
+                      "gap": 7
+                    }
+                  ],
+                  " "
+                ],
+                " "
+              ],
+              " "
+            ],
+            " ",
+            [
+              "tr",
+              " ",
+              [
+                "td",
+                [
+                  "strong",
+                  "Findings"
+                ]
+              ],
+              " ",
+              [
+                "td",
+                " ",
+                [
+                  "ul",
+                  " ",
+                  [
+                    "li",
+                    "the bats"
+                  ],
+                  " "
+                ],
+                " ",
+                [
+                  "p",
+                  "– were most active in rice fields located on hills"
+                ],
+                " ",
+                [
+                  "p",
+                  "– ate pests of rice,  ",
+                  {
+                    "gap": 8
+                  },
+                  ", sugarcane, nuts and fruit"
+                ],
+                " ",
+                [
+                  "p",
+                  "– prevent the spread of disease by eating  ",
+                  {
+                    "gap": 9
+                  },
+                  " and blackflies"
+                ],
+                " ",
+                [
+                  "ul",
+                  " ",
+                  [
+                    "li",
+                    "local attitudes to bats are mixed:"
+                  ],
+                  " "
+                ],
+                " ",
+                [
+                  "p",
+                  "– they provide food rich in  ",
+                  {
+                    "gap": 10
+                  }
+                ],
+                " ",
+                [
+                  "p",
+                  "– the buildings where they roost become  ",
+                  {
+                    "gap": 11
+                  }
+                ],
+                " ",
+                [
+                  "p",
+                  "– they play an important role in local  ",
+                  {
+                    "gap": 12
+                  }
+                ]
+              ],
+              " "
+            ],
+            " ",
+            [
+              "tr",
+              " ",
+              [
+                "td",
+                [
+                  "strong",
+                  "Recommendation"
+                ]
+              ],
+              " ",
+              [
+                "td",
+                " ",
+                [
+                  "ul",
+                  " ",
+                  [
+                    "li",
+                    "farmers should provide special  ",
+                    {
+                      "gap": 13
+                    },
+                    " to support the bat population"
+                  ],
+                  " "
+                ],
+                " "
+              ],
+              " "
+            ],
+            " "
+          ],
+          " "
+        ]
+      ]
+    },
+    {
+      "part": 1,
+      "from": 14,
+      "to": 18,
+      "nodes": [
+        [
+          "p",
+          "The Reading Passage has six paragraphs, ",
+          [
+            "strong",
+            "A-F"
+          ],
+          "."
+        ],
+        [
+          "p",
+          "Which section contains the following information?"
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letter, ",
+            [
+              "strong",
+              "A-F"
+            ],
+            "."
+          ]
+        ],
+        {
+          "match": {
+            "letters": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ],
+            "rows": [
+              {
+                "q": 14,
+                "text": [
+                  "an explanation of the need for research to focus on individuals with a fairly consistent income"
+                ]
+              },
+              {
+                "q": 15,
+                "text": [
+                  "examples of the sources the database has been compiled from"
+                ]
+              },
+              {
+                "q": 16,
+                "text": [
+                  "an account of one individual’s refusal to obey an order"
+                ]
+              },
+              {
+                "q": 17,
+                "text": [
+                  "a reference to a region being particularly suited to research into the link between education and economic growth"
+                ]
+              },
+              {
+                "q": 18,
+                "text": [
+                  "examples of the items included in a list of personal possessions"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 19,
+      "to": 22,
+      "nodes": [
+        [
+          "p",
+          "Complete the summary below."
+        ],
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "ONE WORD "
+          ],
+          "from the passage for each answer."
+        ],
+        [
+          "p",
+          {
+            "sub": 1
+          },
+          [
+            "strong",
+            [
+              "strong",
+              "Demographic reconstruction of two German communities"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "The database that Ogilvie and her team have compiled sheds light on the lives of a range of individuals, as well as those of their  ",
+          {
+            "gap": 19
+          },
+          ", over a 300-year period. For example, Ana Regina and Magdalena Riethmüllerin were reprimanded for reading while they should have been paying attention to a  ",
+          {
+            "gap": 20
+          },
+          "."
+        ],
+        [
+          "p",
+          "There was also Juliana Schweickherdt, who came to the notice of the weavers’ guild in the year 1752 for breaking guild rules. As a punishment, she was later given a  ",
+          {
+            "gap": 21
+          },
+          ". Cases like this illustrate how the guilds could prevent  ",
+          {
+            "gap": 22
+          },
+          " and stop skilled people from working"
+        ]
+      ]
+    },
+    {
+      "part": 1,
+      "from": 23,
+      "to": 24,
+      "nodes": [
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "TWO"
+          ],
+          " letters, ",
+          [
+            "strong",
+            "A-E"
+          ],
+          "."
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letters."
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              23,
+              24
+            ],
+            "multi": true,
+            "text": [
+              "Which",
+              [
+                "strong",
+                "TWO"
+              ],
+              "of the following statements does the writer make about literacy rates in Section B?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Very little research has been done into the link between high literacy rates and improved earnings."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Literacy rates in Germany between 1600 and 1900 were very good."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "There is strong evidence that high literacy rates in the modern world result in economic growth."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "England is a good example of how high literacy rates helped a country industrialise."
+              },
+              {
+                "l": "E",
+                "v": "E",
+                "t": "Economic growth can help to improve literacy rates."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 25,
+      "to": 26,
+      "nodes": [
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "TWO"
+          ],
+          " letters, ",
+          [
+            "strong",
+            "A-E"
+          ],
+          "."
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letters."
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              25,
+              26
+            ],
+            "multi": true,
+            "text": [
+              "Which",
+              [
+                "strong",
+                "TWO"
+              ],
+              "of the following statements does the writer make in Section F about guilds in German-speaking Central Europe between 1600 and 1900?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "They helped young people to learn a skill."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "They were opposed to people moving to an area for work."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "They kept better records than guilds in other parts of the world."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "They opposed practices that threatened their control over a trade."
+              },
+              {
+                "l": "E",
+                "v": "E",
+                "t": "They predominantly consisted of wealthy merchants."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 27,
+      "to": 32,
+      "nodes": [
+        [
+          "p",
+          "The Reading Passage has eight paragraphs, ",
+          [
+            "strong",
+            "A-H"
+          ],
+          "."
+        ],
+        [
+          "p",
+          "Which paragraph contains the following information?"
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letter, ",
+            [
+              "strong",
+              "A-H"
+            ],
+            "."
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            [
+              "em",
+              "NB "
+            ]
+          ],
+          [
+            "em",
+            "You may use any letter more than once."
+          ]
+        ],
+        {
+          "label": {
+            "q": 27,
+            "text": []
+          }
+        },
+        {
+          "label": {
+            "q": 28,
+            "text": []
+          }
+        },
+        {
+          "label": {
+            "q": 29,
+            "text": []
+          }
+        },
+        {
+          "label": {
+            "q": 30,
+            "text": []
+          }
+        },
+        {
+          "label": {
+            "q": 31,
+            "text": []
+          }
+        },
+        {
+          "label": {
+            "q": 32,
+            "text": []
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 33,
+      "to": 36,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the information given in the Reading Passage?"
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write"
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            [
+              "strong",
+              "TRUE"
+            ],
+            " if the statement agrees with the information"
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            [
+              "strong",
+              "FALSE"
+            ],
+            " if the statement contradicts the information"
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            [
+              "strong",
+              "NOT"
+            ],
+            " ",
+            [
+              "strong",
+              "GIVEN"
+            ],
+            " if there is no information on this"
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              33
+            ],
+            "multi": false,
+            "text": [
+              "In the forthcoming games, all the participants will be blindfolded."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              34
+            ],
+            "multi": false,
+            "text": [
+              "Gareyev has won competitions in BASE jumping."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              35
+            ],
+            "multi": false,
+            "text": [
+              "UCLA is the first university to carry out research into blindfold chess players."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              36
+            ],
+            "multi": false,
+            "text": [
+              "Good chess players are likely to be able to play blindfold chess."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 37,
+      "to": 40,
+      "nodes": [
+        [
+          "p",
+          "Complete the summary below"
+        ],
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "ONE WORD ONLY "
+          ],
+          "from the passage for each answer."
+        ],
+        [
+          "p",
+          {
+            "sub": 1
+          },
+          [
+            "strong",
+            [
+              "strong",
+              "How the research was carried out"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "The researchers started by testing Gareyev’s  ",
+          {
+            "gap": 37
+          },
+          "; for example, he was required to recall a string of  ",
+          {
+            "gap": 38
+          },
+          " in order and also in reverse order. Although his performance was normal, scans showed an unusual amount of  ",
+          {
+            "gap": 39
+          },
+          " within the areas of Gareyev’s brain that are concerned with directing attention. In addition, the scans raised the possibility of unusual strength in the parts of his brain that deal with  ",
+          {
+            "gap": 40
+          },
+          " input."
+        ]
+      ]
+    }
   ]
 }

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import "./plans.css";
 import { BuyButton } from "@/components/buy-button";
-import { AccountActions, FreeCta } from "@/components/account-actions";
+import { AccountActions, FreeCta, SignedInHome } from "@/components/account-actions";
 import { PlusOffer } from "@/components/plus-offer";
 
 export const metadata: Metadata = { title: "Plans" };
@@ -10,6 +10,7 @@ export const metadata: Metadata = { title: "Plans" };
 export default function PlansPage() {
   return (
     <>
+      <SignedInHome />
       <div className="pricing">
         <header>
           <a className="wordmark" href="/dashboard"><picture className="mark"><source srcSet="/studio/logo-dark.png" media="(prefers-color-scheme: dark)" /><img src="/studio/logo.png" alt="IELTS Studio logo" width="256" height="256" /></picture><b>IELTS Studio</b><span>by Smart Labs</span></a>

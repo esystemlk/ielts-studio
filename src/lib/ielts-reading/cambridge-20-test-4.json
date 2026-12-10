@@ -777,5 +777,784 @@
       "title": "Unintended Ecological Effects of Using Guard Dogs",
       "text": "In Namibia, livestock guard dogs have been used to protect domestic animals from attacks by cheetahs. This has led to a rise in the deaths of other predators, particularly {37}. In addition, it has been suggested that the dogs could have {38} which may affect other species, and that they may reduce the amount of {39} available to certain wild animals. On the other hand, these dogs may help birds by protecting their nests. These might otherwise be threatened by predators such as {40}."
     }
+  ],
+  "layout": [
+    {
+      "part": 0,
+      "from": 1,
+      "to": 7,
+      "nodes": [
+        [
+          "p",
+          "Complete the notes below."
+        ],
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "ONE WORD ONLY"
+          ],
+          " from the passage for each answer."
+        ],
+        [
+          "p",
+          {
+            "sub": 1
+          },
+          [
+            "strong",
+            [
+              "strong",
+              "The Life and Work of Georgia O’Keeffe"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "- studied art, then worked as a  ",
+          {
+            "gap": 1
+          },
+          " in various places in the USA"
+        ],
+        [
+          "p",
+          "- created drawings using  ",
+          {
+            "gap": 2
+          },
+          " which were exhibited in New York City"
+        ],
+        [
+          "p",
+          "- moved to New York and became famous for her paintings of the city’s  ",
+          {
+            "gap": 3
+          }
+        ],
+        [
+          "p",
+          "- produced a series of innovative close-up paintings of  ",
+          {
+            "gap": 4
+          }
+        ],
+        [
+          "p",
+          "- went to New Mexico and was initially inspired to paint the many  ",
+          {
+            "gap": 5
+          },
+          " that could be found there"
+        ],
+        [
+          "p",
+          "- continued to paint various features that together formed the dramatic  ",
+          {
+            "gap": 6
+          },
+          " of New Mexico for over forty years"
+        ],
+        [
+          "p",
+          "- travelled widely by plane in later years, and painted pictures of clouds and  ",
+          {
+            "gap": 7
+          },
+          " seen from above."
+        ]
+      ]
+    },
+    {
+      "part": 0,
+      "from": 8,
+      "to": 13,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the information given in Reading Passage?"
+        ],
+        [
+          "p",
+          "Write"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "TRUE"
+          ],
+          " if the statement agrees with the information"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "FALSE"
+          ],
+          " if the statement contradicts the information"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "NOT GIVEN"
+          ],
+          " if there is no information on this"
+        ],
+        {
+          "choice": {
+            "q": [
+              8
+            ],
+            "multi": false,
+            "text": [
+              "Georgia O’Keeffe’s style was greatly influenced by the changing fashions in art over the seven decades of her career."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              9
+            ],
+            "multi": false,
+            "text": [
+              "When O’Keeffe finished high school, she had already made her mind up about the career that she wanted."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              10
+            ],
+            "multi": false,
+            "text": [
+              "Alfred Stieglitz first discovered O’Keeffe’s work when she sent some abstract drawings to his gallery in New York City."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              11
+            ],
+            "multi": false,
+            "text": [
+              "O’Keeffe was the subject of Stieglitz’s photographic work for many years."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              12
+            ],
+            "multi": false,
+            "text": [
+              "O’Keeffe’s paintings of the patio of her house in Abiquiu were among the artist’s favourite works."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              13
+            ],
+            "multi": false,
+            "text": [
+              "O’Keeffe produced a greater quantity of work during the 1950s to 1970s than at any other time in her life."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 14,
+      "to": 17,
+      "nodes": [
+        [
+          "p",
+          "Reading Passage has six paragraphs, ",
+          [
+            "strong",
+            "A–F."
+          ]
+        ],
+        [
+          "p",
+          "Which paragraph contains the following information?"
+        ],
+        [
+          "p",
+          "Write the correct letter,",
+          [
+            "strong",
+            " A–F"
+          ],
+          "."
+        ],
+        {
+          "match": {
+            "letters": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ],
+            "rows": [
+              {
+                "q": 14,
+                "text": [
+                  "how a type of plant functions as a natural protection for coastlines"
+                ]
+              },
+              {
+                "q": 15,
+                "text": [
+                  "a prediction about how long it could take to stop noticing the effects of climate change"
+                ]
+              },
+              {
+                "q": 16,
+                "text": [
+                  "a reference to the fact that a solution is particularly cost-effective"
+                ]
+              },
+              {
+                "q": 17,
+                "text": [
+                  "a mention of a technology used to locate areas most in need of intervention"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 18,
+      "to": 22,
+      "nodes": [
+        [
+          "p",
+          "Complete the sentences below."
+        ],
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "ONE WORD ONLY"
+          ],
+          " from the passage for each answer."
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "The stormwater-management programme in Miami Beach has involved the installation of efficient  ",
+            {
+              "gap": 18
+            }
+          ],
+          " ",
+          [
+            "li",
+            "The construction of  ",
+            {
+              "gap": 19
+            },
+            " was the first stage of a project to ensure the success of mangroves in Indonesia."
+          ],
+          " ",
+          [
+            "li",
+            "As a response to rising floodwaters in the Mekong Delta, a not-for-profit organisation has been building houses that can  ",
+            {
+              "gap": 20
+            },
+            "."
+          ],
+          " ",
+          [
+            "li",
+            "Rising sea levels in Bangladesh have made it necessary to introduce various  ",
+            {
+              "gap": 21
+            },
+            " that are suitable for areas of high salt content."
+          ],
+          " ",
+          [
+            "li",
+            "A project in LA has increased the number of  ",
+            {
+              "gap": 22
+            },
+            " on the city’s streets."
+          ],
+          " "
+        ]
+      ]
+    },
+    {
+      "part": 1,
+      "from": 23,
+      "to": 26,
+      "nodes": [
+        [
+          "p",
+          "Look at the following statements and the list of people below."
+        ],
+        [
+          "p",
+          "Match each statement with the correct person,"
+        ],
+        [
+          "p",
+          "Write the correct letter, ",
+          [
+            "strong",
+            "A–E"
+          ],
+          "."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "List of People"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "A."
+          ],
+          " Yanira Pineda"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "B."
+          ],
+          " Susanna Tol"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "C."
+          ],
+          " Elizabeth English"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "D."
+          ],
+          " Raisa Chowdhury"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "E."
+          ],
+          " Greg Spotts"
+        ],
+        {
+          "match": {
+            "letters": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E"
+            ],
+            "rows": [
+              {
+                "q": 23,
+                "text": [
+                  "It is essential to adopt strategies which involve and help residents of the region."
+                ]
+              },
+              {
+                "q": 24,
+                "text": [
+                  "Interventions which reduce heat are absolutely vital for our survival in this location."
+                ]
+              },
+              {
+                "q": 25,
+                "text": [
+                  "More work will need to be done in future decades to deal with the impact of rising water levels."
+                ]
+              },
+              {
+                "q": 26,
+                "text": [
+                  "The number of locations requiring action to adapt to flooding has grown in recent years."
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 27,
+      "to": 31,
+      "nodes": [
+        [
+          "p",
+          "Which paragraph contains the following information ?"
+        ],
+        [
+          "p",
+          "Write the correct letter, ",
+          [
+            "strong",
+            "A-G"
+          ],
+          "."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "NB"
+          ],
+          " You may use any letter more than once."
+        ],
+        {
+          "match": {
+            "letters": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G"
+            ],
+            "rows": [
+              {
+                "q": 27,
+                "text": [
+                  "An example of how one predator has been protected by the introduction of livestock guard dogs"
+                ]
+              },
+              {
+                "q": 28,
+                "text": [
+                  "An optimistic suggestion about the possible positive developments in the use of livestock guard dogs"
+                ]
+              },
+              {
+                "q": 29,
+                "text": [
+                  "A description of how the methods used by livestock guard dogs help to keep predators away"
+                ]
+              },
+              {
+                "q": 30,
+                "text": [
+                  "Claims by different academics that the use of livestock guard dogs is a successful way of protecting farmers’ herds"
+                ]
+              },
+              {
+                "q": 31,
+                "text": [
+                  "A reference to how livestock guard dogs gain their skills"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 32,
+      "to": 36,
+      "nodes": [
+        [
+          "p",
+          "Look at the following statements and the list of people below."
+        ],
+        [
+          "p",
+          "Match each statement with the correct person,"
+        ],
+        [
+          "p",
+          "Write the correct letter, ",
+          [
+            "strong",
+            "A–E"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "List of People"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "A."
+          ],
+          " Dan Macon"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "B."
+          ],
+          " Silvia Ribeiro"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "C."
+          ],
+          " Linda van Bommel"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "D."
+          ],
+          " Julie Young"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "E."
+          ],
+          " Bethany Smith"
+        ],
+        {
+          "match": {
+            "letters": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E"
+            ],
+            "rows": [
+              {
+                "q": 32,
+                "text": [
+                  "The use of guard dogs may save the lives of both livestock and wild animals."
+                ]
+              },
+              {
+                "q": 33,
+                "text": [
+                  "Claims of a change in behaviour from those using livestock guard dogs may not be totally accurate."
+                ]
+              },
+              {
+                "q": 34,
+                "text": [
+                  "There may be negative results if the use of livestock guard dogs is not sufficiently widespread."
+                ]
+              },
+              {
+                "q": 35,
+                "text": [
+                  "Livestock guard dogs are the best way of protecting farm animals, as long as the dogs are appropriately handled."
+                ]
+              },
+              {
+                "q": 36,
+                "text": [
+                  "Teaching a livestock guard dog how to do its work needs a different focus from teaching a house guard dog."
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 37,
+      "to": 40,
+      "nodes": [
+        [
+          "p",
+          "Complete the summary below."
+        ],
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "ONE WORD ONLY"
+          ],
+          " from the passage for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Unintended Ecological Effects of Using Guard Dogs"
+          ]
+        ],
+        [
+          "p",
+          "In Namibia, livestock guard dogs have been used to protect domestic animals from attacks by cheetahs."
+        ],
+        [
+          "p",
+          "This has led to a rise in the deaths of other predators, particularly  ",
+          {
+            "gap": 37
+          },
+          ". In addition, it has been suggested that the dogs could have  ",
+          {
+            "gap": 38
+          },
+          " which may affect other species, and that they may reduce the amount of  ",
+          {
+            "gap": 39
+          },
+          " available to certain wild animals."
+        ],
+        [
+          "p",
+          "On the other hand, these dogs may help birds by protecting their nests. These might otherwise be threatened by predators such as  ",
+          {
+            "gap": 40
+          },
+          "."
+        ]
+      ]
+    }
   ]
 }

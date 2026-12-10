@@ -743,5 +743,1151 @@
         "NOT GIVEN"
       ]
     }
+  ],
+  "layout": [
+    {
+      "part": 0,
+      "from": 1,
+      "to": 6,
+      "nodes": [
+        [
+          "p",
+          "Label the diagrams below."
+        ],
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "ONE WORD ONLY"
+          ],
+          " from the passage for each answer."
+        ],
+        [
+          "p",
+          {
+            "img": "/images/ielts/reading/cambridge-16-test-4-diagram-persian-qanat-1-3.png",
+            "alt": "Diagram of the Persian qanat method showing a hillside with vertical shafts and a water table, with blanks 1 to 3 to label."
+          },
+          " ",
+          {
+            "img": "/images/ielts/reading/cambridge-16-test-4-diagram-roman-qanat-4-6.png",
+            "alt": "Cross-section diagram of a Roman qanat shaft showing a lid, rod, plumb line and handholds/footholds, with blanks 4 to 6 to label."
+          }
+        ],
+        {
+          "label": {
+            "q": 1,
+            "text": []
+          }
+        },
+        {
+          "label": {
+            "q": 2,
+            "text": []
+          }
+        },
+        {
+          "label": {
+            "q": 3,
+            "text": []
+          }
+        },
+        {
+          "label": {
+            "q": 4,
+            "text": []
+          }
+        },
+        {
+          "label": {
+            "q": 5,
+            "text": []
+          }
+        },
+        {
+          "label": {
+            "q": 6,
+            "text": []
+          }
+        }
+      ]
+    },
+    {
+      "part": 0,
+      "from": 7,
+      "to": 10,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the information given in the Reading Passage?"
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "TRUE"
+          ],
+          " if the statement agrees with the information"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "FALSE"
+          ],
+          " if the statement contradicts the information"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "NOT"
+          ],
+          " ",
+          [
+            "strong",
+            "GIVEN"
+          ],
+          " if there is no information on this"
+        ],
+        {
+          "choice": {
+            "q": [
+              7
+            ],
+            "multi": false,
+            "text": [
+              "The counter-excavation method completely replaced the qanat method in the 6th century BCE."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              8
+            ],
+            "multi": false,
+            "text": [
+              "Only experienced builders were employed to construct a tunnel using the counter-excavation method."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              9
+            ],
+            "multi": false,
+            "text": [
+              "The information about a problem that occurred during the construction of the Saldae aqueduct system was found in an ancient book."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              10
+            ],
+            "multi": false,
+            "text": [
+              "The mistake made by the builders of the Saldae aqueduct system was that the two parts of the tunnel failed to meet."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 0,
+      "from": 11,
+      "to": 13,
+      "nodes": [
+        [
+          "p",
+          "Answer the questions below."
+        ],
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "NO MORE THAN TWO WORDS"
+          ],
+          " from the passage for each answer."
+        ],
+        {
+          "label": {
+            "q": 11,
+            "text": []
+          }
+        },
+        {
+          "label": {
+            "q": 12,
+            "text": []
+          }
+        },
+        {
+          "label": {
+            "q": 13,
+            "text": []
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 14,
+      "to": 17,
+      "nodes": [
+        [
+          "p",
+          "Choose the correct letter, ",
+          [
+            "strong",
+            "A"
+          ],
+          ", ",
+          [
+            "strong",
+            "B"
+          ],
+          ", ",
+          [
+            "strong",
+            "C"
+          ],
+          " or ",
+          [
+            "strong",
+            "D"
+          ],
+          "."
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letter."
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              14
+            ],
+            "multi": false,
+            "text": [
+              "What is the writer’s main point in the first paragraph?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Our use of technology is having a hidden effect on us."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Technology can be used to help youngsters to read."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Travellers should be encouraged to use technology on planes."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "Playing games is a more popular use of technology than reading."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              15
+            ],
+            "multi": false,
+            "text": [
+              "What main point does Sherry Turkle make about innovation?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Technological innovation has led to a reduction in print reading."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "We should pay attention to what might be lost when innovation occurs."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "We should encourage more young people to become involved in innovation."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "There is a difference between developing products and developing ideas."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              16
+            ],
+            "multi": false,
+            "text": [
+              "What point is the writer making in the fourth paragraph?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Humans have an inborn ability to read and write."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Reading can be done using many different mediums."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Writing systems make unexpected demands on the brain."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "Some brain circuits adjust to whatever is required of them."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              17
+            ],
+            "multi": false,
+            "text": [
+              "According to Mark Edmundson, the attitude of college students"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "has changed the way he teaches."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "has influenced what they select to read."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "does not worry him as much as it does others."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "does not match the views of the general public."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 18,
+      "to": 22,
+      "nodes": [
+        [
+          "p",
+          "Complete the summary using the list of words, ",
+          [
+            "strong",
+            "A-H"
+          ],
+          ", below."
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letter, ",
+            [
+              "strong",
+              "A-H"
+            ],
+            "."
+          ]
+        ],
+        [
+          "p",
+          {
+            "sub": 1
+          },
+          [
+            "strong",
+            [
+              "strong",
+              "Studies on digital screen use"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "There have been many studies on digital screen use, showing some ",
+          {
+            "drop": 18
+          },
+          " trends. Psychologist Anne Mangen gave high-school students a short story to read, half using digital and half using print mediums. Her team then used a question-and-answer technique to find out how ",
+          {
+            "drop": 19
+          },
+          " each group’s understanding of the plot was. The findings showed a clear pattern in the responses, with those who read screens finding the order of information ",
+          {
+            "drop": 20
+          },
+          " to recall."
+        ],
+        [
+          "p",
+          "Studies by Ziming Liu show that students are tending to read ",
+          {
+            "drop": 21
+          },
+          " words and phrases in a text to save time. This approach, she says, gives the reader a superficial understanding of the ",
+          {
+            "drop": 22
+          },
+          " content of material, leaving no time for thought."
+        ],
+        {
+          "cards": [
+            {
+              "v": "A",
+              "t": "fast"
+            },
+            {
+              "v": "B",
+              "t": "isolated"
+            },
+            {
+              "v": "C",
+              "t": "emotional"
+            },
+            {
+              "v": "D",
+              "t": "worrying"
+            },
+            {
+              "v": "E",
+              "t": "many"
+            },
+            {
+              "v": "F",
+              "t": "hard"
+            },
+            {
+              "v": "G",
+              "t": "combined"
+            },
+            {
+              "v": "H",
+              "t": "thorough"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 23,
+      "to": 26,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the claims of the writer in The Reading Passage?"
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            [
+              "em",
+              "YES"
+            ]
+          ],
+          [
+            "em",
+            " if the statement agrees with the claims of the writer"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            [
+              "em",
+              "NO"
+            ]
+          ],
+          [
+            "em",
+            " if the statement contradicts the claims of the writer"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            [
+              "em",
+              "NOT"
+            ]
+          ],
+          [
+            "em",
+            " ",
+            [
+              "strong",
+              "GIVEN"
+            ],
+            " if it is impossible to say what the writer thinks about this"
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              23
+            ],
+            "multi": false,
+            "text": [
+              "The medium we use to read can affect our choice of reading content."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              24
+            ],
+            "multi": false,
+            "text": [
+              "Some age groups are more likely to lose their complex reading skills than others."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              25
+            ],
+            "multi": false,
+            "text": [
+              "False information has become more widespread in today’s digital era."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              26
+            ],
+            "multi": false,
+            "text": [
+              "We still have opportunities to rectify the problems that technology is presenting."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 27,
+      "to": 32,
+      "nodes": [
+        [
+          "p",
+          "The Reading Passage has six sections, ",
+          [
+            "strong",
+            "A-F"
+          ],
+          "."
+        ],
+        [
+          "p",
+          "Choose the correct heading for each section from the list of headings below."
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct number, ",
+            [
+              "strong",
+              "i-viii"
+            ],
+            "."
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "List of Headings"
+          ]
+        ],
+        {
+          "headings": {
+            "rows": [
+              {
+                "q": 27,
+                "para": "A"
+              },
+              {
+                "q": 28,
+                "para": "B"
+              },
+              {
+                "q": 29,
+                "para": "C"
+              },
+              {
+                "q": 30,
+                "para": "D"
+              },
+              {
+                "q": 31,
+                "para": "E"
+              },
+              {
+                "q": 32,
+                "para": "F"
+              }
+            ],
+            "cards": [
+              {
+                "v": "i",
+                "t": "An increasing divergence of attitudes towards AI"
+              },
+              {
+                "v": "ii",
+                "t": "Reasons why we have more faith in human judgement than in AI"
+              },
+              {
+                "v": "iii",
+                "t": "The superiority of AI projections over those made by humans"
+              },
+              {
+                "v": "iv",
+                "t": "The process by which AI can help us make good decisions"
+              },
+              {
+                "v": "v",
+                "t": "The advantages of involving users in AI processes"
+              },
+              {
+                "v": "vi",
+                "t": "Widespread distrust of an AI innovation"
+              },
+              {
+                "v": "vii",
+                "t": "Encouraging openness about how AI functions"
+              },
+              {
+                "v": "viii",
+                "t": "A surprisingly successful AI application"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 33,
+      "to": 35,
+      "nodes": [
+        [
+          "p",
+          "Choose the correct letter, ",
+          [
+            "strong",
+            "A"
+          ],
+          ", ",
+          [
+            "strong",
+            "B"
+          ],
+          ", ",
+          [
+            "strong",
+            "C"
+          ],
+          " or ",
+          [
+            "strong",
+            "D"
+          ],
+          "."
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letter."
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              33
+            ],
+            "multi": false,
+            "text": [
+              "What is the writer doing in Section A?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "providing a solution to a concern"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "justifying an opinion about an issue"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "highlighting the existence of a problem"
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "explaining the reasons for a phenomenon"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              34
+            ],
+            "multi": false,
+            "text": [
+              "According to Section C, why might some people be reluctant to accept AI?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "They are afraid it will replace humans in decision-making jobs."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Its complexity makes them feel that they are at a disadvantage."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "They would rather wait for the technology to be tested over a period of time."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "Misunderstandings about how it works make it seem more challenging than it is."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              35
+            ],
+            "multi": false,
+            "text": [
+              "What does the writer say about the media in Section C of the text?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "It leads the public to be mistrustful of AI."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "It devotes an excessive amount of attention to AI."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Its reports of incidents involving AI are often inaccurate."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "It gives the impression that AI failures are due to designer error."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 36,
+      "to": 40,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the claims of the writer in the Reading Passage?"
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "YES"
+          ],
+          " if the statement agrees with the claims of the writer"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "NO"
+          ],
+          " if the statement contradicts the claims of the writer"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "NOT"
+          ],
+          " ",
+          [
+            "strong",
+            "GIVEN"
+          ],
+          " if it is impossible to say what the writer thinks about this"
+        ],
+        {
+          "choice": {
+            "q": [
+              36
+            ],
+            "multi": false,
+            "text": [
+              "Subjective depictions of AI in sci-fi films make people change their opinions about automation."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              37
+            ],
+            "multi": false,
+            "text": [
+              "Portrayals of AI in media and entertainment are likely to become more positive."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              38
+            ],
+            "multi": false,
+            "text": [
+              "Rejection of the possibilities of AI may have a negative effect on many people’s lives."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              39
+            ],
+            "multi": false,
+            "text": [
+              "Familiarity with AI has very little impact on people’s attitudes to the technology."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              40
+            ],
+            "multi": false,
+            "text": [
+              "AI applications which users are able to modify are more likely to gain consumer approval."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    }
   ]
 }

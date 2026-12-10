@@ -699,5 +699,908 @@
         "NOT GIVEN"
       ]
     }
+  ],
+  "layout": [
+    {
+      "part": 0,
+      "from": 1,
+      "to": 6,
+      "nodes": [
+        [
+          "p",
+          "The Reading Passage has seven paragraphs, ",
+          [
+            "strong",
+            "A-G"
+          ],
+          "."
+        ],
+        [
+          "p",
+          "Which paragraph contains the following information?"
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letter, ",
+            [
+              "strong",
+              "A-G"
+            ],
+            "."
+          ]
+        ],
+        {
+          "match": {
+            "letters": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G"
+            ],
+            "rows": [
+              {
+                "q": 1,
+                "text": [
+                  "reference to an appealing way of using dance that the writer is not proposing"
+                ]
+              },
+              {
+                "q": 2,
+                "text": [
+                  "an example of a contrast between past and present approaches to building"
+                ]
+              },
+              {
+                "q": 3,
+                "text": [
+                  "mention of an objective of both dance and engineering"
+                ]
+              },
+              {
+                "q": 4,
+                "text": [
+                  "reference to an unforeseen problem arising from ignoring the climate"
+                ]
+              },
+              {
+                "q": 5,
+                "text": [
+                  "why some measures intended to help people are being reversed"
+                ]
+              },
+              {
+                "q": 6,
+                "text": [
+                  "reference to how transport has an impact on human lives"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 0,
+      "from": 7,
+      "to": 13,
+      "nodes": [
+        [
+          "p",
+          "Complete the summary below."
+        ],
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "ONE WORD ONLY"
+          ],
+          " from the passage for each answer."
+        ],
+        [
+          "p",
+          {
+            "sub": 1
+          },
+          [
+            "strong",
+            [
+              "strong",
+              "Guard rails"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Guard rails were introduced on British roads to improve the  ",
+          {
+            "gap": 7
+          },
+          " of pedestrians, while ensuring that the movement of  ",
+          {
+            "gap": 8
+          },
+          " is not disrupted. Pedestrians are led to access points, and encouraged to cross one  ",
+          {
+            "gap": 9
+          },
+          " at a time."
+        ],
+        [
+          "p",
+          "An unintended effect is to create psychological difficulties in crossing the road, particularly for less  ",
+          {
+            "gap": 10
+          },
+          " people. Another result is that some people cross the road in a  ",
+          {
+            "gap": 11
+          },
+          " way. The guard rails separate  ",
+          {
+            "gap": 12
+          },
+          ", and make it more difficult to introduce forms of transport that are  ",
+          {
+            "gap": 13
+          }
+        ],
+        [
+          "p",
+          " "
+        ]
+      ]
+    },
+    {
+      "part": 1,
+      "from": 14,
+      "to": 17,
+      "nodes": [
+        [
+          "p",
+          "The Reading Passage has six paragraphs, ",
+          [
+            "strong",
+            "A-F"
+          ],
+          "."
+        ],
+        [
+          "p",
+          "Which paragraph contains the following information?"
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letter, ",
+            [
+              "strong",
+              "A-F"
+            ],
+            "."
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            [
+              "em",
+              "NB"
+            ]
+          ],
+          [
+            "em",
+            " You may use any letter more than once."
+          ]
+        ],
+        {
+          "match": {
+            "letters": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ],
+            "rows": [
+              {
+                "q": 14,
+                "text": [
+                  "a reference to how further disappearance of multiple species could be avoided."
+                ]
+              },
+              {
+                "q": 15,
+                "text": [
+                  "explanation of a way of reproducing an extinct animal using the DNA of only that species"
+                ]
+              },
+              {
+                "q": 16,
+                "text": [
+                  "reference to a habitat which has suffered following the extinction of a species"
+                ]
+              },
+              {
+                "q": 17,
+                "text": [
+                  "mention of the exact point at which a particular species became extinct"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 18,
+      "to": 22,
+      "nodes": [
+        [
+          "p",
+          "Complete the summary below."
+        ],
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "NO MORE THAN TWO WORDS"
+          ],
+          " from the passage for each answer."
+        ],
+        [
+          "p",
+          {
+            "sub": 1
+          },
+          [
+            "strong",
+            [
+              "strong",
+              "The woolly mammoth revival project"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Professor George Church and his team are trying to identify the  ",
+          {
+            "gap": 18
+          },
+          " which enabled mammoths to live in the tundra. The findings could help preserve the mammoth’s close relative, the endangered Asian elephant."
+        ],
+        [
+          "p",
+          "According to Church, introducing Asian elephants to the tundra would involve certain physical adaptations to minimise  ",
+          {
+            "gap": 19
+          },
+          ". To survive in the tundra, the species would need to have the mammoth-like features of thicker hair,  ",
+          {
+            "gap": 20
+          },
+          " of a reduced size and more  ",
+          {
+            "gap": 21
+          }
+        ],
+        [
+          "p",
+          "Repopulating the tundra with mammoths or Asian elephant/mammoth hybrids would also have an impact on the environment, which could help to reduce temperatures and decrease  ",
+          {
+            "gap": 22
+          }
+        ]
+      ]
+    },
+    {
+      "part": 1,
+      "from": 23,
+      "to": 26,
+      "nodes": [
+        [
+          "p",
+          "Look at the following statements and the list of people below."
+        ],
+        [
+          "p",
+          "Match each statement with the correct person, ",
+          [
+            "strong",
+            "A"
+          ],
+          ", ",
+          [
+            "strong",
+            "B"
+          ],
+          " or ",
+          [
+            "strong",
+            "C"
+          ],
+          "."
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letter, ",
+            [
+              "strong",
+              "A"
+            ],
+            ", ",
+            [
+              "strong",
+              "B"
+            ],
+            " or ",
+            [
+              "strong",
+              "C"
+            ],
+            "."
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            [
+              "em",
+              "NB"
+            ]
+          ],
+          [
+            "em",
+            " You may use any letter more than once."
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "List of People"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "A"
+          ],
+          " Ben Novak"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "B"
+          ],
+          " Michael Archer"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "C"
+          ],
+          " Beth Shapiro"
+        ],
+        {
+          "match": {
+            "letters": [
+              "A",
+              "B",
+              "C"
+            ],
+            "rows": [
+              {
+                "q": 23,
+                "text": [
+                  "Reintroducing an extinct species to its original habitat could improve the health of a particular species living there."
+                ]
+              },
+              {
+                "q": 24,
+                "text": [
+                  "It is important to concentrate on the causes of an animal’s extinction."
+                ]
+              },
+              {
+                "q": 25,
+                "text": [
+                  "A species brought back from extinction could have an important beneficial impact on the vegetation of its habitat."
+                ]
+              },
+              {
+                "q": 26,
+                "text": [
+                  "Our current efforts at preserving biodiversity are insufficient."
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 27,
+      "to": 31,
+      "nodes": [
+        [
+          "p",
+          "Choose the correct letter, ",
+          [
+            "strong",
+            "A"
+          ],
+          ", ",
+          [
+            "strong",
+            "B"
+          ],
+          ", ",
+          [
+            "strong",
+            "C"
+          ],
+          " or ",
+          [
+            "strong",
+            "D"
+          ],
+          "."
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letter."
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              27
+            ],
+            "multi": false,
+            "text": [
+              "When referring to laughter in the first paragraphs, the writer emphasises"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "its impact on language."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "its function in human culture."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "its value to scientific research."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "its universality in animal societies."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              28
+            ],
+            "multi": false,
+            "text": [
+              "What does the writer suggest about Charley Douglass?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "He understood the importance of enjoying humour in a group setting."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "He believed that TV viewers at home needed to be told when to laugh."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "He wanted his shows to appeal to audiences across the social spectrum."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "He preferred shows where audiences were present in the recording studio."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              29
+            ],
+            "multi": false,
+            "text": [
+              "What makes the Santa Cruz study particularly significant?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "the various different types of laughter that were studied"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "the similar results produced by a wide range of cultures"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "the number of different academic disciplines involved"
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "the many kinds of people whose laughter was recorded"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              30
+            ],
+            "multi": false,
+            "text": [
+              "Which of the following happened in the San Diego study?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Some participants became very upset."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Participants exchanged roles."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Participants who had not met before became friends."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "Some participants were unable to laugh."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              31
+            ],
+            "multi": false,
+            "text": [
+              "In the fifth paragraph, what did the results of the San Diego study suggest?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "It is clear whether a dominant laugh is produced by a high- or low-status person."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Low-status individuals in a position of power will still produce submissive laughs."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "The submissive laughs of low- and high-status individuals are surprisingly similar."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "High-status individuals can always be identified by their way of laughing."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 32,
+      "to": 36,
+      "nodes": [
+        [
+          "p",
+          "Complete the summary using the list of words, ",
+          [
+            "strong",
+            "A-H"
+          ],
+          ", below."
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letter, ",
+            [
+              "strong",
+              "A-H"
+            ],
+            "."
+          ]
+        ],
+        [
+          "p",
+          {
+            "sub": 1
+          },
+          [
+            "strong",
+            [
+              "strong",
+              "The benefits of humour"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "In one study at Australian National University, randomly chosen groups of participants were shown one of three videos, each designed to generate a different kind of ",
+          {
+            "drop": 32
+          },
+          ". When all participants were then given a deliberately frustrating task to do, it was found that those who had watched the ",
+          {
+            "drop": 33
+          },
+          " video persisted with the task for longer and tried harder to accomplish the task than either of the other two groups."
+        ],
+        [
+          "p",
+          "A second study in which participants were asked to perform a particularly ",
+          {
+            "drop": 34
+          },
+          " task produced similar results. According to researchers David Cheng and Lu Wang, these findings suggest that humour not only reduces ",
+          {
+            "drop": 35
+          },
+          " and helps build social connections but it may also have a ",
+          {
+            "drop": 36
+          },
+          " effect on the body and mind."
+        ],
+        {
+          "cards": [
+            {
+              "v": "A",
+              "t": "laughter"
+            },
+            {
+              "v": "B",
+              "t": "relaxing"
+            },
+            {
+              "v": "C",
+              "t": "boring"
+            },
+            {
+              "v": "D",
+              "t": "anxiety"
+            },
+            {
+              "v": "E",
+              "t": "stimulating"
+            },
+            {
+              "v": "F",
+              "t": "emotion"
+            },
+            {
+              "v": "G",
+              "t": "enjoyment"
+            },
+            {
+              "v": "H",
+              "t": "amusing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 37,
+      "to": 40,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the information given in the Reading Passage?"
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "TRUE"
+          ],
+          " if the statement agrees with the claims of the writer"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "FALSE"
+          ],
+          " if the statement contradicts the claims of the writer"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "NOT"
+          ],
+          " ",
+          [
+            "strong",
+            "GIVEN"
+          ],
+          " if it is impossible to say what the writer thinks about this"
+        ],
+        {
+          "choice": {
+            "q": [
+              37
+            ],
+            "multi": false,
+            "text": [
+              "Participants in the Santa Cruz study were more accurate at identifying the laughs of friends than those of strangers."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              38
+            ],
+            "multi": false,
+            "text": [
+              "The researchers in the San Diego study were correct in their predictions regarding the behaviour of the high-status individuals."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              39
+            ],
+            "multi": false,
+            "text": [
+              "The participants in the Australian National University study were given a fixed amount of time to complete the task focusing on employee profiles."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              40
+            ],
+            "multi": false,
+            "text": [
+              "Cheng and Wang’s conclusions were in line with established notions regarding task performance."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    }
   ]
 }

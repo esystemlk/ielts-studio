@@ -796,5 +796,1038 @@
       "title": "A birthday gift",
       "text": "Peter Bellerby's plan to give his father a globe for his birthday was an unexpectedly {27} for which he had to overcome {28}. He soon learnt that a straightforward {29} would not be possible. Some {30} that had been intended for {31} were available, as were some expensive antique globes, but these were beyond his budget. He even travelled to places where people might still have the {32}, but Bellerby could not find what he wanted."
     }
+  ],
+  "layout": [
+    {
+      "part": 0,
+      "from": 1,
+      "to": 7,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the information given in Reading Passage 1?"
+        ],
+        {
+          "choice": {
+            "q": [
+              1
+            ],
+            "multi": false,
+            "text": [
+              "Water hyacinth was introduced as a decorative plant in east Africa."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              2
+            ],
+            "multi": false,
+            "text": [
+              "Fishermen took some water hyacinth plants to Lake Victoria."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              3
+            ],
+            "multi": false,
+            "text": [
+              "It is now difficult to force boats through the thick water hyacinth on Lake Victoria."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              4
+            ],
+            "multi": false,
+            "text": [
+              "Chemicals produced by the water hyacinth plants are affecting the numbers of fish in Lake Victoria."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              5
+            ],
+            "multi": false,
+            "text": [
+              "Cooking with charcoal has been proved to be even worse for people's health than cooking with wood."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              6
+            ],
+            "multi": false,
+            "text": [
+              "People found it impossible to remove much water hyacinth from Lake Victoria."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              7
+            ],
+            "multi": false,
+            "text": [
+              "Scientists started investigating the possibility of using water hyacinth to generate biogas in the last century."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 0,
+      "from": 8,
+      "to": 10,
+      "nodes": [
+        [
+          "p",
+          "Complete the flow-chart below."
+        ],
+        [
+          "p",
+          "Choose NO MORE THAN TWO WORDS from the passage for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Generating biogas for domestic use in Dunga"
+          ]
+        ],
+        [
+          "p",
+          "First, place water hyacinth together with some  ",
+          {
+            "gap": 8
+          },
+          " into a digester"
+        ],
+        [
+          "p",
+          "↓"
+        ],
+        [
+          "p",
+          "Leave the mixture until the  ",
+          {
+            "gap": 9
+          },
+          " is completed"
+        ],
+        [
+          "p",
+          "↓"
+        ],
+        [
+          "p",
+          "Capture the gas emitted by the digester and use  ",
+          {
+            "gap": 10
+          },
+          " to transport it to individual homes"
+        ],
+        [
+          "p",
+          "↓"
+        ],
+        [
+          "p",
+          "Then use the gas for cooking as well as making water fit for human consumption"
+        ]
+      ]
+    },
+    {
+      "part": 0,
+      "from": 11,
+      "to": 13,
+      "nodes": [
+        [
+          "p",
+          "Complete the notes below."
+        ],
+        [
+          "p",
+          "Choose ONE WORD ONLY from the passage for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Cooking with biogas in Dunga"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Benefits for the women in the village of cooking with biogas"
+          ]
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "no need for them to spend so much  ",
+            {
+              "gap": 11
+            },
+            " collecting fuel"
+          ],
+          " ",
+          [
+            "li",
+            "they can focus on different tasks that bring in  ",
+            {
+              "gap": 12
+            }
+          ],
+          " ",
+          [
+            "li",
+            "they are less likely to experience certain diseases connected to burning wood"
+          ],
+          " "
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Drawbacks of changing to biogas"
+          ]
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "the  ",
+            {
+              "gap": 13
+            },
+            " of the digesters is beyond the reach of most villages"
+          ],
+          " "
+        ]
+      ]
+    },
+    {
+      "part": 1,
+      "from": 14,
+      "to": 19,
+      "nodes": [
+        [
+          "p",
+          "Complete the summary using the list of words, A-J, below."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Multilingualism in Delhi"
+          ]
+        ],
+        [
+          "p",
+          "The city of Delhi has a ",
+          {
+            "drop": 14
+          },
+          " and as you walk through its streets you hear people speaking a variety of languages. Some of them have spent their entire life in Delhi, while others are ",
+          {
+            "drop": 15
+          },
+          ". Whether they have come from a ",
+          {
+            "drop": 16
+          },
+          " or have travelled from the other side of India, they have all come in search of things such as improved ",
+          {
+            "drop": 17
+          },
+          "."
+        ],
+        [
+          "p",
+          "A team of researchers led by Professor Ianthi Tsimpli of Cambridge University is collecting data on primary-age schoolchildren in Delhi and other Indian cities. The ",
+          {
+            "drop": 18
+          },
+          " of the research is to discover why multilingual Indian schoolchildren do not experience ",
+          {
+            "drop": 19
+          },
+          " to those that multilingual schoolchildren in Europe experience."
+        ],
+        {
+          "cards": [
+            {
+              "v": "A",
+              "t": "basic outlook"
+            },
+            {
+              "v": "B",
+              "t": "employment opportunities"
+            },
+            {
+              "v": "C",
+              "t": "wealthy visitors"
+            },
+            {
+              "v": "D",
+              "t": "distant country"
+            },
+            {
+              "v": "E",
+              "t": "primary objective"
+            },
+            {
+              "v": "F",
+              "t": "similar advantages"
+            },
+            {
+              "v": "G",
+              "t": "thriving economy"
+            },
+            {
+              "v": "H",
+              "t": "nearby district"
+            },
+            {
+              "v": "I",
+              "t": "dense population"
+            },
+            {
+              "v": "J",
+              "t": "new immigrants"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 20,
+      "to": 23,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the claims of the writer in Reading Passage 2?"
+        ],
+        {
+          "choice": {
+            "q": [
+              20
+            ],
+            "multi": false,
+            "text": [
+              "Ten-year-old Indian schoolchildren tend to perform better in literacy tests than in numeracy tests."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              21
+            ],
+            "multi": false,
+            "text": [
+              "Tsimpli had problems convincing some female students to take part in the study."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              22
+            ],
+            "multi": false,
+            "text": [
+              "Tsimpli and her team wanted to know if there is a connection between poor academic performance and being taught in an unfamiliar language."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              23
+            ],
+            "multi": false,
+            "text": [
+              "The researchers have decided against investigating the impact teaching methodology may have on learning outcomes."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 24,
+      "to": 26,
+      "nodes": [
+        [
+          "p",
+          "Choose the correct letter, A, B, C or D."
+        ],
+        {
+          "choice": {
+            "q": [
+              24
+            ],
+            "multi": false,
+            "text": [
+              "What point does the writer make about primary schools in India in the sixth paragraph?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Exposure to English outside of school is of limited benefit."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Children learn English more easily when they are well motivated."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Poor children may be disadvantaged further by being instructed in English."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "There is little consistency across schools with regard to instruction in English."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              25
+            ],
+            "multi": false,
+            "text": [
+              "What is Tsimpli suggesting when she uses the phrase 'that ship has sailed'?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "The findings of the report may be of little help to some Indian schoolchildren."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Instruction in English could be better adapted to the needs of schoolchildren."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Schools have had limited success in teaching English as a separate subject."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "It is too late to remove English completely as a language of instruction in schools."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              26
+            ],
+            "multi": false,
+            "text": [
+              "In the eighth paragraph, what do we learn has surprised researchers?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Boys and girls from low socio-economic groups have similar general intelligence levels."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "The age at which children move into a slum does not affect their academic performance."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Slum children and children from other urban poor backgrounds have similar life experiences."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "The literacy and numeracy skills of slum children are not lower than those of children from other urban poor backgrounds."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 27,
+      "to": 32,
+      "nodes": [
+        [
+          "p",
+          "Complete the summary using the list of words, A-J, below."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "A birthday gift"
+          ]
+        ],
+        [
+          "p",
+          "Peter Bellerby's plan to give his father a globe for his birthday was an unexpectedly ",
+          {
+            "drop": 27
+          },
+          " for which he had to overcome ",
+          {
+            "drop": 28
+          },
+          "."
+        ],
+        [
+          "p",
+          "He soon learnt that a straightforward ",
+          {
+            "drop": 29
+          },
+          " would not be possible. Some ",
+          {
+            "drop": 30
+          },
+          " that had been intended for ",
+          {
+            "drop": 31
+          },
+          " were available, as were some expensive antique globes, but these were beyond his budget. He even travelled to places where people might still have the ",
+          {
+            "drop": 32
+          },
+          ", but Bellerby could not find what he wanted."
+        ],
+        {
+          "cards": [
+            {
+              "v": "A",
+              "t": "educational use"
+            },
+            {
+              "v": "B",
+              "t": "rare materials"
+            },
+            {
+              "v": "C",
+              "t": "inferior makes"
+            },
+            {
+              "v": "D",
+              "t": "product exchange markets"
+            },
+            {
+              "v": "E",
+              "t": "necessary skills"
+            },
+            {
+              "v": "F",
+              "t": "international"
+            },
+            {
+              "v": "G",
+              "t": "challenging task"
+            },
+            {
+              "v": "H",
+              "t": "memorable object"
+            },
+            {
+              "v": "I",
+              "t": "internet purchase"
+            },
+            {
+              "v": "J",
+              "t": "numerous problems"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 33,
+      "to": 36,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the claims of the writer in Reading Passage 3?"
+        ],
+        {
+          "choice": {
+            "q": [
+              33
+            ],
+            "multi": false,
+            "text": [
+              "The assumption today that people in the past knew very little about geography is correct."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              34
+            ],
+            "multi": false,
+            "text": [
+              "Plato was criticised for saying the world was shaped like a leather ball."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              35
+            ],
+            "multi": false,
+            "text": [
+              "The globe made by Crates of Mallus was an accurate representation of the known world."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              36
+            ],
+            "multi": false,
+            "text": [
+              "Bellerby assumed he would have few problems locating a well-made globe."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 37,
+      "to": 40,
+      "nodes": [
+        [
+          "p",
+          "Choose the correct letter, A, B, C or D."
+        ],
+        {
+          "choice": {
+            "q": [
+              37
+            ],
+            "multi": false,
+            "text": [
+              "When Bellerby had to attach the gores to the globe surface,"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "he decided it was best to work quickly."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "he became aware of an unexpected issue."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "he was worried about the quality of his materials."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "he nearly gave up the whole project."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              38
+            ],
+            "multi": false,
+            "text": [
+              "The reviewer mentions other globe makers of the past because"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Bellerby was particularly inspired by them."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "their achievements are not widely known."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Bellerby had something in common with each of them."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "their difficulties could have been avoided."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              39
+            ],
+            "multi": false,
+            "text": [
+              "What point is made about Bellerby in the seventh paragraph?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "He had long working relationships with numerous craftsmen."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "He understands the lack of interest in traditional crafts."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "He appreciates the importance of careful planning."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "He regrets the loss of many globe-making skills."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              40
+            ],
+            "multi": false,
+            "text": [
+              "What does the reviewer say about Bellerby's book in the final paragraph?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "It does not tell you how to create a profitable business."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "It overlooks some important mapmakers."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "It fails to discuss the future of globe-making."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "It does not give enough details about individual customers."
+              }
+            ]
+          }
+        }
+      ]
+    }
   ]
 }

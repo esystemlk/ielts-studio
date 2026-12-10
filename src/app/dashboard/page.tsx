@@ -76,17 +76,17 @@ function Dashboard() {
           <p>Tests</p>
           <Link href="/mocks"><span className="nl"><Pic name="mocks" />Mock tests</span><small>${PLAN_PRICES.mock}</small></Link>
           <p>Account</p>
-          <Link href="/"><span className="nl"><Pic name="credits" />Plans</span></Link>
+          <Link href="/?plans"><span className="nl"><Pic name="credits" />Plans</span></Link>
           <button type="button" className="nav-button" onClick={() => signOut(auth).then(() => router.replace('/login'))}><span className="nl"><Pic name="signout" />Sign out</span></button>
         </nav>
         <div className="me">
           <div className="me-row"><Pic name={badge} className="me-badge" alt={`${planLabel[plan]} plan`} /><div>{profile?.displayName || user?.email}<span>{profile?.ieltsModule === 'general' ? 'General Training' : 'Academic'}{target ? ` · target ${band(target)}` : ''}</span></div></div>
-          <Link className={`plan-chip${plan === 'free' ? ' free' : ''}`} href="/">{plan === 'free' ? 'Free plan · Upgrade' : `${planLabel[plan]} plan`}</Link>
+          <Link className={`plan-chip${plan === 'free' ? ' free' : ''}`} href="/?plans">{plan === 'free' ? 'Free plan · Upgrade' : `${planLabel[plan]} plan`}</Link>
         </div>
       </aside>
 
       <div>
-        <div className="topbar"><Wordmark badge={false} /><span className="top-right"><Pic name={badge} className="top-badge" alt={`${planLabel[plan]} plan`} /><Link className="btn secondary small" href="/">Plans</Link></span></div>
+        <div className="topbar"><Wordmark badge={false} /><span className="top-right"><Pic name={badge} className="top-badge" alt={`${planLabel[plan]} plan`} /><Link className="btn secondary small" href="/?plans">Plans</Link></span></div>
         <div className="dash-grid">
         <main className="main">
           <section className="greeting" aria-labelledby="hello">
@@ -151,7 +151,7 @@ function Dashboard() {
               <div className="credit-row"><span>Plan</span><b>{planLabel[plan]}</b></div>
               <div className="credit-row"><span>Mock test credits</span><b className="num">{profile ? <CountUp value={mockCredits} /> : '—'}</b></div>
               <p className="muted" style={{ fontSize: 13, margin: '10px 0 14px' }}>Same account as Smart Labs. Mock tests are ${PLAN_PRICES.mock} each.</p>
-              <Link className="btn secondary small block" href="/">{plan === 'free' ? 'See plans' : 'Manage plan'}</Link>
+              <Link className="btn secondary small block" href="/?plans">{plan === 'free' ? 'See plans' : 'Manage plan'}</Link>
             </section>
           </div>
         </main>

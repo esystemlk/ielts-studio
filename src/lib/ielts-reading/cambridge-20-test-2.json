@@ -733,5 +733,1037 @@
       "title": "Calls by the umpire",
       "text": "Even after ABS was developed, MLB still wanted human umpires to shout out decisions as they had in their {33}. The umpire's job had, at one time, required a {34} about whether a ball was a strike. A ball is considered a strike when the batter does not hit it and it crosses through a {35} extending approximately from the batter's knee to his chest. In the past, {36} over strike calls were not uncommon, but today everyone accepts the complete ban on pushing or shoving the umpire. One difference, however, is that during the first game DeJesus used ABS, strike calls were met with {37}."
     }
+  ],
+  "layout": [
+    {
+      "part": 0,
+      "from": 1,
+      "to": 6,
+      "nodes": [
+        [
+          "p",
+          "Complete the notes below."
+        ],
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "ONE WORD AND/OR A NUMBER"
+          ],
+          " from the passage for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Appearance"
+          ]
+        ],
+        [
+          "p",
+          "- look similar to dugongs, but with a differently shaped  ",
+          {
+            "gap": 1
+          }
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Movement"
+          ]
+        ],
+        [
+          "p",
+          "- have fewer neck bones than most mammals"
+        ],
+        [
+          "p",
+          "- need to use their  ",
+          {
+            "gap": 2
+          },
+          " to help to turn their bodies around in order to look sideways"
+        ],
+        [
+          "p",
+          "- sense vibrations in the water by means of  ",
+          {
+            "gap": 3
+          },
+          " on their skin"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Feeding"
+          ]
+        ],
+        [
+          "p",
+          "- eat mainly aquatic vegetation, such as  ",
+          {
+            "gap": 4
+          }
+        ],
+        [
+          "p",
+          "- grasp and pull up plants with their  ",
+          {
+            "gap": 5
+          }
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Breathing"
+          ]
+        ],
+        [
+          "p",
+          "- come to the surface for air every 2-4 minutes when awake and every 15-20 while sleeping"
+        ],
+        [
+          "p",
+          "- may regulate the  ",
+          {
+            "gap": 6
+          },
+          " of their bodies by using muscles of diaphragm to store air internally"
+        ]
+      ]
+    },
+    {
+      "part": 0,
+      "from": 7,
+      "to": 13,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the information given in Reading Passage?"
+        ],
+        [
+          "p",
+          "Write"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "TRUE"
+          ],
+          " if the statement agrees with the information"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "FALSE"
+          ],
+          " if the statement contradicts the information"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "NOT GIVEN"
+          ],
+          " if there is no information on this"
+        ],
+        {
+          "choice": {
+            "q": [
+              7
+            ],
+            "multi": false,
+            "text": [
+              "West Indian manatees can be found in a variety of different aquatic habitats."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              8
+            ],
+            "multi": false,
+            "text": [
+              "The Florida manatee lives in warmer waters than the Antillean manatee."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              9
+            ],
+            "multi": false,
+            "text": [
+              "The African manatee’s range is limited to coastal waters between the West African countries of Mauritania and Angola."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              10
+            ],
+            "multi": false,
+            "text": [
+              "The extent of the loss of Amazonian manatees in the mid-twentieth century was only revealed many years later."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              11
+            ],
+            "multi": false,
+            "text": [
+              "It is predicted that West Indian manatee populations will fall in the coming decades."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              12
+            ],
+            "multi": false,
+            "text": [
+              "The risk to manatees from entanglement and plastic consumption increased significantly in the period 2009-2020."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              13
+            ],
+            "multi": false,
+            "text": [
+              "There is some legislation in place which aims to reduce the likelihood of boat strikes on manatees in Florida."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 14,
+      "to": 16,
+      "nodes": [
+        [
+          "p",
+          "Reading Passage has six paragraphs, A-F."
+        ],
+        [
+          "p",
+          "Which paragraph contains the following information?"
+        ],
+        [
+          "p",
+          "Write the correct letter, ",
+          [
+            "strong",
+            "A-F"
+          ],
+          "."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "NB"
+          ],
+          " You may use any letter more than once."
+        ],
+        {
+          "match": {
+            "letters": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ],
+            "rows": [
+              {
+                "q": 14,
+                "text": [
+                  "mention of false assumptions about why people procrastinate"
+                ]
+              },
+              {
+                "q": 15,
+                "text": [
+                  "reference to the realisation that others also procrastinate"
+                ]
+              },
+              {
+                "q": 16,
+                "text": [
+                  "neurological evidence of a link between procrastination and emotion"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 17,
+      "to": 22,
+      "nodes": [
+        [
+          "p",
+          "Complete the summary below."
+        ],
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "ONE WORD ONLY "
+          ],
+          "from the passage for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "What makes us procrastinate?"
+          ]
+        ],
+        [
+          "p",
+          "Many people think that procrastination is the result of  ",
+          {
+            "gap": 17
+          }
+        ],
+        [
+          "p",
+          "Others believe it to be the result of an inability to organise time efficiently."
+        ],
+        [
+          "p",
+          "But scientific studies suggest that procrastination is actually due to poor mood management. The tasks we are most likely to put off are those that could damage our self-esteem or cause us to feel  ",
+          {
+            "gap": 18
+          },
+          ". when we think about them. Research comparing chronic procrastinators with other people even found differences in the brain regions associated with regulating emotions and identifying  ",
+          {
+            "gap": 19
+          },
+          "."
+        ],
+        [
+          "p",
+          "Emotionally loaded and difficult tasks often cause us to procrastinate."
+        ],
+        [
+          "p",
+          "Getting ready to take  ",
+          {
+            "gap": 20
+          },
+          " might be a typical example of one such task."
+        ],
+        [
+          "p",
+          "People who are likely to procrastinate tend to be either  ",
+          {
+            "gap": 21
+          },
+          " or those with low self-esteem."
+        ],
+        [
+          "p",
+          "Procrastination is only a short-term measure for managing emotions. It’s often followed by a feeling of  ",
+          {
+            "gap": 22
+          },
+          ", which worsens our mood and leads to more procrastination."
+        ]
+      ]
+    },
+    {
+      "part": 1,
+      "from": 23,
+      "to": 24,
+      "nodes": [
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "TWO"
+          ],
+          " letters",
+          [
+            "strong",
+            ", A-E"
+          ]
+        ],
+        [
+          "p",
+          "Write the correct letters."
+        ],
+        {
+          "choice": {
+            "q": [
+              23,
+              24
+            ],
+            "multi": true,
+            "text": [
+              "Which",
+              [
+                "strong",
+                "TWO"
+              ],
+              "comparisons between employees who often procrastinate and those who do not are mentioned in the text?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Their salaries are lower."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "The quality of their work is inferior."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "They don’t keep their jobs for as long."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "They don’t enjoy their working lives as much."
+              },
+              {
+                "l": "E",
+                "v": "E",
+                "t": "They have poorer relationships with colleagues."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 25,
+      "to": 26,
+      "nodes": [
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "TWO"
+          ],
+          " letters,",
+          [
+            "strong",
+            " A-E"
+          ]
+        ],
+        [
+          "p",
+          "Write the correct letters."
+        ],
+        {
+          "choice": {
+            "q": [
+              25,
+              26
+            ],
+            "multi": true,
+            "text": [
+              "Which",
+              [
+                "strong",
+                "TWO"
+              ],
+              "recommendations for getting out of a cycle of procrastination does the writer give?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "not judging ourselves harshly"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "setting ourselves manageable aims"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "rewarding ourselves for tasks achieved"
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "prioritising tasks according to their importance"
+              },
+              {
+                "l": "E",
+                "v": "E",
+                "t": "avoiding things that stop us concentrating on our tasks"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 27,
+      "to": 32,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the claims of the writer in Reading Passage?"
+        ],
+        [
+          "p",
+          "Write"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "YES"
+          ],
+          " if the statement agrees with the claims of the writer"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "NO"
+          ],
+          " if the statement contradicts the claims of the writer"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "NOT GIVEN"
+          ],
+          " if it is impossible to say what the writer thinks about this"
+        ],
+        {
+          "choice": {
+            "q": [
+              27
+            ],
+            "multi": false,
+            "text": [
+              "When DeJesus first used ABS, he shared decision-making about strikes with it."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              28
+            ],
+            "multi": false,
+            "text": [
+              "MLB considered it necessary to amend the size of the strike zone when criticisms were received from players."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              29
+            ],
+            "multi": false,
+            "text": [
+              "MLB is keen to justify the money spent on improving the accuracy of ABS’s calculations."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              30
+            ],
+            "multi": false,
+            "text": [
+              "The hundred-mile-an-hour fastball led to a more exciting style of play."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              31
+            ],
+            "multi": false,
+            "text": [
+              "The differing proposals for alterations to the baseball bat led to fierce debate on Sword’s team."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              32
+            ],
+            "multi": false,
+            "text": [
+              "ABS makes changes to the shape of the strike zone feasible."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 33,
+      "to": 37,
+      "nodes": [
+        [
+          "p",
+          "Complete the summary using the list of phrases, ",
+          [
+            "strong",
+            "A-H,"
+          ],
+          " below."
+        ],
+        [
+          "p",
+          "Write the correct letter, ",
+          [
+            "strong",
+            "A-H"
+          ],
+          "."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Calls by the umpire"
+          ]
+        ],
+        [
+          "p",
+          "Even after ABS was developed, MLB still wanted human umpires to shout out decisions as they had in their ",
+          {
+            "drop": 33
+          },
+          ". The umpire’s job had, at one time, required a ",
+          {
+            "drop": 34
+          },
+          " about whether a ball was a strike. A ball is considered a strike when the batter does not hit it and it crosses through a ",
+          {
+            "drop": 35
+          },
+          " extending approximately from the batter’s knee to his chest."
+        ],
+        [
+          "p",
+          "In the past, ",
+          {
+            "drop": 36
+          },
+          " over strike calls were not uncommon, but today everyone accepts the complete ban on pushing or shoving the umpire. One difference, however, is that during the first game DeJesus used ABS, strike calls were met with ",
+          {
+            "drop": 37
+          }
+        ],
+        {
+          "cards": [
+            {
+              "v": "A",
+              "t": "pitch boundary"
+            },
+            {
+              "v": "B",
+              "t": "numerous disputes"
+            },
+            {
+              "v": "C",
+              "t": "team tactics"
+            },
+            {
+              "v": "D",
+              "t": "subjective assessment"
+            },
+            {
+              "v": "E",
+              "t": "widespread approval"
+            },
+            {
+              "v": "F",
+              "t": "former roles"
+            },
+            {
+              "v": "G",
+              "t": "total silence"
+            },
+            {
+              "v": "H",
+              "t": "perceived area"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 38,
+      "to": 40,
+      "nodes": [
+        [
+          "p",
+          "Choose the correct letter, ",
+          [
+            "strong",
+            "A, B, C or D."
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              38
+            ],
+            "multi": false,
+            "text": [
+              "What does the writer suggest about ABS in the fifth paragraph?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "It is bound to make key decisions that are wrong."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "It may reduce some of the appeal of the game."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "It will lead to the disappearance of human umpires."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "It may increase calls for the rules of baseball to be changed."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              39
+            ],
+            "multi": false,
+            "text": [
+              "Morgan Sword says that the introduction of ABS"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "was regarded as an experiment without a guaranteed outcome."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "was intended to keep up with developments in other sports."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "was a response to changing attitudes about the role of sport."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "was an attempt to ensure baseball retained a young audience."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              40
+            ],
+            "multi": false,
+            "text": [
+              "Why does the writer include the views of Noe and Russo?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "to show that attitudes to technology vary widely"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "to argue that people have unrealistic expectations of sport"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "to indicate that accuracy is not the same thing as enjoyment"
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "to suggest that the number of baseball fans needs to increase"
+              }
+            ]
+          }
+        }
+      ]
+    }
   ]
 }

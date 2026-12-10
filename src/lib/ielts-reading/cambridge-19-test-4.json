@@ -766,5 +766,1004 @@
       "title": "Contemporary hunter-gatherer societies",
       "text": "Bruce Knauft's research shows that contemporary hunter-gatherer societies tend to exhibit a high level of {31} in all areas of life. In these cultures, distributing resources fairly among all members is a moral obligation. These societies also employ strategies to prevent differences in {32} occurring: for example, the !Kung follow a custom whereby the credit for one person's success at {33} is given to another member of the group. Individuals who behave in a {34} manner are punished by being excluded from the group, and women have a considerable amount of {35} in choices regarding work and marriage."
     }
+  ],
+  "layout": [
+    {
+      "part": 0,
+      "from": 1,
+      "to": 6,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the information given in Reading Passage?"
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write"
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            [
+              "strong",
+              "TRUE "
+            ],
+            " if the statement agrees with the information"
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            [
+              "strong",
+              "FALSE"
+            ],
+            " if the statement contradicts the information"
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            [
+              "strong",
+              "NOT GIVEN"
+            ],
+            " if there is no information on this"
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              1
+            ],
+            "multi": false,
+            "text": [
+              "Forty years ago, there were fewer butterflies in Britain than at present."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              2
+            ],
+            "multi": false,
+            "text": [
+              "Caterpillars are eaten by a number of different predators."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              3
+            ],
+            "multi": false,
+            "text": [
+              "‘Phenology’ is a term used to describe a creature’s ability to alter the location of a lifecycle event."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              4
+            ],
+            "multi": false,
+            "text": [
+              "Some species of butterfly have a reduced lifespan due to spring temperature increases."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              5
+            ],
+            "multi": false,
+            "text": [
+              "There is a clear reason for the adaptations that butterflies are making to climate change."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              6
+            ],
+            "multi": false,
+            "text": [
+              "The data used in the study was taken from the work of amateur butterfly watchers."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 0,
+      "from": 7,
+      "to": 13,
+      "nodes": [
+        [
+          "p",
+          [
+            "i",
+            "Complete the notes below."
+          ]
+        ],
+        [
+          "p",
+          "Choose ONE WORD ONLY from the passage for each answer."
+        ],
+        [
+          "p",
+          " "
+        ],
+        [
+          "p",
+          "The Small Blue"
+        ],
+        [
+          "p",
+          "* lives in large  ",
+          {
+            "gap": 7
+          }
+        ],
+        [
+          "p",
+          "* first appears at the start of  ",
+          {
+            "gap": 8
+          }
+        ],
+        [
+          "p",
+          "* completes more than one reproductive cycle per year"
+        ],
+        [
+          "p",
+          " "
+        ],
+        [
+          "p",
+          "The High Brown Fritillary"
+        ],
+        [
+          "p",
+          "*has one reproductive cycle"
+        ],
+        [
+          "p",
+          "*is considered to be more  ",
+          {
+            "gap": 9
+          },
+          " than other species"
+        ],
+        [
+          "p",
+          "*its caterpillars occupy a limited range of  ",
+          {
+            "gap": 10
+          }
+        ],
+        [
+          "p",
+          " "
+        ],
+        [
+          "p",
+          "The Silver-studded Blue"
+        ],
+        [
+          "p",
+          "*is already able to reproduce twice a year in warm areas of  ",
+          {
+            "gap": 11
+          }
+        ],
+        [
+          "p",
+          " "
+        ],
+        [
+          "p",
+          "The White Admiral"
+        ],
+        [
+          "p",
+          "*is found in  ",
+          {
+            "gap": 12
+          },
+          " areas of England"
+        ],
+        [
+          "p",
+          "*both climate change and the  ",
+          {
+            "gap": 13
+          },
+          " of the caterpillar are possible reasons for decline"
+        ]
+      ]
+    },
+    {
+      "part": 1,
+      "from": 14,
+      "to": 17,
+      "nodes": [
+        [
+          "p",
+          "Reading Passage has six paragraphs, ",
+          [
+            "b",
+            "A-F"
+          ],
+          "."
+        ],
+        [
+          "p",
+          [
+            "i",
+            "Which paragraph contains the following information?"
+          ]
+        ],
+        [
+          "p",
+          [
+            "i",
+            "Write the correct letter, ",
+            [
+              "b",
+              "A-F"
+            ],
+            "."
+          ]
+        ],
+        {
+          "match": {
+            "letters": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ],
+            "rows": [
+              {
+                "q": 14,
+                "text": [
+                  "reference to the rapidly increasing need for one raw material in the transport industry"
+                ]
+              },
+              {
+                "q": 15,
+                "text": [
+                  "a rough estimate of the area of the Earth covered by the oceans"
+                ]
+              },
+              {
+                "q": 16,
+                "text": [
+                  "how a particular underwater habitat, where minerals and organisms co-exist, is formed"
+                ]
+              },
+              {
+                "q": 17,
+                "text": [
+                  "reference to the fact that the countries of the world have yet to agree on rules for the exploration of the seabed"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 18,
+      "to": 23,
+      "nodes": [
+        [
+          "p",
+          [
+            "i",
+            "Look at the following statements and the list of people below."
+          ]
+        ],
+        [
+          "i",
+          " ",
+          [
+            "p",
+            "Match each statement with the correct person or people, ",
+            [
+              "b",
+              "A-E"
+            ],
+            "."
+          ],
+          " ",
+          [
+            "p",
+            "Write the correct letter, ",
+            [
+              "b",
+              "A-E"
+            ],
+            "."
+          ],
+          " "
+        ],
+        [
+          "p",
+          [
+            "i",
+            [
+              "b",
+              "NB"
+            ],
+            " You may use any letter more than once."
+          ]
+        ],
+        [
+          "p",
+          [
+            "b",
+            "List of People"
+          ]
+        ],
+        [
+          "p",
+          [
+            "b",
+            "A"
+          ],
+          " Professor Mat Upton"
+        ],
+        [
+          "p",
+          [
+            "b",
+            "B"
+          ],
+          " Julie Hunter, Julian Aguon and Pradeep Singh"
+        ],
+        [
+          "p",
+          [
+            "b",
+            "C"
+          ],
+          " Dr Jon Copley"
+        ],
+        [
+          "p",
+          [
+            "b",
+            "D"
+          ],
+          " Mike Johnston"
+        ],
+        [
+          "p",
+          [
+            "b",
+            "E"
+          ],
+          " Verena Tunnicliffe"
+        ],
+        {
+          "match": {
+            "letters": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E"
+            ],
+            "rows": [
+              {
+                "q": 18,
+                "text": [
+                  "A move away from the exploration of heavily mined reserves on land is a good idea."
+                ]
+              },
+              {
+                "q": 19,
+                "text": [
+                  "The negative effects of undersea exploration on local areas and their inhabitants are being ignored."
+                ]
+              },
+              {
+                "q": 20,
+                "text": [
+                  "There are more worthwhile things to extract from the sea than minerals."
+                ]
+              },
+              {
+                "q": 21,
+                "text": [
+                  "No other form of human exploration will have such a destructive impact on marine life as deep-sea mining."
+                ]
+              },
+              {
+                "q": 22,
+                "text": [
+                  "More is known about outer space than about what lies beneath the oceans."
+                ]
+              },
+              {
+                "q": 23,
+                "text": [
+                  "There is one marine life habitat where experts agree mining should not take place."
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 24,
+      "to": 26,
+      "nodes": [
+        [
+          "p",
+          [
+            "i",
+            "Complete the summary below."
+          ]
+        ],
+        [
+          "i",
+          " ",
+          [
+            "p",
+            "Choose ",
+            [
+              "b",
+              "ONE WORD ONLY"
+            ],
+            " from the passage for each answer."
+          ],
+          " "
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Mining the sea floor"
+          ]
+        ],
+        [
+          "p",
+          "Mining corporations believe that the mineral resources lying under the sea may be superior to those found in the earth. They also say that these can be removed without producing much  ",
+          {
+            "gap": 24
+          },
+          "."
+        ],
+        [
+          "p",
+          "The extraction is often done by adapting the  ",
+          {
+            "gap": 25
+          },
+          " that has already been used to work on land. The method of excavation involves removing the seawater from the slurry that is brought up to ships and returning it to the seabed. However, concerned groups strongly believe that  ",
+          {
+            "gap": 26
+          },
+          " is necessary due to the possible number of unidentified consequences."
+        ]
+      ]
+    },
+    {
+      "part": 2,
+      "from": 27,
+      "to": 30,
+      "nodes": [
+        [
+          "p",
+          "Choose the correct letter, A, B, C or D."
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letter."
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              27
+            ],
+            "multi": false,
+            "text": [
+              "What is the writer doing in the first paragraph?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "setting out two opposing views about human nature"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "justifying his opinion about our tendency to be greedy"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "describing a commonly held belief about people’s behaviour"
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "explaining why he thinks that humans act in a selfish manner"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              28
+            ],
+            "multi": false,
+            "text": [
+              "What point is made about Richard Dawkins’ book The Selfish Gene?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Its appeal lay in the radical nature of its ideas."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Its success was due to the scientific support it offered."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "It presented a view that was in line with the attitudes of its time."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "It took an innovative approach to the analysis of human psychology."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              29
+            ],
+            "multi": false,
+            "text": [
+              "What does the writer suggest about the prehistoric era in the fourth paragraph?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Societies were more complex than many people believe."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Supplies of natural resources were probably relatively plentiful."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Most estimates about population sizes are likely to be inaccurate."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "Humans moved across continents more than was previously thought."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              30
+            ],
+            "multi": false,
+            "text": [
+              "The writer refers to Bruce Knauft’s work as support for the idea that"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "selfishness is a relatively recent development in human societies."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "only people in isolated communities can live in an unselfish manner."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "very few lifestyles have survived unchanged since prehistoric times."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "hunter-gatherer cultures worldwide are declining in number."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 31,
+      "to": 35,
+      "nodes": [
+        [
+          "p",
+          [
+            "i",
+            "Complete the summary below."
+          ]
+        ],
+        [
+          "i",
+          " ",
+          [
+            "p",
+            "Choose ONE WORD ONLY from the passage for each answer."
+          ],
+          " "
+        ],
+        [
+          "p",
+          [
+            "b",
+            "Contemporary hunter-gatherer societies"
+          ]
+        ],
+        [
+          "p",
+          "Bruce Knauft’s research shows that contemporary hunter-gatherer societies tend to exhibit a high level of  ",
+          {
+            "gap": 31
+          },
+          " in all areas of life. In these cultures, distributing resources fairly among all members is a moral obligation. These societies also employ strategies to prevent differences in  ",
+          {
+            "gap": 32
+          },
+          " occurring: for example, the !Kung follow a custom whereby the credit for one person’s success at  ",
+          {
+            "gap": 33
+          },
+          " is given to another member of the group. Individuals who behave in a  ",
+          {
+            "gap": 34
+          },
+          " manner are punished by being excluded from the group, and women have a considerable amount of  ",
+          {
+            "gap": 35
+          },
+          " in choices regarding work and marriage."
+        ]
+      ]
+    },
+    {
+      "part": 2,
+      "from": 36,
+      "to": 40,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the views of the writer in Reading Passage?"
+        ],
+        [
+          "p",
+          [
+            "i",
+            "Write"
+          ]
+        ],
+        [
+          "i",
+          " ",
+          [
+            "p",
+            [
+              "strong",
+              "YES"
+            ],
+            " if the statement agrees with the views of the writer"
+          ],
+          " ",
+          [
+            "p",
+            [
+              "strong",
+              "NO"
+            ],
+            " if the statement contradicts the views of the writer"
+          ],
+          " "
+        ],
+        [
+          "p",
+          [
+            "i",
+            [
+              "strong",
+              "NOT GIVEN"
+            ],
+            " if it is impossible to say what the writer thinks about this"
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              36
+            ],
+            "multi": false,
+            "text": [
+              "Some anthropologists are mistaken about the point when the number of societies such as the !Kung began to decline."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              37
+            ],
+            "multi": false,
+            "text": [
+              "Humans who developed warlike traits in prehistory would have had an advantage over those who did not."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              38
+            ],
+            "multi": false,
+            "text": [
+              "Being peaceful and cooperative is a natural way for people to behave."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              39
+            ],
+            "multi": false,
+            "text": [
+              "Negative traits are more apparent in some modern cultures than in others."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              40
+            ],
+            "multi": false,
+            "text": [
+              "Animal research has failed to reveal a link between changes in the environment and the emergence of aggressive tendencies."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    }
   ]
 }

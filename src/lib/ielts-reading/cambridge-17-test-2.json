@@ -763,5 +763,1177 @@
       "title": "The origins of creative behaviour",
       "text": "The traditional view of scientific discovery is that breakthroughs happen when a single great mind has sudden {37}. Although this can occur, it is not often the case. Advances are more likely to be the result of a longer process. In some cases, this process involves {38}, such as Nicholson's theory about proto-elements. In others, simple necessity may provoke innovation, as with Westrope's decision to modify the position of his riding stirrups. There is also often an element of {39}, for example, the coincidence of ideas that led to the invention of the Post-It note. With both the Law of Natural Selection and the Law of Effect, there may be no clear {40} involved, but merely a process of variation and selection."
     }
+  ],
+  "layout": [
+    {
+      "part": 0,
+      "from": 1,
+      "to": 5,
+      "nodes": [
+        [
+          "p",
+          [
+            "em",
+            "Complete the notes below."
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Choose ",
+            [
+              "strong",
+              "ONE WORD ONLY"
+            ],
+            " from the passage for each answer."
+          ]
+        ],
+        [
+          "p",
+          {
+            "sub": 1
+          },
+          [
+            "strong",
+            [
+              "strong",
+              "The Dead Sea Scrolls"
+            ]
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Discovery"
+          ]
+        ],
+        [
+          "p",
+          "Qumran, 1946/7"
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "three Bedouin shepherds in their teens were near an opening on side of cliff"
+          ],
+          " ",
+          [
+            "li",
+            "heard a noise of breaking when one teenager threw a  ",
+            {
+              "gap": 1
+            }
+          ],
+          " ",
+          [
+            "li",
+            "teenagers went into the  ",
+            {
+              "gap": 2
+            },
+            " and found a number of containers made of  ",
+            {
+              "gap": 3
+            }
+          ],
+          " "
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "The scrolls"
+          ]
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "date from between 150 BCE and 70 CE"
+          ],
+          " ",
+          [
+            "li",
+            "thought to have been written by group of people known as the  ",
+            {
+              "gap": 4
+            }
+          ],
+          " ",
+          [
+            "li",
+            "written mainly in the  ",
+            {
+              "gap": 5
+            },
+            " language"
+          ],
+          " ",
+          [
+            "li",
+            "most are on religious topics, written using ink on parchment or papyrus"
+          ],
+          " "
+        ]
+      ]
+    },
+    {
+      "part": 0,
+      "from": 6,
+      "to": 13,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the information given in the Reading Passage?"
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write"
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            [
+              "strong",
+              "TRUE"
+            ],
+            " if the statement agrees with the information"
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            [
+              "strong",
+              "FALSE"
+            ],
+            " if the statement contradicts the information"
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            [
+              "strong",
+              "NOT"
+            ],
+            " ",
+            [
+              "strong",
+              "GIVEN"
+            ],
+            " if there is no information on this"
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              6
+            ],
+            "multi": false,
+            "text": [
+              "The Bedouin teenagers who found the scrolls were disappointed by how little money they received for them."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              7
+            ],
+            "multi": false,
+            "text": [
+              "There is agreement among academics about the origin of the Dead Sea Scrolls."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              8
+            ],
+            "multi": false,
+            "text": [
+              "Most of the books of the Bible written on the scrolls are incomplete."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              9
+            ],
+            "multi": false,
+            "text": [
+              "The information on the Copper Scroll is written in an unusual way."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              10
+            ],
+            "multi": false,
+            "text": [
+              "Mar Samuel was given some of the scrolls as a gift."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              11
+            ],
+            "multi": false,
+            "text": [
+              "In the early 1950s, a number of educational establishments in the US were keen to buy scrolls from Mar Samuel."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              12
+            ],
+            "multi": false,
+            "text": [
+              "The scroll that was pieced together in 2017 contains information about annual occasions in the Qumran area 2,000 years ago."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              13
+            ],
+            "multi": false,
+            "text": [
+              "Academics at the University of Haifa are currently researching how to decipher the final scroll."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 14,
+      "to": 18,
+      "nodes": [
+        [
+          "p",
+          "The Reading Passage has five paragraphs, ",
+          [
+            "strong",
+            "A-E"
+          ],
+          "."
+        ],
+        [
+          "p",
+          "Which section contains the following information?"
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letter, ",
+            [
+              "strong",
+              "A-E"
+            ],
+            "."
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            [
+              "em",
+              "NB"
+            ]
+          ],
+          [
+            "em",
+            " You may use any letter more than once."
+          ]
+        ],
+        {
+          "match": {
+            "letters": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E"
+            ],
+            "rows": [
+              {
+                "q": 14,
+                "text": [
+                  "a reference to a type of tomato that can resist a dangerous infection."
+                ]
+              },
+              {
+                "q": 15,
+                "text": [
+                  "an explanation of how problems can arise from focusing only on a certain type of tomato plant."
+                ]
+              },
+              {
+                "q": 16,
+                "text": [
+                  "a number of examples of plants that are not cultivated at present but could be useful as food sources."
+                ]
+              },
+              {
+                "q": 17,
+                "text": [
+                  "a comparison between the early domestication of the tomato and more recent research"
+                ]
+              },
+              {
+                "q": 18,
+                "text": [
+                  "a personal reaction to the flavour of a tomato that has been genetically edited"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 19,
+      "to": 23,
+      "nodes": [
+        [
+          "p",
+          [
+            "em",
+            "Look at the following statements and the list of researchers below."
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Match each statement with the correct researcher, ",
+            [
+              "strong",
+              "A-D"
+            ],
+            "."
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letter, ",
+            [
+              "strong",
+              "A-D"
+            ],
+            "."
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            [
+              "em",
+              "NB"
+            ]
+          ],
+          [
+            "em",
+            " You may use any letter more than once."
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "A "
+          ],
+          " Jorg Kudla"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "B "
+          ],
+          " Caixia Gao"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "C "
+          ],
+          " Joyce Van Eck"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "D "
+          ],
+          " Jonathan Jones"
+        ],
+        {
+          "match": {
+            "letters": [
+              "A",
+              "B",
+              "C",
+              "D"
+            ],
+            "rows": [
+              {
+                "q": 19,
+                "text": [
+                  "Domestication of certain plants could allow them to adapt to future environmental challenges."
+                ]
+              },
+              {
+                "q": 20,
+                "text": [
+                  "The idea of growing and eating unusual plants may not be accepted on a large scale."
+                ]
+              },
+              {
+                "q": 21,
+                "text": [
+                  "It is not advisable for the future direction of certain research to be made public."
+                ]
+              },
+              {
+                "q": 22,
+                "text": [
+                  "Present efforts to domesticate one wild fruit are limited by the costs involved."
+                ]
+              },
+              {
+                "q": 23,
+                "text": [
+                  "Humans only make use of a small proportion of the plant food available on Earth."
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 24,
+      "to": 26,
+      "nodes": [
+        [
+          "p",
+          [
+            "em",
+            "Complete the sentences below."
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Choose ",
+            [
+              "strong",
+              "ONE WORD ONLY"
+            ],
+            " from the passage for each answer."
+          ]
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "An undesirable trait such as loss of  ",
+            {
+              "gap": 24
+            },
+            " may be caused by a mutation in a tomato gene."
+          ],
+          " ",
+          [
+            "li",
+            "By modifying one gene in a tomato plant, researchers made the tomato three times its original  ",
+            {
+              "gap": 25
+            }
+          ],
+          " ",
+          [
+            "li",
+            "A type of tomato which was not badly affected by  ",
+            {
+              "gap": 26
+            },
+            ", and was rich in vitamin C, was produced by a team of researchers in China."
+          ],
+          " "
+        ]
+      ]
+    },
+    {
+      "part": 2,
+      "from": 27,
+      "to": 31,
+      "nodes": [
+        [
+          "p",
+          [
+            "em",
+            "Choose the correct letter, ",
+            [
+              "strong",
+              "A"
+            ],
+            ", ",
+            [
+              "strong",
+              "B"
+            ],
+            ", ",
+            [
+              "strong",
+              "C"
+            ],
+            " or ",
+            [
+              "strong",
+              "D"
+            ],
+            "."
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letter."
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              27
+            ],
+            "multi": false,
+            "text": [
+              "The purpose of the first paragraph is to"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "defend particular ideas."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "compare certain beliefs."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "disprove a widely held view."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "outline a common assumption."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              28
+            ],
+            "multi": false,
+            "text": [
+              "What are the writers doing in the second paragraph?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "criticising an opinion"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "justifying a standpoint"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "explaining an approach"
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "supporting an argument"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              29
+            ],
+            "multi": false,
+            "text": [
+              "In the third paragraph, what do the writers suggest about Darwin and Einstein?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "They represent an exception to a general rule."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Their way of working has been misunderstood."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "They are an ideal which others should aspire to."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "Their achievements deserve greater recognition."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              30
+            ],
+            "multi": false,
+            "text": [
+              "John Nicholson is an example of a person whose idea"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "established his reputation as an influential scientist."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "was only fully understood at a later point in history."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "laid the foundations for someone else’s breakthrough."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "initially met with scepticism from the scientific community."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              31
+            ],
+            "multi": false,
+            "text": [
+              "What is the key point of interest about the ‘acey-deucy’ stirrup placement?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "the simple reason why it was invented"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "the enthusiasm with which it was adopted"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "the research that went into its development"
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "the cleverness of the person who first used it"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 32,
+      "to": 36,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the claims of the writer in the Reading Passage?"
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write"
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            [
+              "strong",
+              "YES"
+            ],
+            " if the statement agrees with the claims of the writer"
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            [
+              "strong",
+              "NO"
+            ],
+            " if the statement contradicts the claims of the writer"
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            [
+              "strong",
+              "NOT"
+            ],
+            " ",
+            [
+              "strong",
+              "GIVEN"
+            ],
+            " if it is impossible to say what the writer thinks about this"
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              32
+            ],
+            "multi": false,
+            "text": [
+              "Acknowledging people such as Plato or da Vinci as geniuses will help us understand the process by which great minds create new ideas."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              33
+            ],
+            "multi": false,
+            "text": [
+              "The Law of Effect was discovered at a time when psychologists were seeking a scientific reason why creativity occurs."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              34
+            ],
+            "multi": false,
+            "text": [
+              "The Law of Effect states that no planning is involved in the behaviour of organisms."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              35
+            ],
+            "multi": false,
+            "text": [
+              "The Law of Effect sets out clear explanations about the sources of new ideas and behaviours."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              36
+            ],
+            "multi": false,
+            "text": [
+              "Many scientists are now turning away from the notion of intelligent design and genius."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 37,
+      "to": 40,
+      "nodes": [
+        [
+          "p",
+          [
+            "em",
+            "Complete the summary using the list of words, ",
+            [
+              "strong",
+              "A-G"
+            ],
+            ", below."
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letter, ",
+            [
+              "strong",
+              "A-G"
+            ],
+            "."
+          ]
+        ],
+        [
+          "p",
+          {
+            "sub": 1
+          },
+          [
+            "strong",
+            [
+              "strong",
+              "The origins of creative behaviour"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "The traditional view of scientific discovery is that breakthroughs happen when a single great mind has sudden ",
+          {
+            "drop": 37
+          },
+          " . Although this can occur, it is not often the case. Advances are more likely to be the result of a longer process. In some cases, this process involves ",
+          {
+            "drop": 38
+          },
+          ", such as Nicholson’s theory about proto-elements. In others, simple necessity may provoke innovation, as with Westrope’s decision to modify the position of his riding stirrups. There is also often an element of ",
+          {
+            "drop": 39
+          },
+          ", for example, the coincidence of ideas that led to the invention of the Post-It note. With both the Law of Natural Selection and the Law of Effect, there may be no clear ",
+          {
+            "drop": 40
+          },
+          " involved, but merely a process of variation and selection."
+        ],
+        [
+          "p",
+          " "
+        ],
+        {
+          "cards": [
+            {
+              "v": "A",
+              "t": "invention"
+            },
+            {
+              "v": "B",
+              "t": "goals"
+            },
+            {
+              "v": "C",
+              "t": "compromise"
+            },
+            {
+              "v": "D",
+              "t": "mistakes"
+            },
+            {
+              "v": "E",
+              "t": "luck"
+            },
+            {
+              "v": "F",
+              "t": "inspiration"
+            },
+            {
+              "v": "G",
+              "t": "experiments"
+            }
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -4,82 +4,1426 @@
   "version": 1,
   "endpoint": "/api/ielts-listening/cambridge-21-test-1",
   "sections": [
-    { "part": 1, "title": "Part 1", "subtitle": "Oyster Bay Sailing Club courses", "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-21%2Ftest-1%2Fpart-1.mp3?alt=media" },
-    { "part": 2, "title": "Part 2", "subtitle": "Becoming a makeup artist", "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-21%2Ftest-1%2Fpart-2.mp3?alt=media" },
-    { "part": 3, "title": "Part 3", "subtitle": "Ocean biodiversity resources", "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-21%2Ftest-1%2Fpart-3.mp3?alt=media" },
-    { "part": 4, "title": "Part 4", "subtitle": "Sources of rubber", "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-21%2Ftest-1%2Fpart-4.mp3?alt=media" }
+    {
+      "part": 1,
+      "title": "Part 1",
+      "subtitle": "Oyster Bay Sailing Club courses",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-21%2Ftest-1%2Fpart-1.mp3?alt=media"
+    },
+    {
+      "part": 2,
+      "title": "Part 2",
+      "subtitle": "Becoming a makeup artist",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-21%2Ftest-1%2Fpart-2.mp3?alt=media"
+    },
+    {
+      "part": 3,
+      "title": "Part 3",
+      "subtitle": "Ocean biodiversity resources",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-21%2Ftest-1%2Fpart-3.mp3?alt=media"
+    },
+    {
+      "part": 4,
+      "title": "Part 4",
+      "subtitle": "Sources of rubber",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-21%2Ftest-1%2Fpart-4.mp3?alt=media"
+    }
   ],
   "groups": {
-    "1": { "title": "Questions 1–6 · Table completion", "instructions": "Complete the table below (sailing courses). Write ONE WORD AND/OR A NUMBER for each answer." },
-    "7": { "title": "Questions 7–10 · Note completion", "instructions": "Complete the notes below (General information). Write ONE WORD ONLY for each answer." },
-    "11": { "title": "Questions 11–16 · Multiple choice", "instructions": "Choose the correct letter, A, B or C. (Becoming a makeup artist)" },
+    "1": {
+      "title": "Questions 1–6 · Table completion",
+      "instructions": "Complete the table below (sailing courses). Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    "7": {
+      "title": "Questions 7–10 · Note completion",
+      "instructions": "Complete the notes below (General information). Write ONE WORD ONLY for each answer."
+    },
+    "11": {
+      "title": "Questions 11–16 · Multiple choice",
+      "instructions": "Choose the correct letter, A, B or C. (Becoming a makeup artist)"
+    },
     "17": {
       "title": "Questions 17–20 · Matching",
       "instructions": "What ability is required for each of the following duties? Drag the correct letter, A, B or C, onto each duty — or tap a duty, then tap an option.",
       "matchOptions": [
-        { "letter": "A", "text": "being well-organised" },
-        { "letter": "B", "text": "being flexible" },
-        { "letter": "C", "text": "working quickly" }
+        {
+          "letter": "A",
+          "text": "being well-organised"
+        },
+        {
+          "letter": "B",
+          "text": "being flexible"
+        },
+        {
+          "letter": "C",
+          "text": "working quickly"
+        }
       ]
     },
-    "21": { "title": "Questions 21–22 · Choose TWO letters", "instructions": "Which TWO features of the lecture on ocean biodiversity had the greatest impact on the students? Choose TWO letters, A–E.  A: the references to local problems · B: the broad focus of the examples · C: the practical suggestions for solutions · D: the type of issues discussed · E: the implications for government policy." },
-    "23": { "title": "Questions 23–24 · Choose TWO letters", "instructions": "Which TWO details about the research project particularly impressed the students? Choose TWO letters, A–E.  A: the team's previous successes · B: its wide geographical scale · C: the use of new technology · D: the extensive statistical evidence · E: the large range of specialists involved." },
+    "21": {
+      "title": "Questions 21–22 · Choose TWO letters",
+      "instructions": "Which TWO features of the lecture on ocean biodiversity had the greatest impact on the students? Choose TWO letters, A–E.  A: the references to local problems · B: the broad focus of the examples · C: the practical suggestions for solutions · D: the type of issues discussed · E: the implications for government policy."
+    },
+    "23": {
+      "title": "Questions 23–24 · Choose TWO letters",
+      "instructions": "Which TWO details about the research project particularly impressed the students? Choose TWO letters, A–E.  A: the team's previous successes · B: its wide geographical scale · C: the use of new technology · D: the extensive statistical evidence · E: the large range of specialists involved."
+    },
     "25": {
       "title": "Questions 25–30 · Matching",
       "instructions": "What is the students' opinion of each of the following resources related to ocean biodiversity? Choose SIX answers from the box and drag the correct letter, A–H, onto each resource — or tap a resource, then tap an option.",
       "matchOptions": [
-        { "letter": "A", "text": "This is aimed at a very specialist audience." },
-        { "letter": "B", "text": "This is now rather outdated." },
-        { "letter": "C", "text": "This was an effective description of a new danger." },
-        { "letter": "D", "text": "This suggests possible ways to improve the situation." },
-        { "letter": "E", "text": "This does not give a balanced account." },
-        { "letter": "F", "text": "This is too predictable to be useful." },
-        { "letter": "G", "text": "This gives insufficient evidence for its claims." },
-        { "letter": "H", "text": "This gives a clear explanation of the problems." }
+        {
+          "letter": "A",
+          "text": "This is aimed at a very specialist audience."
+        },
+        {
+          "letter": "B",
+          "text": "This is now rather outdated."
+        },
+        {
+          "letter": "C",
+          "text": "This was an effective description of a new danger."
+        },
+        {
+          "letter": "D",
+          "text": "This suggests possible ways to improve the situation."
+        },
+        {
+          "letter": "E",
+          "text": "This does not give a balanced account."
+        },
+        {
+          "letter": "F",
+          "text": "This is too predictable to be useful."
+        },
+        {
+          "letter": "G",
+          "text": "This gives insufficient evidence for its claims."
+        },
+        {
+          "letter": "H",
+          "text": "This gives a clear explanation of the problems."
+        }
       ]
     },
-    "31": { "title": "Questions 31–40 · Note completion", "instructions": "Complete the notes below (Sources of rubber). Write ONE WORD ONLY for each answer." }
+    "31": {
+      "title": "Questions 31–40 · Note completion",
+      "instructions": "Complete the notes below (Sources of rubber). Write ONE WORD ONLY for each answer."
+    }
   },
   "questions": [
-    { "id": 1, "part": 1, "kind": "text", "prompt": "Taster day: small groups (max … people)", "wordLimit": 2 },
-    { "id": 2, "part": 1, "kind": "text", "prompt": "Level 1: basic theory, e.g. understanding the … and tides", "wordLimit": 2 },
-    { "id": 3, "part": 1, "kind": "text", "prompt": "Level 1: basic sailing skills including … information", "wordLimit": 2 },
-    { "id": 4, "part": 1, "kind": "text", "prompt": "Level 1 cost: … available for club members", "wordLimit": 2 },
-    { "id": 5, "part": 1, "kind": "text", "prompt": "Level 1 cost: all inclusive (plus a useful …)", "wordLimit": 2 },
-    { "id": 6, "part": 1, "kind": "text", "prompt": "Level 1: a … at the end of the course for all participants", "wordLimit": 2 },
-    { "id": 7, "part": 1, "kind": "text", "prompt": "Bring suitable clothing, a … and toiletries (e.g. shampoo)", "wordLimit": 1 },
-    { "id": 8, "part": 1, "kind": "text", "prompt": "There is a … at the club", "wordLimit": 1 },
-    { "id": 9, "part": 1, "kind": "text", "prompt": "Online training … are recommended", "wordLimit": 1 },
-    { "id": 10, "part": 1, "kind": "text", "prompt": "… are available for course participants", "wordLimit": 1 },
-    { "id": 11, "part": 2, "kind": "choice", "prompt": "What should trainees always expect to get when working on low budget short films?", "options": ["A", "B", "C"], "choices": [{ "letter": "A", "text": "travel expenses" }, { "letter": "B", "text": "a minimum wage" }, { "letter": "C", "text": "meals" }] },
-    { "id": 12, "part": 2, "kind": "choice", "prompt": "According to the speaker, on big budget films trainees may get experience of", "options": ["A", "B", "C"], "choices": [{ "letter": "A", "text": "makeup for special effects." }, { "letter": "B", "text": "working with different ethnicities." }, { "letter": "C", "text": "creating a variety of hair styles." }] },
-    { "id": 13, "part": 2, "kind": "choice", "prompt": "The speaker says a problem for makeup artists is", "options": ["A", "B", "C"], "choices": [{ "letter": "A", "text": "dealing with difficult directors." }, { "letter": "B", "text": "being shouted at by their supervisor." }, { "letter": "C", "text": "waiting around for hours doing nothing." }] },
-    { "id": 14, "part": 2, "kind": "choice", "prompt": "How did the speaker feel when she met famous actors for the first time?", "options": ["A", "B", "C"], "choices": [{ "letter": "A", "text": "very shy" }, { "letter": "B", "text": "very proud" }, { "letter": "C", "text": "very disappointed" }] },
-    { "id": 15, "part": 2, "kind": "choice", "prompt": "What advice does the speaker give about makeup kits?", "options": ["A", "B", "C"], "choices": [{ "letter": "A", "text": "Always carry a basic kit with you." }, { "letter": "B", "text": "Only buy the best products for a makeup kit." }, { "letter": "C", "text": "Ask other makeup artists to check your kit." }] },
-    { "id": 16, "part": 2, "kind": "choice", "prompt": "What advice does the speaker give about creating a portfolio?", "options": ["A", "B", "C"], "choices": [{ "letter": "A", "text": "Keep print and digital photos." }, { "letter": "B", "text": "Only include a small selection of photos." }, { "letter": "C", "text": "Get permission to use photos." }] },
-    { "id": 17, "part": 2, "kind": "choice", "prompt": "Prepping an actor", "options": ["A", "B", "C"] },
-    { "id": 18, "part": 2, "kind": "choice", "prompt": "Continuity", "options": ["A", "B", "C"] },
-    { "id": 19, "part": 2, "kind": "choice", "prompt": "General", "options": ["A", "B", "C"] },
-    { "id": 20, "part": 2, "kind": "choice", "prompt": "Applying makeup", "options": ["A", "B", "C"] },
-    { "id": 21, "part": 3, "kind": "choice", "prompt": "Features of the lecture with the greatest impact (first)", "options": ["A", "B", "C", "D", "E"] },
-    { "id": 22, "part": 3, "kind": "choice", "prompt": "Features of the lecture with the greatest impact (second)", "options": ["A", "B", "C", "D", "E"] },
-    { "id": 23, "part": 3, "kind": "choice", "prompt": "Details about the research project that impressed the students (first)", "options": ["A", "B", "C", "D", "E"] },
-    { "id": 24, "part": 3, "kind": "choice", "prompt": "Details about the research project that impressed the students (second)", "options": ["A", "B", "C", "D", "E"] },
-    { "id": 25, "part": 3, "kind": "choice", "prompt": "Article on invasive lionfish", "options": ["A", "B", "C", "D", "E", "F", "G", "H"] },
-    { "id": 26, "part": 3, "kind": "choice", "prompt": "Documentary on microplastics", "options": ["A", "B", "C", "D", "E", "F", "G", "H"] },
-    { "id": 27, "part": 3, "kind": "choice", "prompt": "Podcast on ocean pollution", "options": ["A", "B", "C", "D", "E", "F", "G", "H"] },
-    { "id": 28, "part": 3, "kind": "choice", "prompt": "Book on coastal ecosystems", "options": ["A", "B", "C", "D", "E", "F", "G", "H"] },
-    { "id": 29, "part": 3, "kind": "choice", "prompt": "Article on metal toxicity", "options": ["A", "B", "C", "D", "E", "F", "G", "H"] },
-    { "id": 30, "part": 3, "kind": "choice", "prompt": "Podcast on floating marine cities", "options": ["A", "B", "C", "D", "E", "F", "G", "H"] },
-    { "id": 31, "part": 4, "kind": "text", "prompt": "Three essential resources: …, fossil fuels, rubber", "wordLimit": 1 },
-    { "id": 32, "part": 4, "kind": "text", "prompt": "Natural rubber: the growth of the tree is … ", "wordLimit": 1 },
-    { "id": 33, "part": 4, "kind": "text", "prompt": "Production cannot easily be adjusted because of increasing or decreasing … ", "wordLimit": 1 },
-    { "id": 34, "part": 4, "kind": "text", "prompt": "The tree only grows near the … ", "wordLimit": 1 },
-    { "id": 35, "part": 4, "kind": "text", "prompt": "It is very difficult to … rubber after production", "wordLimit": 1 },
-    { "id": 36, "part": 4, "kind": "text", "prompt": "Lack of genetic diversity → danger of disease caused by a … ", "wordLimit": 1 },
-    { "id": 37, "part": 4, "kind": "text", "prompt": "New threats include extreme … events", "wordLimit": 1 },
-    { "id": 38, "part": 4, "kind": "text", "prompt": "Synthetic rubber is less … than natural rubber", "wordLimit": 1 },
-    { "id": 39, "part": 4, "kind": "text", "prompt": "A wild flower (a type of dandelion) has rubber in its … ", "wordLimit": 1 },
-    { "id": 40, "part": 4, "kind": "text", "prompt": "It does not require good … ", "wordLimit": 1 }
+    {
+      "id": 1,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Taster day: small groups (max … people)",
+      "wordLimit": 2
+    },
+    {
+      "id": 2,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Level 1: basic theory, e.g. understanding the … and tides",
+      "wordLimit": 2
+    },
+    {
+      "id": 3,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Level 1: basic sailing skills including … information",
+      "wordLimit": 2
+    },
+    {
+      "id": 4,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Level 1 cost: … available for club members",
+      "wordLimit": 2
+    },
+    {
+      "id": 5,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Level 1 cost: all inclusive (plus a useful …)",
+      "wordLimit": 2
+    },
+    {
+      "id": 6,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Level 1: a … at the end of the course for all participants",
+      "wordLimit": 2
+    },
+    {
+      "id": 7,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Bring suitable clothing, a … and toiletries (e.g. shampoo)",
+      "wordLimit": 1
+    },
+    {
+      "id": 8,
+      "part": 1,
+      "kind": "text",
+      "prompt": "There is a … at the club",
+      "wordLimit": 1
+    },
+    {
+      "id": 9,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Online training … are recommended",
+      "wordLimit": 1
+    },
+    {
+      "id": 10,
+      "part": 1,
+      "kind": "text",
+      "prompt": "… are available for course participants",
+      "wordLimit": 1
+    },
+    {
+      "id": 11,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "What should trainees always expect to get when working on low budget short films?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "travel expenses"
+        },
+        {
+          "letter": "B",
+          "text": "a minimum wage"
+        },
+        {
+          "letter": "C",
+          "text": "meals"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "According to the speaker, on big budget films trainees may get experience of",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "makeup for special effects."
+        },
+        {
+          "letter": "B",
+          "text": "working with different ethnicities."
+        },
+        {
+          "letter": "C",
+          "text": "creating a variety of hair styles."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "The speaker says a problem for makeup artists is",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "dealing with difficult directors."
+        },
+        {
+          "letter": "B",
+          "text": "being shouted at by their supervisor."
+        },
+        {
+          "letter": "C",
+          "text": "waiting around for hours doing nothing."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "How did the speaker feel when she met famous actors for the first time?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "very shy"
+        },
+        {
+          "letter": "B",
+          "text": "very proud"
+        },
+        {
+          "letter": "C",
+          "text": "very disappointed"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "What advice does the speaker give about makeup kits?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Always carry a basic kit with you."
+        },
+        {
+          "letter": "B",
+          "text": "Only buy the best products for a makeup kit."
+        },
+        {
+          "letter": "C",
+          "text": "Ask other makeup artists to check your kit."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "What advice does the speaker give about creating a portfolio?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Keep print and digital photos."
+        },
+        {
+          "letter": "B",
+          "text": "Only include a small selection of photos."
+        },
+        {
+          "letter": "C",
+          "text": "Get permission to use photos."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Prepping an actor",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": 18,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Continuity",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": 19,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "General",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": 20,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Applying makeup",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": 21,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Features of the lecture with the greatest impact (first)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 22,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Features of the lecture with the greatest impact (second)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 23,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Details about the research project that impressed the students (first)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 24,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Details about the research project that impressed the students (second)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 25,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Article on invasive lionfish",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 26,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Documentary on microplastics",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 27,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Podcast on ocean pollution",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 28,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Book on coastal ecosystems",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 29,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Article on metal toxicity",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 30,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Podcast on floating marine cities",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 31,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Three essential resources: …, fossil fuels, rubber",
+      "wordLimit": 1
+    },
+    {
+      "id": 32,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Natural rubber: the growth of the tree is … ",
+      "wordLimit": 1
+    },
+    {
+      "id": 33,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Production cannot easily be adjusted because of increasing or decreasing … ",
+      "wordLimit": 1
+    },
+    {
+      "id": 34,
+      "part": 4,
+      "kind": "text",
+      "prompt": "The tree only grows near the … ",
+      "wordLimit": 1
+    },
+    {
+      "id": 35,
+      "part": 4,
+      "kind": "text",
+      "prompt": "It is very difficult to … rubber after production",
+      "wordLimit": 1
+    },
+    {
+      "id": 36,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Lack of genetic diversity → danger of disease caused by a … ",
+      "wordLimit": 1
+    },
+    {
+      "id": 37,
+      "part": 4,
+      "kind": "text",
+      "prompt": "New threats include extreme … events",
+      "wordLimit": 1
+    },
+    {
+      "id": 38,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Synthetic rubber is less … than natural rubber",
+      "wordLimit": 1
+    },
+    {
+      "id": 39,
+      "part": 4,
+      "kind": "text",
+      "prompt": "A wild flower (a type of dandelion) has rubber in its … ",
+      "wordLimit": 1
+    },
+    {
+      "id": 40,
+      "part": 4,
+      "kind": "text",
+      "prompt": "It does not require good … ",
+      "wordLimit": 1
+    }
+  ],
+  "layout": [
+    {
+      "part": 0,
+      "from": 1,
+      "to": 6,
+      "nodes": [
+        [
+          "p",
+          "Complete the table below."
+        ],
+        [
+          "p",
+          "Write ONE WORD AND/OR A NUMBER for each answer."
+        ],
+        [
+          "table",
+          " ",
+          [
+            "tbody",
+            [
+              "tr",
+              " ",
+              [
+                "th",
+                "Name of course"
+              ],
+              " ",
+              [
+                "th",
+                "What you learn"
+              ],
+              " ",
+              [
+                "th",
+                "Cost"
+              ],
+              " ",
+              [
+                "th",
+                "Other information"
+              ],
+              " "
+            ],
+            " ",
+            [
+              "tr",
+              " ",
+              [
+                "td",
+                "Taster day"
+              ],
+              " ",
+              [
+                "td",
+                "introduction to sailing"
+              ],
+              " ",
+              [
+                "td",
+                "£120 if booking one place"
+              ],
+              " ",
+              [
+                "td",
+                "small groups (max  ",
+                {
+                  "gap": 1
+                },
+                " people)"
+              ],
+              " "
+            ],
+            " ",
+            [
+              "tr",
+              " ",
+              [
+                "td",
+                "Level 1"
+              ],
+              " ",
+              [
+                "td",
+                "basic theory e.g. understanding the  ",
+                {
+                  "gap": 2
+                },
+                " and tides ",
+                [
+                  "p",
+                  "basic sailing skills including  ",
+                  {
+                    "gap": 3
+                  },
+                  " information"
+                ]
+              ],
+              " ",
+              [
+                "td",
+                "£200 ",
+                [
+                  "p",
+                  " ",
+                  {
+                    "gap": 4
+                  },
+                  " available for club members"
+                ],
+                " ",
+                [
+                  "p",
+                  "all inclusive (plus a useful  ",
+                  {
+                    "gap": 5
+                  },
+                  " )"
+                ]
+              ],
+              " ",
+              [
+                "td",
+                "a  ",
+                {
+                  "gap": 6
+                },
+                " at the end of the course for all participants"
+              ],
+              " "
+            ],
+            " "
+          ]
+        ]
+      ]
+    },
+    {
+      "part": 0,
+      "from": 7,
+      "to": 10,
+      "nodes": [
+        [
+          "p",
+          "Complete the notes below."
+        ],
+        [
+          "p",
+          "Write ONE WORD ONLY for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "General information"
+          ]
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "Participants must be able to swim."
+          ],
+          " ",
+          [
+            "li",
+            "Bring suitable clothing, a  ",
+            {
+              "gap": 7
+            },
+            " and toiletries (e.g. shampoo)."
+          ],
+          " ",
+          [
+            "li",
+            "There is a  ",
+            {
+              "gap": 8
+            },
+            " at the club."
+          ],
+          " ",
+          [
+            "li",
+            "Online training  ",
+            {
+              "gap": 9
+            },
+            " are recommended."
+          ],
+          " ",
+          [
+            "li",
+            " ",
+            {
+              "gap": 10
+            },
+            " are available for course participants."
+          ],
+          " "
+        ]
+      ]
+    },
+    {
+      "part": 1,
+      "from": 11,
+      "to": 16,
+      "nodes": [
+        [
+          "p",
+          "Choose the correct letter, A, B or C."
+        ],
+        {
+          "choice": {
+            "q": [
+              11
+            ],
+            "multi": false,
+            "text": [
+              "What should trainees always expect to get when working on low budget short films?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "travel expenses"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "a minimum wage"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "meals"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              12
+            ],
+            "multi": false,
+            "text": [
+              "According to the speaker, on big budget films trainees may get experience of"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "makeup for special effects."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "working with different ethnicities."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "creating a variety of hair styles."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              13
+            ],
+            "multi": false,
+            "text": [
+              "The speaker says a problem for makeup artists is"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "dealing with difficult directors."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "being shouted at by their supervisor."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "waiting around for hours doing nothing."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              14
+            ],
+            "multi": false,
+            "text": [
+              "How did the speaker feel when she met famous actors for the first time?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "very shy"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "very proud"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "very disappointed"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              15
+            ],
+            "multi": false,
+            "text": [
+              "What advice does the speaker give about makeup kits?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Always carry a basic kit with you."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Only buy the best products for a makeup kit."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Ask other makeup artists to check your kit."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              16
+            ],
+            "multi": false,
+            "text": [
+              "What advice does the speaker give about creating a portfolio?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Keep print and digital photos."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Only include a small selection of photos."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Get permission to use photos."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 17,
+      "to": 20,
+      "nodes": [
+        [
+          "p",
+          "What ability is required for each of the following duties?"
+        ],
+        [
+          "p",
+          "Write the correct letter, A, B, or C."
+        ],
+        {
+          "cards": [
+            {
+              "v": "A",
+              "t": "being well-organised"
+            },
+            {
+              "v": "B",
+              "t": "being flexible"
+            },
+            {
+              "v": "C",
+              "t": "working quickly"
+            }
+          ]
+        },
+        [
+          "p",
+          " • Prepping an actor",
+          {
+            "drop": 17
+          }
+        ],
+        [
+          "p",
+          " • Continuity",
+          {
+            "drop": 18
+          }
+        ],
+        [
+          "p",
+          " • General",
+          {
+            "drop": 19
+          }
+        ],
+        [
+          "p",
+          " • Applying makeup",
+          {
+            "drop": 20
+          }
+        ]
+      ]
+    },
+    {
+      "part": 2,
+      "from": 21,
+      "to": 22,
+      "nodes": [
+        [
+          "p",
+          "Choose TWO letters, A-E."
+        ],
+        {
+          "choice": {
+            "q": [
+              21,
+              22
+            ],
+            "multi": true,
+            "text": [
+              "Which TWO features of the lecture on ocean biodiversity had the greatest impact on the students?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "the references to local problems"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "the broad focus of the examples"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "the practical suggestions for solutions"
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "the type of issues discussed"
+              },
+              {
+                "l": "E",
+                "v": "E",
+                "t": "the implications for government policy"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 23,
+      "to": 24,
+      "nodes": [
+        [
+          "p",
+          "Choose TWO letters, A-E."
+        ],
+        {
+          "choice": {
+            "q": [
+              23,
+              24
+            ],
+            "multi": true,
+            "text": [
+              "Which TWO details about the research project particularly impressed the students?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "the team's previous successes"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "its wide geographical scale"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "the use of new technology"
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "the extensive statistical evidence"
+              },
+              {
+                "l": "E",
+                "v": "E",
+                "t": "the large range of specialists involved"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 25,
+      "to": 30,
+      "nodes": [
+        [
+          "p",
+          "What is the students' opinion of each of the following resources related to ocean biodiversity?"
+        ],
+        [
+          "p",
+          "Choose SIX answers from the box and write the correct letter, A-H."
+        ],
+        {
+          "cards": [
+            {
+              "v": "A",
+              "t": "This is aimed at a very specialist audience."
+            },
+            {
+              "v": "B",
+              "t": "This is now rather outdated."
+            },
+            {
+              "v": "C",
+              "t": "This was an effective description of a new danger."
+            },
+            {
+              "v": "D",
+              "t": "This suggests possible ways to improve the situation."
+            },
+            {
+              "v": "E",
+              "t": "This does not give a balanced account."
+            },
+            {
+              "v": "F",
+              "t": "This is too predictable to be useful."
+            },
+            {
+              "v": "G",
+              "t": "This gives insufficient evidence for its claims."
+            },
+            {
+              "v": "H",
+              "t": "This gives a clear explanation of the problems."
+            }
+          ]
+        },
+        [
+          "p",
+          " • Article on invasive lionfish",
+          {
+            "drop": 25
+          }
+        ],
+        [
+          "p",
+          " • Documentary on microplastics",
+          {
+            "drop": 26
+          }
+        ],
+        [
+          "p",
+          " • Podcast on ocean pollution",
+          {
+            "drop": 27
+          }
+        ],
+        [
+          "p",
+          " • Book on coastal ecosystems",
+          {
+            "drop": 28
+          }
+        ],
+        [
+          "p",
+          " • Article on metal toxicity",
+          {
+            "drop": 29
+          }
+        ],
+        [
+          "p",
+          " • Podcast on floating marine cities",
+          {
+            "drop": 30
+          }
+        ]
+      ]
+    },
+    {
+      "part": 3,
+      "from": 31,
+      "to": 40,
+      "nodes": [
+        [
+          "p",
+          "Complete the notes below."
+        ],
+        [
+          "p",
+          "Write ONE WORD ONLY for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Sources of rubber"
+          ]
+        ],
+        [
+          "p",
+          "Three resources which are essential for industrial civilisation"
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            " ",
+            {
+              "gap": 31
+            }
+          ],
+          " ",
+          [
+            "li",
+            "fossil fuels"
+          ],
+          " ",
+          [
+            "li",
+            "rubber"
+          ],
+          " "
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Natural rubber"
+          ]
+        ],
+        [
+          "p",
+          "This mainly comes from the Pará rubber tree, now cultivated in South-East Asia. The supply is limited because"
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "the growth of the tree is  ",
+            {
+              "gap": 32
+            },
+            " ."
+          ],
+          " ",
+          [
+            "li",
+            "production cannot easily be adjusted because of increasing or decreasing  ",
+            {
+              "gap": 33
+            },
+            " ."
+          ],
+          " ",
+          [
+            "li",
+            "the tree only grows near the  ",
+            {
+              "gap": 34
+            },
+            " ."
+          ],
+          " ",
+          [
+            "li",
+            "extracting the latex (rubber) is labour-intensive"
+          ],
+          " ",
+          [
+            "li",
+            "it is very difficult to  ",
+            {
+              "gap": 35
+            },
+            " rubber after production."
+          ],
+          " "
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "New threats include"
+          ]
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "lack of genetic diversity, leading to danger of disease caused by a  ",
+            {
+              "gap": 36
+            },
+            " ."
+          ],
+          " ",
+          [
+            "li",
+            "a shift to the cultivation of palm oil"
+          ],
+          " ",
+          [
+            "li",
+            "extreme  ",
+            {
+              "gap": 37
+            },
+            " events."
+          ],
+          " "
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Synthetic rubber"
+          ]
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "may be used for engine parts and cooking utensils"
+          ],
+          " ",
+          [
+            "li",
+            "is less  ",
+            {
+              "gap": 38
+            },
+            " than natural rubber"
+          ],
+          " ",
+          [
+            "li",
+            "is unsuitable for many purposes e.g. the tyres of aircraft."
+          ],
+          " "
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "An alternative source of natural rubber"
+          ]
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "A wild flower (a type of dandelion) has rubber in its  ",
+            {
+              "gap": 39
+            },
+            " ."
+          ],
+          " ",
+          [
+            "li",
+            "It can be grown in many locations and does not require good  ",
+            {
+              "gap": 40
+            },
+            " ."
+          ],
+          " "
+        ]
+      ]
+    }
   ]
 }

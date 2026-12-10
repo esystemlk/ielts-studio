@@ -4,71 +4,1331 @@
   "version": 1,
   "endpoint": "/api/ielts-listening/cambridge-15-test-4",
   "sections": [
-    { "part": 1, "title": "Part 1", "subtitle": "Customer satisfaction survey", "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-15%2Ftest-4%2Fpart-1.mp3?alt=media" },
-    { "part": 2, "title": "Part 2", "subtitle": "Croft Valley Park", "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-15%2Ftest-4%2Fpart-2.mp3?alt=media" },
-    { "part": 3, "title": "Part 3", "subtitle": "Presentation about refrigeration", "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-15%2Ftest-4%2Fpart-3.mp3?alt=media" },
-    { "part": 4, "title": "Part 4", "subtitle": "The Industrial Revolution in Britain", "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-15%2Ftest-4%2Fpart-4.mp3?alt=media" }
+    {
+      "part": 1,
+      "title": "Part 1",
+      "subtitle": "Customer satisfaction survey",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-15%2Ftest-4%2Fpart-1.mp3?alt=media"
+    },
+    {
+      "part": 2,
+      "title": "Part 2",
+      "subtitle": "Croft Valley Park",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-15%2Ftest-4%2Fpart-2.mp3?alt=media"
+    },
+    {
+      "part": 3,
+      "title": "Part 3",
+      "subtitle": "Presentation about refrigeration",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-15%2Ftest-4%2Fpart-3.mp3?alt=media"
+    },
+    {
+      "part": 4,
+      "title": "Part 4",
+      "subtitle": "The Industrial Revolution in Britain",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-15%2Ftest-4%2Fpart-4.mp3?alt=media"
+    }
   ],
   "groups": {
-    "1": { "title": "Questions 1–10 · Form completion", "instructions": "Complete the form below (Customer Satisfaction Survey). Write ONE WORD AND/OR A NUMBER for each answer.  Example: Name — Sophie Bird." },
-    "11": { "title": "Questions 11–16 · Map labelling", "instructions": "Label the map of Croft Valley Park below. Drag the correct letter, A–H, onto each question — or tap a question, then tap a letter." },
-    "17": { "title": "Questions 17–18 · Choose TWO letters", "instructions": "What does the speaker say about the adventure playground? Choose TWO letters, A–E.  A: Children must be supervised. · B: It costs more in winter. · C: Some activities are only for younger children. · D: No payment is required. · E: It was recently expanded." },
-    "19": { "title": "Questions 19–20 · Choose TWO letters", "instructions": "What does the speaker say about the glass houses? Choose TWO letters, A–E.  A: They are closed at weekends. · B: Volunteers are needed to work there. · C: They were badly damaged by fire. · D: More money is needed to repair some of the glass. · E: Visitors can see palm trees from tropical regions." },
-    "21": { "title": "Questions 21–24 · Multiple choice", "instructions": "Choose the correct letter, A, B or C. (Presentation about refrigeration)" },
+    "1": {
+      "title": "Questions 1–10 · Form completion",
+      "instructions": "Complete the form below (Customer Satisfaction Survey). Write ONE WORD AND/OR A NUMBER for each answer.  Example: Name — Sophie Bird."
+    },
+    "11": {
+      "title": "Questions 11–16 · Map labelling",
+      "instructions": "Label the map of Croft Valley Park below. Drag the correct letter, A–H, onto each question — or tap a question, then tap a letter."
+    },
+    "17": {
+      "title": "Questions 17–18 · Choose TWO letters",
+      "instructions": "What does the speaker say about the adventure playground? Choose TWO letters, A–E.  A: Children must be supervised. · B: It costs more in winter. · C: Some activities are only for younger children. · D: No payment is required. · E: It was recently expanded."
+    },
+    "19": {
+      "title": "Questions 19–20 · Choose TWO letters",
+      "instructions": "What does the speaker say about the glass houses? Choose TWO letters, A–E.  A: They are closed at weekends. · B: Volunteers are needed to work there. · C: They were badly damaged by fire. · D: More money is needed to repair some of the glass. · E: Visitors can see palm trees from tropical regions."
+    },
+    "21": {
+      "title": "Questions 21–24 · Multiple choice",
+      "instructions": "Choose the correct letter, A, B or C. (Presentation about refrigeration)"
+    },
     "25": {
       "title": "Questions 25–30 · Matching",
       "instructions": "Who is going to do research into each topic? Drag the correct letter, A, B or C, onto each topic — or tap a topic, then tap an option.",
       "matchOptions": [
-        { "letter": "A", "text": "Annie" },
-        { "letter": "B", "text": "Jack" },
-        { "letter": "C", "text": "both Annie and Jack" }
+        {
+          "letter": "A",
+          "text": "Annie"
+        },
+        {
+          "letter": "B",
+          "text": "Jack"
+        },
+        {
+          "letter": "C",
+          "text": "both Annie and Jack"
+        }
       ]
     },
-    "31": { "title": "Questions 31–40 · Note completion", "instructions": "Complete the notes below (How the Industrial Revolution affected life in Britain). Write ONE WORD ONLY for each answer." }
+    "31": {
+      "title": "Questions 31–40 · Note completion",
+      "instructions": "Complete the notes below (How the Industrial Revolution affected life in Britain). Write ONE WORD ONLY for each answer."
+    }
   },
   "blocks": [
-    { "type": "map", "startId": 11, "endId": 16, "image": "/images/ielts/listening/cambridge-15-test-4-map.png", "alt": "Map of Croft Valley Park with north and south gates, a central lake, the old museum, adventure playground, glass houses, and lettered locations A to H." }
+    {
+      "type": "map",
+      "startId": 11,
+      "endId": 16,
+      "image": "/images/ielts/listening/cambridge-15-test-4-map.png",
+      "alt": "Map of Croft Valley Park with north and south gates, a central lake, the old museum, adventure playground, glass houses, and lettered locations A to H."
+    }
   ],
   "questions": [
-    { "id": 1, "part": 1, "kind": "text", "prompt": "Occupation: … ", "wordLimit": 2 },
-    { "id": 2, "part": 1, "kind": "text", "prompt": "Reason for travel today: … ", "wordLimit": 2 },
-    { "id": 3, "part": 1, "kind": "text", "prompt": "Name of station returning to: … ", "wordLimit": 2 },
-    { "id": 4, "part": 1, "kind": "text", "prompt": "Type of ticket purchased: a … ticket", "wordLimit": 2 },
-    { "id": 5, "part": 1, "kind": "text", "prompt": "Cost of ticket: £ … ", "wordLimit": 2 },
-    { "id": 6, "part": 1, "kind": "text", "prompt": "Where ticket was bought: … (an e-ticket)", "wordLimit": 2 },
-    { "id": 7, "part": 1, "kind": "text", "prompt": "Least satisfied with journey: the … this morning", "wordLimit": 2 },
-    { "id": 8, "part": 1, "kind": "text", "prompt": "Most satisfied with station facilities: how much … was provided", "wordLimit": 2 },
-    { "id": 9, "part": 1, "kind": "text", "prompt": "Least satisfied with: lack of seats, particularly on the … ", "wordLimit": 2 },
-    { "id": 10, "part": 1, "kind": "text", "prompt": "Neither satisfied nor dissatisfied with: the … available", "wordLimit": 2 },
-    { "id": 11, "part": 2, "kind": "choice", "prompt": "café", "options": ["A", "B", "C", "D", "E", "F", "G", "H"] },
-    { "id": 12, "part": 2, "kind": "choice", "prompt": "toilets", "options": ["A", "B", "C", "D", "E", "F", "G", "H"] },
-    { "id": 13, "part": 2, "kind": "choice", "prompt": "formal gardens", "options": ["A", "B", "C", "D", "E", "F", "G", "H"] },
-    { "id": 14, "part": 2, "kind": "choice", "prompt": "outdoor gym", "options": ["A", "B", "C", "D", "E", "F", "G", "H"] },
-    { "id": 15, "part": 2, "kind": "choice", "prompt": "skateboard ramp", "options": ["A", "B", "C", "D", "E", "F", "G", "H"] },
-    { "id": 16, "part": 2, "kind": "choice", "prompt": "wild flowers", "options": ["A", "B", "C", "D", "E", "F", "G", "H"] },
-    { "id": 17, "part": 2, "kind": "choice", "prompt": "About the adventure playground (first)", "options": ["A", "B", "C", "D", "E"] },
-    { "id": 18, "part": 2, "kind": "choice", "prompt": "About the adventure playground (second)", "options": ["A", "B", "C", "D", "E"] },
-    { "id": 19, "part": 2, "kind": "choice", "prompt": "About the glass houses (first)", "options": ["A", "B", "C", "D", "E"] },
-    { "id": 20, "part": 2, "kind": "choice", "prompt": "About the glass houses (second)", "options": ["A", "B", "C", "D", "E"] },
-    { "id": 21, "part": 3, "kind": "choice", "prompt": "What did Annie discover from reading about icehouses?", "options": ["A", "B", "C"], "choices": [{ "letter": "A", "text": "why they were first created" }, { "letter": "B", "text": "how the ice was kept frozen" }, { "letter": "C", "text": "where they were located" }] },
-    { "id": 22, "part": 3, "kind": "choice", "prompt": "What point does Annie make about refrigeration in ancient Rome?", "options": ["A", "B", "C"], "choices": [{ "letter": "A", "text": "It became a commercial business." }, { "letter": "B", "text": "It used snow from nearby." }, { "letter": "C", "text": "It took a long time to become popular." }] },
-    { "id": 23, "part": 3, "kind": "choice", "prompt": "In connection with modern refrigerators, both Annie and Jack are worried about", "options": ["A", "B", "C"], "choices": [{ "letter": "A", "text": "the complexity of the technology." }, { "letter": "B", "text": "the fact that some are disposed of irresponsibly." }, { "letter": "C", "text": "the large number that quickly break down." }] },
-    { "id": 24, "part": 3, "kind": "choice", "prompt": "What do Jack and Annie agree regarding domestic fridges?", "options": ["A", "B", "C"], "choices": [{ "letter": "A", "text": "They are generally good value for money." }, { "letter": "B", "text": "There are plenty of useful variations." }, { "letter": "C", "text": "They are more useful than other domestic appliances." }] },
-    { "id": 25, "part": 3, "kind": "choice", "prompt": "the goods that are refrigerated", "options": ["A", "B", "C"] },
-    { "id": 26, "part": 3, "kind": "choice", "prompt": "the effects on health", "options": ["A", "B", "C"] },
-    { "id": 27, "part": 3, "kind": "choice", "prompt": "the impact on food producers", "options": ["A", "B", "C"] },
-    { "id": 28, "part": 3, "kind": "choice", "prompt": "the impact on cities", "options": ["A", "B", "C"] },
-    { "id": 29, "part": 3, "kind": "choice", "prompt": "refrigerated transport", "options": ["A", "B", "C"] },
-    { "id": 30, "part": 3, "kind": "choice", "prompt": "domestic fridges", "options": ["A", "B", "C"] },
-    { "id": 31, "part": 4, "kind": "text", "prompt": "People's possessions were used to measure Britain's … ", "wordLimit": 1 },
-    { "id": 32, "part": 4, "kind": "text", "prompt": "Developments in production of goods and in … greatly changed lives", "wordLimit": 1 },
-    { "id": 33, "part": 4, "kind": "text", "prompt": "Manufacturing: it needed the new types of … that were used then", "wordLimit": 1 },
-    { "id": 34, "part": 4, "kind": "text", "prompt": "The leading industry was … ", "wordLimit": 1 },
-    { "id": 35, "part": 4, "kind": "text", "prompt": "New … made factories necessary, so more people moved into towns", "wordLimit": 1 },
-    { "id": 36, "part": 4, "kind": "text", "prompt": "Transport: greater access to … made people more aware of what they could buy", "wordLimit": 1 },
-    { "id": 37, "part": 4, "kind": "text", "prompt": "When shopping, people were not limited to buying … goods", "wordLimit": 1 },
-    { "id": 38, "part": 4, "kind": "text", "prompt": "Retailing: goods more visible inside stores because of better … ", "wordLimit": 1 },
-    { "id": 39, "part": 4, "kind": "text", "prompt": "Goods more visible outside stores because … were bigger", "wordLimit": 1 },
-    { "id": 40, "part": 4, "kind": "text", "prompt": "… that was persuasive became much more common", "wordLimit": 1 }
+    {
+      "id": 1,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Occupation: … ",
+      "wordLimit": 2
+    },
+    {
+      "id": 2,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Reason for travel today: … ",
+      "wordLimit": 2
+    },
+    {
+      "id": 3,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Name of station returning to: … ",
+      "wordLimit": 2
+    },
+    {
+      "id": 4,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Type of ticket purchased: a … ticket",
+      "wordLimit": 2
+    },
+    {
+      "id": 5,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Cost of ticket: £ … ",
+      "wordLimit": 2
+    },
+    {
+      "id": 6,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Where ticket was bought: … (an e-ticket)",
+      "wordLimit": 2
+    },
+    {
+      "id": 7,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Least satisfied with journey: the … this morning",
+      "wordLimit": 2
+    },
+    {
+      "id": 8,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Most satisfied with station facilities: how much … was provided",
+      "wordLimit": 2
+    },
+    {
+      "id": 9,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Least satisfied with: lack of seats, particularly on the … ",
+      "wordLimit": 2
+    },
+    {
+      "id": 10,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Neither satisfied nor dissatisfied with: the … available",
+      "wordLimit": 2
+    },
+    {
+      "id": 11,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "café",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 12,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "toilets",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 13,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "formal gardens",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 14,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "outdoor gym",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 15,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "skateboard ramp",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 16,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "wild flowers",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 17,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "About the adventure playground (first)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 18,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "About the adventure playground (second)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 19,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "About the glass houses (first)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 20,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "About the glass houses (second)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 21,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "What did Annie discover from reading about icehouses?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "why they were first created"
+        },
+        {
+          "letter": "B",
+          "text": "how the ice was kept frozen"
+        },
+        {
+          "letter": "C",
+          "text": "where they were located"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "What point does Annie make about refrigeration in ancient Rome?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "It became a commercial business."
+        },
+        {
+          "letter": "B",
+          "text": "It used snow from nearby."
+        },
+        {
+          "letter": "C",
+          "text": "It took a long time to become popular."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "In connection with modern refrigerators, both Annie and Jack are worried about",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "the complexity of the technology."
+        },
+        {
+          "letter": "B",
+          "text": "the fact that some are disposed of irresponsibly."
+        },
+        {
+          "letter": "C",
+          "text": "the large number that quickly break down."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "What do Jack and Annie agree regarding domestic fridges?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "They are generally good value for money."
+        },
+        {
+          "letter": "B",
+          "text": "There are plenty of useful variations."
+        },
+        {
+          "letter": "C",
+          "text": "They are more useful than other domestic appliances."
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "the goods that are refrigerated",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": 26,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "the effects on health",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": 27,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "the impact on food producers",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": 28,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "the impact on cities",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": 29,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "refrigerated transport",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": 30,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "domestic fridges",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": 31,
+      "part": 4,
+      "kind": "text",
+      "prompt": "People's possessions were used to measure Britain's … ",
+      "wordLimit": 1
+    },
+    {
+      "id": 32,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Developments in production of goods and in … greatly changed lives",
+      "wordLimit": 1
+    },
+    {
+      "id": 33,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Manufacturing: it needed the new types of … that were used then",
+      "wordLimit": 1
+    },
+    {
+      "id": 34,
+      "part": 4,
+      "kind": "text",
+      "prompt": "The leading industry was … ",
+      "wordLimit": 1
+    },
+    {
+      "id": 35,
+      "part": 4,
+      "kind": "text",
+      "prompt": "New … made factories necessary, so more people moved into towns",
+      "wordLimit": 1
+    },
+    {
+      "id": 36,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Transport: greater access to … made people more aware of what they could buy",
+      "wordLimit": 1
+    },
+    {
+      "id": 37,
+      "part": 4,
+      "kind": "text",
+      "prompt": "When shopping, people were not limited to buying … goods",
+      "wordLimit": 1
+    },
+    {
+      "id": 38,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Retailing: goods more visible inside stores because of better … ",
+      "wordLimit": 1
+    },
+    {
+      "id": 39,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Goods more visible outside stores because … were bigger",
+      "wordLimit": 1
+    },
+    {
+      "id": 40,
+      "part": 4,
+      "kind": "text",
+      "prompt": "… that was persuasive became much more common",
+      "wordLimit": 1
+    }
+  ],
+  "layout": [
+    {
+      "part": 0,
+      "from": 1,
+      "to": 10,
+      "nodes": [
+        [
+          "p",
+          "Complete the form below."
+        ],
+        [
+          "p",
+          "Write ",
+          [
+            "strong",
+            "ONE WORD AND/OR A NUMBER"
+          ],
+          " for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            [
+              "strong",
+              "Customer Satisfaction Survey"
+            ]
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Customer details"
+          ]
+        ],
+        [
+          "p",
+          "Name: Sophie Bird"
+        ],
+        [
+          "p",
+          "Occupation:  ",
+          {
+            "gap": 1
+          }
+        ],
+        [
+          "p",
+          "Reason for travel today:  ",
+          {
+            "gap": 2
+          }
+        ],
+        [
+          "p",
+          " "
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Journey information"
+          ]
+        ],
+        [
+          "p",
+          "Name of station returning to:  ",
+          {
+            "gap": 3
+          }
+        ],
+        [
+          "p",
+          "Type of ticket purchased: Standard  ",
+          {
+            "gap": 4
+          },
+          " ticket"
+        ],
+        [
+          "p",
+          "Cost of ticket: £ ",
+          {
+            "gap": 5
+          }
+        ],
+        [
+          "p",
+          "When ticket was purchased: Yesterday"
+        ],
+        [
+          "p",
+          "Where ticket was bought:  ",
+          {
+            "gap": 6
+          }
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Satisfaction with journey"
+          ]
+        ],
+        [
+          "p",
+          "Most satisfied with: the wifi"
+        ],
+        [
+          "p",
+          "Least satisfied with: the  ",
+          {
+            "gap": 7
+          },
+          " this morning."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Satisfaction with station facilities"
+          ]
+        ],
+        [
+          "p",
+          "Most satisfied with: how much  ",
+          {
+            "gap": 8
+          },
+          " was provided"
+        ],
+        [
+          "p",
+          "Least satisfied with: lack of seats, particularly on the  ",
+          {
+            "gap": 9
+          }
+        ],
+        [
+          "p",
+          "Neither satisfied nor dissatisfied with: the  ",
+          {
+            "gap": 10
+          },
+          " available"
+        ]
+      ]
+    },
+    {
+      "part": 1,
+      "from": 11,
+      "to": 16,
+      "nodes": [
+        [
+          "p",
+          "Label the map below."
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letter, ",
+            [
+              "strong",
+              "A-H"
+            ],
+            ", next to Questions"
+          ]
+        ],
+        [
+          "p",
+          {
+            "img": "/images/ielts/listening/cambridge-15-test-4-map.png",
+            "alt": "Map of Croft Valley Park with north and south gates, a central lake, the old museum, adventure playground, glass houses, and lettered locations A to H."
+          }
+        ],
+        {
+          "match": {
+            "letters": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H"
+            ],
+            "rows": [
+              {
+                "q": 11,
+                "text": [
+                  "café"
+                ]
+              },
+              {
+                "q": 12,
+                "text": [
+                  "toilets"
+                ]
+              },
+              {
+                "q": 13,
+                "text": [
+                  "formal gardens"
+                ]
+              },
+              {
+                "q": 14,
+                "text": [
+                  "outdoor gym"
+                ]
+              },
+              {
+                "q": 15,
+                "text": [
+                  "skateboard ramp"
+                ]
+              },
+              {
+                "q": 16,
+                "text": [
+                  "wild flowers"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 17,
+      "to": 18,
+      "nodes": [
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "TWO"
+          ],
+          " letters, ",
+          [
+            "strong",
+            "A-E"
+          ],
+          "."
+        ],
+        {
+          "choice": {
+            "q": [
+              17,
+              18
+            ],
+            "multi": true,
+            "text": [
+              "What does the speaker say about the adventure playground?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Children must be supervised."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "It costs more in winter."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Some activities are only for younger children."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "No payment is required."
+              },
+              {
+                "l": "E",
+                "v": "E",
+                "t": "It was recently expanded."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 19,
+      "to": 20,
+      "nodes": [
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "TWO"
+          ],
+          " letters, ",
+          [
+            "strong",
+            "A-E"
+          ],
+          "."
+        ],
+        {
+          "choice": {
+            "q": [
+              19,
+              20
+            ],
+            "multi": true,
+            "text": [
+              "What does the speaker say about the glass houses?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "They are closed at weekends."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Volunteers are needed to work there."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "They were badly damaged by fire."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "More money is needed to repair some of the glass."
+              },
+              {
+                "l": "E",
+                "v": "E",
+                "t": "Visitors can see palm trees from tropical regions."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 21,
+      "to": 24,
+      "nodes": [
+        [
+          "p",
+          "Choose the correct letter, ",
+          [
+            "strong",
+            "A"
+          ],
+          ", ",
+          [
+            "strong",
+            "B"
+          ],
+          " or ",
+          [
+            "strong",
+            "C"
+          ],
+          "."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            [
+              "strong",
+              "Presentation about refrigeration"
+            ]
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              21
+            ],
+            "multi": false,
+            "text": [
+              "What did Annie discover from reading about icehouses?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "why they were first created"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "how the ice was kept frozen"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "where they were located"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              22
+            ],
+            "multi": false,
+            "text": [
+              "What point does Annie make about refrigeration in ancient Rome?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "It became a commercial business."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "It used snow from nearby."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "It took a long time to become popular."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              23
+            ],
+            "multi": false,
+            "text": [
+              "In connection with modern refrigerators, both Annie and Jack are worried about"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "the complexity of the technology."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "the fact that some are disposed of irresponsibly."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "the large number that quickly break down."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              24
+            ],
+            "multi": false,
+            "text": [
+              "What do Jack and Annie agree regarding domestic fridges?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "They are generally good value for money."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "There are plenty of useful variations."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "They are more useful than other domestic appliances."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 25,
+      "to": 30,
+      "nodes": [
+        [
+          "p",
+          "Who is going to do research into each topic?"
+        ],
+        [
+          "p",
+          "Write the correct letter, ",
+          [
+            "strong",
+            "A"
+          ],
+          ", ",
+          [
+            "strong",
+            "B"
+          ],
+          " or ",
+          [
+            "strong",
+            "C"
+          ],
+          ", next to Questions."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "People"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Topics"
+          ]
+        ],
+        {
+          "cards": [
+            {
+              "v": "A",
+              "t": "Annie"
+            },
+            {
+              "v": "B",
+              "t": "Jack"
+            },
+            {
+              "v": "C",
+              "t": "both Annie and Jack"
+            }
+          ]
+        },
+        [
+          "p",
+          " • the goods that are refrigerated",
+          {
+            "drop": 25
+          }
+        ],
+        [
+          "p",
+          " • the effects on health",
+          {
+            "drop": 26
+          }
+        ],
+        [
+          "p",
+          " • the impact on food producers",
+          {
+            "drop": 27
+          }
+        ],
+        [
+          "p",
+          " • the impact on cities",
+          {
+            "drop": 28
+          }
+        ],
+        [
+          "p",
+          " • refrigerated transport",
+          {
+            "drop": 29
+          }
+        ],
+        [
+          "p",
+          " • domestic fridges",
+          {
+            "drop": 30
+          }
+        ]
+      ]
+    },
+    {
+      "part": 3,
+      "from": 31,
+      "to": 40,
+      "nodes": [
+        [
+          "p",
+          "Complete the notes below."
+        ],
+        [
+          "p",
+          "Write ",
+          [
+            "strong",
+            "ONE WORD ONLY"
+          ],
+          " for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            [
+              "strong",
+              "How the Industrial Revolution affected life in Britain"
+            ]
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "19th century"
+          ]
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "For the first time, people’s possessions were used to measure Britain’s  ",
+            {
+              "gap": 31
+            },
+            "."
+          ],
+          " ",
+          [
+            "li",
+            "Developments in production of goods and in  ",
+            {
+              "gap": 32
+            },
+            " greatly changed lives."
+          ],
+          " "
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "MAIN AREAS OF CHANGE"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Manufacturing"
+          ]
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "The Industrial Revolution would not have happened without the new types of  ",
+            {
+              "gap": 33
+            },
+            " that were used then."
+          ],
+          " ",
+          [
+            "li",
+            "The leading industry was  ",
+            {
+              "gap": 34
+            },
+            " (its products became widely available)."
+          ],
+          " ",
+          [
+            "li",
+            "New  ",
+            {
+              "gap": 35
+            },
+            " made factories necessary and so more people moved into towns."
+          ],
+          " "
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Transport"
+          ]
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "The railways took the place of canals."
+          ],
+          " ",
+          [
+            "li",
+            "Because of the new transport:"
+          ],
+          " "
+        ],
+        [
+          "p",
+          "– greater access to  ",
+          {
+            "gap": 36
+          },
+          " made people more aware of what they could buy in shops."
+        ],
+        [
+          "p",
+          "– when shopping, people were not limited to buying  ",
+          {
+            "gap": 37
+          },
+          " goods."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Retailing"
+          ]
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "The first department stores were opened."
+          ],
+          " ",
+          [
+            "li",
+            "The displays of goods were more visible:"
+          ],
+          " "
+        ],
+        [
+          "p",
+          "– inside stores because of better  ",
+          {
+            "gap": 38
+          },
+          "."
+        ],
+        [
+          "p",
+          "– outside stores, because  ",
+          {
+            "gap": 39
+          },
+          " were bigger."
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            " ",
+            {
+              "gap": 40
+            },
+            " that was persuasive became much more common."
+          ],
+          " "
+        ]
+      ]
+    }
   ]
 }

@@ -1,6 +1,8 @@
 'use client';
 
 import Link from 'next/link';
+import { useEffect } from 'react';
+import { useRouter } from 'next/navigation';
 import { useUser } from '@/firebase';
 
 /** Plans page header: the signed-in student's name and a Dashboard link, or Sign in / Sign up when signed out. */
@@ -30,4 +32,17 @@ export function FreeCta() {
   const { user, isUserLoading } = useUser();
   if (!isUserLoading && user) return <Link className="btn secondary" href="/dashboard">You have Free · open dashboard</Link>;
   return <Link className="btn secondary" href="/signup">Create free account</Link>;
+}
+
+/** Home is the plans page: a signed-in student who lands here goes to the dashboard.
+ *  In-app "Plans" links use /?plans, and ?buy= comes back from sign-in to finish a purchase, so both stay. */
+export function SignedInHome() {
+  const { user, isUserLoading } = useUser();
+  const router = useRouter();
+  useEffect(() => {
+    if (isUserLoading || !user) return;
+    const q = new URLSearchParams(window.location.search);
+    if (!q.has('plans') && !q.has('buy')) router.replace('/dashboard');
+  }, [user, isUserLoading, router]);
+  return null;
 }

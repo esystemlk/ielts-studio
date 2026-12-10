@@ -707,5 +707,1000 @@
         "NOT GIVEN"
       ]
     }
+  ],
+  "layout": [
+    {
+      "part": 0,
+      "from": 1,
+      "to": 7,
+      "nodes": [
+        [
+          "p",
+          "Complete the notes below."
+        ],
+        [
+          "p",
+          "Choose ONE WORD ONLY from the passage for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "The saiga"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Adaptations"
+          ]
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "has a large bulbous nose with swollen nostrils that ",
+            [
+              "p",
+              "- keep  ",
+              {
+                "gap": 1
+              },
+              " out"
+            ],
+            " ",
+            [
+              "p",
+              "- lower the temperature of its  ",
+              {
+                "gap": 2
+              },
+              " in summer"
+            ],
+            " ",
+            [
+              "p",
+              "- warm the air entering its lungs in winter"
+            ]
+          ],
+          " ",
+          [
+            "li",
+            "grows a thick  ",
+            {
+              "gap": 3
+            },
+            " in winter, which it loses in spring"
+          ],
+          " "
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Reasons for population decline"
+          ]
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "poaching, especially for the  ",
+            {
+              "gap": 4
+            },
+            " of male saiga"
+          ],
+          " ",
+          [
+            "li",
+            "expansion of farms and settlements, causing ",
+            [
+              "p",
+              "- reduction in the size of the saiga's  ",
+              {
+                "gap": 5
+              },
+              "."
+            ],
+            " ",
+            [
+              "p",
+              "- loss of access to the  ",
+              {
+                "gap": 6
+              },
+              " which they use for migration"
+            ]
+          ],
+          " ",
+          [
+            "li",
+            "various forms of disease, leading to mass mortality events"
+          ],
+          " ",
+          [
+            "li",
+            "climate change, causing the disappearance of  ",
+            {
+              "gap": 7
+            },
+            " which the saiga relied on"
+          ],
+          " "
+        ]
+      ]
+    },
+    {
+      "part": 0,
+      "from": 8,
+      "to": 13,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the information given in Reading Passage 1?"
+        ],
+        [
+          "p",
+          "TRUE if the statement agrees with the information"
+        ],
+        [
+          "p",
+          "FALSE if the statement contradicts the information"
+        ],
+        [
+          "p",
+          "NOT GIVEN if there is no information on this"
+        ],
+        {
+          "choice": {
+            "q": [
+              8
+            ],
+            "multi": false,
+            "text": [
+              "Today, numbers of saiga are distributed evenly across four nations in Central Asia: Kazakhstan, Russia, Mongolia and Uzbekistan."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              9
+            ],
+            "multi": false,
+            "text": [
+              "For most of the 20th century, the population of saiga were falling."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              10
+            ],
+            "multi": false,
+            "text": [
+              "Efforts to protect rhinos in Africa had a significant effect on saiga populations."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              11
+            ],
+            "multi": false,
+            "text": [
+              "Unpredictable fluctuations in climate are threatening the wildlife of Central Asia more than in other parts of the world."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              12
+            ],
+            "multi": false,
+            "text": [
+              "The Altyn Dala Conservation Initiative was formed for the benefit of a number of different animals."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              13
+            ],
+            "multi": false,
+            "text": [
+              "The Altyn Dala Conservation Initiative's recognition as a World Restoration Flagship project attracted additional international funding for the scheme."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 14,
+      "to": 18,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the information given in Reading Passage 2?"
+        ],
+        [
+          "p",
+          "TRUE if the statement agrees with the information"
+        ],
+        [
+          "p",
+          "FALSE if the statement contradicts the information"
+        ],
+        [
+          "p",
+          "NOT GIVEN if there is no information on this"
+        ],
+        {
+          "choice": {
+            "q": [
+              14
+            ],
+            "multi": false,
+            "text": [
+              "The population of Dar es Salaam is rising more rapidly than was previously predicted."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              15
+            ],
+            "multi": false,
+            "text": [
+              "Most of the residents of Dar es Salaam live in high-rise blocks on the edge of the city."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              16
+            ],
+            "multi": false,
+            "text": [
+              "Residents have been consulted about their views on the suburban rail line in Dar es Salaam."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              17
+            ],
+            "multi": false,
+            "text": [
+              "The majority of the present residential development in Dar es Salaam is unplanned."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              18
+            ],
+            "multi": false,
+            "text": [
+              "Dar es Salaam's authorities have decided to follow the public transport plan adopted by a large number of African cities."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 19,
+      "to": 26,
+      "nodes": [
+        [
+          "p",
+          "Complete the notes below."
+        ],
+        [
+          "p",
+          "Choose ONE WORD ONLY from the passage for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Dar es Salaam's DART Bus Rapid Transit system"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Features"
+          ]
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "the buses use designated  ",
+            {
+              "gap": 19
+            },
+            " to cut down on delays"
+          ],
+          " ",
+          [
+            "li",
+            "passengers pay fares before  ",
+            {
+              "gap": 20
+            }
+          ],
+          " ",
+          [
+            "li",
+            "passengers in  ",
+            {
+              "gap": 21
+            },
+            " can use every part of the system"
+          ],
+          " "
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Problems"
+          ]
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "the temperature control is sometimes not activated in order to reduce  ",
+            {
+              "gap": 22
+            },
+            " use"
+          ],
+          " ",
+          [
+            "li",
+            "insufficient number of vehicles are available due to the effects of a severe  ",
+            {
+              "gap": 23
+            }
+          ],
+          " ",
+          [
+            "li",
+            "passengers are unable to use  ",
+            {
+              "gap": 24
+            },
+            " because some equipment is out of action"
+          ],
+          " ",
+          [
+            "li",
+            "tickets have to be checked manually at station  ",
+            {
+              "gap": 25
+            }
+          ],
+          " ",
+          [
+            "li",
+            " ",
+            {
+              "gap": 26
+            },
+            " frequently build up during rush hours"
+          ],
+          " "
+        ]
+      ]
+    },
+    {
+      "part": 2,
+      "from": 27,
+      "to": 30,
+      "nodes": [
+        [
+          "p",
+          "Choose the correct letter, A, B, C or D."
+        ],
+        {
+          "choice": {
+            "q": [
+              27
+            ],
+            "multi": false,
+            "text": [
+              "What is the writer doing in the second paragraph?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "pinpointing some key changes in our understanding of prehistory"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "outlining some aspects of prehistory which are still poorly understood"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "summarising some attitudes towards recent archaeological revelations"
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "giving an overview of some current disagreements among archaeologists"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              28
+            ],
+            "multi": false,
+            "text": [
+              "In the sixth paragraph, the writer mentions mobile phones to make the point that"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "most developments happen in a gradual way."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "innovation can come from a variety of sources."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "not all technological advancements are positive."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "the path of evolution can often be unpredictable."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              29
+            ],
+            "multi": false,
+            "text": [
+              "In the seventh paragraph, the phrase 'unpick this stuff' refers to the task of"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "assessing the impact of certain recent research findings."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "questioning the authenticity of evidence used in earlier research."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "conducting research into how prehistoric societies were organised."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "reevaluating research influenced by outdated beliefs about society."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              30
+            ],
+            "multi": false,
+            "text": [
+              "What does the writer suggest in the final paragraph?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Studying past societies could help us create a fairer society today."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "We should not judge past societies by the standards of modern society."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "We still have much to learn about how societies have evolved over history."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "There is more than one way to interpret evidence about societies in prehistoric times."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 31,
+      "to": 34,
+      "nodes": [
+        [
+          "p",
+          "Complete each sentence with the correct ending, A-F, below."
+        ],
+        {
+          "cards": [
+            {
+              "v": "A",
+              "t": "Homo sapiens emerged at an earlier point in time than experts previously believed."
+            },
+            {
+              "v": "B",
+              "t": "previous assumptions about who had power in the prehistoric world were inaccurate."
+            },
+            {
+              "v": "C",
+              "t": "gender roles in extinct hominin species were different from those in Homo sapiens societies."
+            },
+            {
+              "v": "D",
+              "t": "experts may have been mistaken about who looked for food in early human communities."
+            },
+            {
+              "v": "E",
+              "t": "Homo sapiens was probably not the only species capable of sophisticated workmanship."
+            },
+            {
+              "v": "F",
+              "t": "other species managed to survive in harsh environments before the arrival of Homo sapiens."
+            }
+          ]
+        },
+        [
+          "p",
+          " • The findings at Kalambo Falls revealed that",
+          {
+            "drop": 31
+          }
+        ],
+        [
+          "p",
+          " • Evidence from high-altitude regions suggests that",
+          {
+            "drop": 32
+          }
+        ],
+        [
+          "p",
+          " • An academic publication from June 2023 shows that",
+          {
+            "drop": 33
+          }
+        ],
+        [
+          "p",
+          " • Analysis of a 4000-year-old Iberian leader indicates that",
+          {
+            "drop": 34
+          }
+        ]
+      ]
+    },
+    {
+      "part": 2,
+      "from": 35,
+      "to": 40,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the views of the writer in Reading Passage 3?"
+        ],
+        [
+          "p",
+          "YES if the statement agrees with the views of the writer"
+        ],
+        [
+          "p",
+          "NO if the statement contradicts the views of the writer"
+        ],
+        [
+          "p",
+          "NOT GIVEN if it is impossible to say what the writer thinks about this"
+        ],
+        {
+          "choice": {
+            "q": [
+              35
+            ],
+            "multi": false,
+            "text": [
+              "It seems likely that the Neanderthals' cave paintings were the first examples of artwork ever created."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              36
+            ],
+            "multi": false,
+            "text": [
+              "It is very rare to find prehistoric artwork carved onto shells."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              37
+            ],
+            "multi": false,
+            "text": [
+              "The methods which the researchers used to examine the Rising Star cave system were rather unconventional."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              38
+            ],
+            "multi": false,
+            "text": [
+              "It is unclear how old the etchings in the Rising Star cave system are."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              39
+            ],
+            "multi": false,
+            "text": [
+              "The means used to publicise the findings from the Rising Star cave system added to the controversy that surrounds them."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              40
+            ],
+            "multi": false,
+            "text": [
+              "The size of H. naledi brains is a key factor in the question of whether these hominins were able to produce art."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    }
   ]
 }

@@ -758,5 +758,1128 @@
       "title": "Maryam Mirzakhani",
       "text": "Maryam Mirzakhani is regarded as {27} in the field of mathematics because she was the only female holder of the prestigious Fields Medal - a record that she retained at the time of her death. However, maths held little {28} for her as a child and in fact her performance was below average until she was {29} by a difficult puzzle that one of her siblings showed her. Later, as a professional mathematician, she had an inquiring mind and proved herself to be {30} when things did not go smoothly. She said she got the greatest {31} from making ground-breaking discoveries and in fact she was responsible for some extremely {32} mathematical studies."
     }
+  ],
+  "layout": [
+    {
+      "part": 0,
+      "from": 1,
+      "to": 7,
+      "nodes": [
+        [
+          "p",
+          [
+            "em",
+            "Complete the notes below."
+          ]
+        ],
+        [
+          "em",
+          " ",
+          [
+            "p",
+            "Choose ",
+            [
+              "strong",
+              "ONE WORD ONLY"
+            ],
+            " from the passage for each answer."
+          ],
+          " "
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Britain’s Industrial Revolution"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Steam power"
+          ]
+        ],
+        [
+          "p",
+          "- Newcomen’s steam engine was used in mines to remove water."
+        ],
+        [
+          "p",
+          "- In Watt and Boulton’s steam engine, the movement of the  ",
+          {
+            "gap": 1
+          },
+          " was linked to a gear system."
+        ],
+        [
+          "p",
+          "- A greater supply of  ",
+          {
+            "gap": 2
+          },
+          " was required to power steam engines."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Textile industry"
+          ]
+        ],
+        [
+          "p",
+          "- Before the Industrial Revolution, spinners and weavers worked at home and in  ",
+          {
+            "gap": 3
+          }
+        ],
+        [
+          "p",
+          "- Not as much  ",
+          {
+            "gap": 4
+          },
+          " was needed to produce cloth once the spinning jenny and power loom were invented."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Iron industry"
+          ]
+        ],
+        [
+          "p",
+          "- Smelting of iron ore with coke resulted in material that was better  ",
+          {
+            "gap": 5
+          }
+        ],
+        [
+          "p",
+          "- Demand for iron increased with the growth of the  ",
+          {
+            "gap": 6
+          }
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Communications"
+          ]
+        ],
+        [
+          "p",
+          "- Cooke and Wheatstone patented the first telegraphy system."
+        ],
+        [
+          "p",
+          "- The telegraphy system was used to prevent locomotives colliding."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Urbanisation"
+          ]
+        ],
+        [
+          "p",
+          "- Small towns turned into cities very quickly."
+        ],
+        [
+          "p",
+          "- The new cities were dirty, crowded and lacked sufficient  ",
+          {
+            "gap": 7
+          }
+        ]
+      ]
+    },
+    {
+      "part": 0,
+      "from": 8,
+      "to": 13,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the claims of the writer in Reading Passage?"
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "TRUE"
+          ],
+          [
+            "em",
+            " if the statement agrees with the claims of the writer"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "FALSE"
+          ],
+          [
+            "em",
+            " if the statement contradicts the claims of the writer"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "NOT GIVEN"
+          ],
+          [
+            "em",
+            " if it is impossible to say what the writer thinks about this"
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              8
+            ],
+            "multi": false,
+            "text": [
+              "Britain’s canal network grew rapidly so that more goods could be transported around the country."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              9
+            ],
+            "multi": false,
+            "text": [
+              "Costs in the iron industry rose when the technique of smelting iron ore with coke was introduced."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              10
+            ],
+            "multi": false,
+            "text": [
+              "Samuel Morse's communication system was more reliable than that developed by William Cooke and Charles Wheatstone."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              11
+            ],
+            "multi": false,
+            "text": [
+              "The economic benefits of industrialisation were limited to certain sectors of society."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              12
+            ],
+            "multi": false,
+            "text": [
+              "Some skilled weavers believed that the introduction of the new textile machines would lead to job losses."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              13
+            ],
+            "multi": false,
+            "text": [
+              "There was some sympathy among local people for the Luddites who were arrested near Huddersfield."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 14,
+      "to": 18,
+      "nodes": [
+        [
+          "p",
+          "Which paragraph contains the following information?"
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letter, ",
+            [
+              "strong",
+              "A-F"
+            ],
+            "."
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            [
+              "strong",
+              "NB"
+            ],
+            " You may use any letter more than once."
+          ]
+        ],
+        {
+          "match": {
+            "letters": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ],
+            "rows": [
+              {
+                "q": 14,
+                "text": [
+                  "reference to two chemical compounds which impact on performance"
+                ]
+              },
+              {
+                "q": 15,
+                "text": [
+                  "examples of strategies for minimising the effects of stress"
+                ]
+              },
+              {
+                "q": 16,
+                "text": [
+                  "how a sportsperson accounted for their own experience of stress"
+                ]
+              },
+              {
+                "q": 17,
+                "text": [
+                  "study results indicating links between stress responses and performance"
+                ]
+              },
+              {
+                "q": 18,
+                "text": [
+                  "mention of people who can influence how athletes perceive their stress responses"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 19,
+      "to": 22,
+      "nodes": [
+        [
+          "p",
+          "Complete the sentences below."
+        ],
+        [
+          "p",
+          "Choose ONE WORD ONLY from the passage for each answer."
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "Performance stress involves many demands on the athlete, for example, coping with the possible risk of  ",
+            {
+              "gap": 19
+            }
+          ],
+          " ",
+          [
+            "li",
+            "Cortisol can cause tennis players to produce fewer good  ",
+            {
+              "gap": 20
+            }
+          ],
+          " ",
+          [
+            "li",
+            "Psychologists can help athletes to view their physiological responses as the effect of a positive feeling such as  ",
+            {
+              "gap": 21
+            }
+          ],
+          " ",
+          [
+            "li",
+            " ",
+            {
+              "gap": 22
+            },
+            " is an example of a psychological technique which can reduce an athlete’s stress responses."
+          ],
+          " "
+        ]
+      ]
+    },
+    {
+      "part": 1,
+      "from": 23,
+      "to": 24,
+      "nodes": [
+        [
+          "p",
+          "Choose TWO letters, A-E."
+        ],
+        [
+          "p",
+          "Write the correct letters."
+        ],
+        {
+          "choice": {
+            "q": [
+              23,
+              24
+            ],
+            "multi": true,
+            "text": [
+              "Which TWO facts about Emma Raducanu’s withdrawal from the Wimbledon tournament are mentioned in the text?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "the stage at which she dropped out of the tournament"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "symptoms of her performance stress at the tournament"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "measures which she had taken to manage her stress levels"
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "aspects of the Wimbledon tournament which increased her stress levels"
+              },
+              {
+                "l": "E",
+                "v": "E",
+                "t": "reactions to her social media posts about her experience at Wimbledon"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 25,
+      "to": 26,
+      "nodes": [
+        [
+          "p",
+          "Choose TWO letters, A-E."
+        ],
+        [
+          "p",
+          "Write the correct letters."
+        ],
+        {
+          "choice": {
+            "q": [
+              25,
+              26
+            ],
+            "multi": true,
+            "text": [
+              [
+                "br"
+              ],
+              "Which TWO facts about anxiety are mentioned in Paragraph E of the text?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "the factors which determine how severe it may be"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "how long it takes for its effects to become apparent"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "which of its symptoms is most frequently encountered"
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "the types of athletes who are most likely to suffer from it"
+              },
+              {
+                "l": "E",
+                "v": "E",
+                "t": "the harm that can result if athletes experience it too often"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 27,
+      "to": 32,
+      "nodes": [
+        [
+          "p",
+          "Complete the summary using the list of phrases, A-K, below."
+        ],
+        [
+          "p",
+          "Write the correct letter, A-K."
+        ],
+        [
+          "table",
+          " ",
+          [
+            "tbody",
+            " ",
+            [
+              "tr",
+              " ",
+              [
+                "td",
+                [
+                  "strong",
+                  "A"
+                ],
+                " appeal"
+              ],
+              " ",
+              [
+                "td",
+                [
+                  "strong",
+                  "B"
+                ],
+                " determined"
+              ],
+              " ",
+              [
+                "td",
+                [
+                  "strong",
+                  "C"
+                ],
+                " intrigued"
+              ],
+              " "
+            ],
+            " ",
+            [
+              "tr",
+              " ",
+              [
+                "td",
+                [
+                  "strong",
+                  "D"
+                ],
+                " single"
+              ],
+              " ",
+              [
+                "td",
+                [
+                  "strong",
+                  "E"
+                ],
+                " achievement"
+              ],
+              " ",
+              [
+                "td",
+                [
+                  "strong",
+                  "F"
+                ],
+                " devoted"
+              ],
+              " "
+            ],
+            " ",
+            [
+              "tr",
+              " ",
+              [
+                "td",
+                [
+                  "strong",
+                  "G"
+                ],
+                " involved"
+              ],
+              " ",
+              [
+                "td",
+                [
+                  "strong",
+                  "H"
+                ],
+                " unique"
+              ],
+              " ",
+              [
+                "td",
+                [
+                  "strong",
+                  "I"
+                ],
+                " innovative"
+              ],
+              " "
+            ],
+            " ",
+            [
+              "tr",
+              " ",
+              [
+                "td",
+                [
+                  "strong",
+                  "J"
+                ],
+                " satisfaction"
+              ],
+              " ",
+              [
+                "td",
+                [
+                  "strong",
+                  "K"
+                ],
+                " intent"
+              ],
+              " "
+            ],
+            " "
+          ],
+          " "
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Maryam Mirzakhani"
+          ]
+        ],
+        [
+          "p",
+          "Maryam Mirzakhani is regarded as ",
+          {
+            "drop": 27
+          },
+          " in the field of mathematics because she was the only female holder of the prestigious Fields Medal - a record that she retained at the time of her death. However, maths held little ",
+          {
+            "drop": 28
+          },
+          " for her as a child and in fact her performance was below average until she was ",
+          {
+            "drop": 29
+          },
+          " by a difficult puzzle that one of her siblings showed her."
+        ],
+        [
+          "p",
+          "Later, as a professional mathematician, she had an inquiring mind and proved herself to be ",
+          {
+            "drop": 30
+          },
+          " when things did not go smoothly. She said she got the greatest ",
+          {
+            "drop": 31
+          },
+          " from making ground-breaking discoveries and in fact she was responsible for some extremely ",
+          {
+            "drop": 32
+          },
+          " mathematical studies."
+        ],
+        {
+          "cards": [
+            {
+              "v": "A",
+              "t": "appeal"
+            },
+            {
+              "v": "B",
+              "t": "determined"
+            },
+            {
+              "v": "C",
+              "t": "intrigued"
+            },
+            {
+              "v": "D",
+              "t": "single"
+            },
+            {
+              "v": "E",
+              "t": "achievement"
+            },
+            {
+              "v": "F",
+              "t": "devoted"
+            },
+            {
+              "v": "G",
+              "t": "involved"
+            },
+            {
+              "v": "H",
+              "t": "unique"
+            },
+            {
+              "v": "I",
+              "t": "innovative"
+            },
+            {
+              "v": "J",
+              "t": "satisfaction"
+            },
+            {
+              "v": "K",
+              "t": "intent"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 33,
+      "to": 37,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the claims of the writer in Reading Passage?"
+        ],
+        [
+          "p",
+          "Write"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "YES "
+          ],
+          "if the statement agrees with the claims of the writer"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "NO"
+          ],
+          " if the statement contradicts the claims of the writer"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "NOT GIVEN"
+          ],
+          " if it is impossible to say what the writer thinks about this"
+        ],
+        {
+          "choice": {
+            "q": [
+              33
+            ],
+            "multi": false,
+            "text": [
+              "Many people who ended up winning prestigious intellectual prizes only reached an average standard when young."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              34
+            ],
+            "multi": false,
+            "text": [
+              "Einstein's failures as a young man were due to his lack of confidence."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              35
+            ],
+            "multi": false,
+            "text": [
+              "It is difficult to reach agreement on whether some children are actually born gifted."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              36
+            ],
+            "multi": false,
+            "text": [
+              "Einstein was upset by the public's view of his life's work."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              37
+            ],
+            "multi": false,
+            "text": [
+              "Einstein put his success down to the speed at which he dealt with scientific questions."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 38,
+      "to": 40,
+      "nodes": [
+        [
+          "p",
+          "Choose the correct letter, A, B, C or D."
+        ],
+        [
+          "p",
+          "Write the correct letter."
+        ],
+        {
+          "choice": {
+            "q": [
+              38
+            ],
+            "multi": false,
+            "text": [
+              "What does Eyre believe is needed for children to equal ’gifted’ standards?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "strict discipline from the teaching staff"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "assistance from their peers in the classroom"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "the development of a spirit of inquiry towards their studies"
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "the determination to surpass everyone else’s achievements"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              39
+            ],
+            "multi": false,
+            "text": [
+              "What is the result of Ericsson’s research?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Very gifted students do not need to work on improving memory skills."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Being born with a special gift is not the key factor in becoming expert."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Including time for physical exercise is crucial in raising performance."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "10,000 hours of relevant and demanding work will create a genius."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              40
+            ],
+            "multi": false,
+            "text": [
+              "In the penultimate paragraph, it is stated the key to some deprived children's success is"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "a regular and nourishing diet at home."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "the loving support of more than one parent."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "a community which has well-funded facilities for learning."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "the guidance of someone who recognises the benefits of learning."
+              }
+            ]
+          }
+        }
+      ]
+    }
   ]
 }

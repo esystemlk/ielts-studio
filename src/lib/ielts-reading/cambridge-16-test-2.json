@@ -764,5 +764,1324 @@
         "NOT GIVEN"
       ]
     }
+  ],
+  "layout": [
+    {
+      "part": 0,
+      "from": 1,
+      "to": 8,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the information given in the Reading Passage?"
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "TRUE"
+          ],
+          " if the statement agrees with the information"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "FALSE"
+          ],
+          " if the statement contradicts the information"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "NOT"
+          ],
+          " ",
+          [
+            "strong",
+            "GIVEN"
+          ],
+          " if there is no information on this"
+        ],
+        {
+          "choice": {
+            "q": [
+              1
+            ],
+            "multi": false,
+            "text": [
+              "Most geoglyphs in England are located in a particular area of the country."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              2
+            ],
+            "multi": false,
+            "text": [
+              "There are more geoglyphs in the shape of a horse than any other creature."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              3
+            ],
+            "multi": false,
+            "text": [
+              "A recent dating of the Uffington White Horse indicates that people were mistaken about its age."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              4
+            ],
+            "multi": false,
+            "text": [
+              "Historians have come to an agreement about the origins of the Long Man of Wilmington."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              5
+            ],
+            "multi": false,
+            "text": [
+              "Geoglyphs were created by people placing white chalk on the hillside."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              6
+            ],
+            "multi": false,
+            "text": [
+              "Many geoglyphs in England are no longer visible."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              7
+            ],
+            "multi": false,
+            "text": [
+              "The shape of some geoglyphs has been altered over time."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              8
+            ],
+            "multi": false,
+            "text": [
+              "The fame of the Uffington White Horse is due to its size."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 0,
+      "from": 9,
+      "to": 13,
+      "nodes": [
+        [
+          "p",
+          "Complete the summary below."
+        ],
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "ONE WORD ONLY"
+          ],
+          " from the passage for each answer."
+        ],
+        [
+          "p",
+          {
+            "sub": 1
+          },
+          [
+            "strong",
+            [
+              "strong",
+              "The Uffington White Horse"
+            ]
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "The location of the Uffington White Horse:"
+          ]
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "a distance of 2.5 km from Uffington village"
+          ],
+          " ",
+          [
+            "li",
+            "near an ancient road known as the  ",
+            {
+              "gap": 9
+            }
+          ],
+          " ",
+          [
+            "li",
+            "close to an ancient cemetery that has a number of burial mounds"
+          ],
+          " "
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Dating the Uffington White Horse:"
+          ]
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "first reference to White Horse Hill appears in  ",
+            {
+              "gap": 10
+            },
+            " from the 1070s"
+          ],
+          " ",
+          [
+            "li",
+            "horses shown on coins from the period 100 BCE – 1 BCE are similar in appearance"
+          ],
+          " ",
+          [
+            "li",
+            "according to analysis of the surrounding  ",
+            {
+              "gap": 11
+            },
+            ", the Horse is Late Bronze Age / Early Iron Age"
+          ],
+          " "
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Possible reasons for creation of the Uffington White Horse:"
+          ]
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "an emblem to indicate land ownership"
+          ],
+          " ",
+          [
+            "li",
+            "formed part of an ancient ritual"
+          ],
+          " ",
+          [
+            "li",
+            "was a representation of goddess Epona – associated with protection of horses and  ",
+            {
+              "gap": 12
+            }
+          ],
+          " ",
+          [
+            "li",
+            "was a representation of a Welsh goddess called  ",
+            {
+              "gap": 13
+            }
+          ],
+          " "
+        ]
+      ]
+    },
+    {
+      "part": 1,
+      "from": 14,
+      "to": 16,
+      "nodes": [
+        [
+          "p",
+          "Choose the correct letter, ",
+          [
+            "strong",
+            "A"
+          ],
+          ", ",
+          [
+            "strong",
+            "B"
+          ],
+          ", ",
+          [
+            "strong",
+            "C"
+          ],
+          " or ",
+          [
+            "strong",
+            "D"
+          ],
+          "."
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letter."
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              14
+            ],
+            "multi": false,
+            "text": [
+              "What point does the writer make about microbes in the first paragraph?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "They adapt quickly to their environment."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "The risk they pose has been exaggerated."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "They are more plentiful in animal life than plant life."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "They will continue to exist for longer than the human race."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              15
+            ],
+            "multi": false,
+            "text": [
+              "In the second paragraph, the writer is impressed by the fact that"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "each species tends to have vastly different microbes."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "some parts of the body contain relatively few microbes."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "the average individual has more microbial cells than human ones."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "scientists have limited understanding of how microbial cells behave."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              16
+            ],
+            "multi": false,
+            "text": [
+              "What is the writer doing in the fifth paragraph?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "explaining how a discovery was made"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "comparing scientists’ theories about microbes"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "describing confusion among scientists"
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "giving details of how microbes cause disease"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 17,
+      "to": 20,
+      "nodes": [
+        [
+          "p",
+          "Complete the summary using the list of words, ",
+          [
+            "strong",
+            "A-H"
+          ],
+          ", below."
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letter, A-H."
+          ]
+        ],
+        [
+          "p",
+          {
+            "sub": 1
+          },
+          [
+            "strong",
+            [
+              "strong",
+              "We should be more tolerant of microbes"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Yong’s book argues that we should be more tolerant of microbes. Many have a beneficial effect, and only a relatively small number lead to ",
+          {
+            "drop": 17
+          },
+          ". And although it is misleading to think of microbes as ‘friendly’, we should also stop thinking of them as the enemy. In fact, we should accept that our relationship with microbes is one based on ",
+          {
+            "drop": 18
+          },
+          "."
+        ],
+        [
+          "p",
+          "New research shows that microbes have numerous benefits for humans. Amongst other things, they aid digestion, remove poisons, produce vitamins and may even help reduce obesity. However, there is a growing problem. Our poor ",
+          {
+            "drop": 19
+          },
+          ", our overuse of antibiotics, and our excessive focus on ",
+          {
+            "drop": 20
+          },
+          " are upsetting the bacterial balance and may be contributing to the huge increase in allergies and immune system problems."
+        ],
+        {
+          "cards": [
+            {
+              "v": "A",
+              "t": "solution"
+            },
+            {
+              "v": "B",
+              "t": "partnership"
+            },
+            {
+              "v": "C",
+              "t": "destruction"
+            },
+            {
+              "v": "D",
+              "t": "exaggeration"
+            },
+            {
+              "v": "E",
+              "t": "cleanliness"
+            },
+            {
+              "v": "F",
+              "t": "regulations"
+            },
+            {
+              "v": "G",
+              "t": "illness"
+            },
+            {
+              "v": "H",
+              "t": "nutrition"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 21,
+      "to": 26,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the claims of the writer in the Reading Passage?"
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "YES "
+          ],
+          "if the statement agrees with the claims of the writer"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "NO "
+          ],
+          "if the statement contradicts the claims of the writer"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "NOT GIVEN"
+          ],
+          " if it is impossible to say what the writer thinks about this"
+        ],
+        {
+          "choice": {
+            "q": [
+              21
+            ],
+            "multi": false,
+            "text": [
+              "It is possible that using antibacterial products in the home fails to have the desired effect."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              22
+            ],
+            "multi": false,
+            "text": [
+              "It is a good idea to ensure that children come into contact with as few bacteria as possible."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              23
+            ],
+            "multi": false,
+            "text": [
+              "Yong’s book contains more case studies than are necessary."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              24
+            ],
+            "multi": false,
+            "text": [
+              "The case study about bacteria that prevent squid from being attacked may have limited appeal."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              25
+            ],
+            "multi": false,
+            "text": [
+              "Efforts to control dengue fever have been surprisingly successful"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              26
+            ],
+            "multi": false,
+            "text": [
+              "Microbes that reduce the risk of infection have already been put inside the walls of some hospital wards."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 27,
+      "to": 30,
+      "nodes": [
+        [
+          "p",
+          "Choose the correct letter, ",
+          [
+            "strong",
+            "A"
+          ],
+          ", ",
+          [
+            "strong",
+            "B"
+          ],
+          ", ",
+          [
+            "strong",
+            "C"
+          ],
+          " or ",
+          [
+            "strong",
+            "D"
+          ],
+          "."
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letter."
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              27
+            ],
+            "multi": false,
+            "text": [
+              "What point does the writer make in the first paragraph?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Wisdom appears to be unique to the human race."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "A basic assumption about wisdom may be wrong."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Concepts of wisdom may depend on the society we belong to."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "There is still much to be discovered about the nature of wisdom."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              28
+            ],
+            "multi": false,
+            "text": [
+              "What does Igor Grossmann suggest about the ability to make wise decisions?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "It can vary greatly from one person to another."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Earlier research into it was based on unreliable data."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "The importance of certain influences on it was underestimated."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "Various branches of psychology define it according to their own criteria."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              29
+            ],
+            "multi": false,
+            "text": [
+              "According to the third paragraph, Grossmann claims that the level of wisdom an individual shows"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "can be greater than they think it is."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "will be different in different circumstances."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "may be determined by particular aspects of their personality."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "should develop over time as a result of their life experiences."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              30
+            ],
+            "multi": false,
+            "text": [
+              "What is described in the fifth paragraph?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "a difficulty encountered when attempting to reason wisely"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "an example of the type of person who is likely to reason wisely"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "a controversial view about the benefits of reasoning wisely"
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "a recommended strategy that can help people to reason wisely"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 31,
+      "to": 35,
+      "nodes": [
+        [
+          "p",
+          "Complete the summary using the list of words, ",
+          [
+            "strong",
+            "A-J"
+          ],
+          ", below."
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letter, ",
+            [
+              "strong",
+              "A-J"
+            ],
+            "."
+          ]
+        ],
+        [
+          "p",
+          {
+            "sub": 1
+          },
+          [
+            "strong",
+            [
+              "strong",
+              "The characteristics of wise reasoning"
+            ]
+          ]
+        ],
+        [
+          "p",
+          "Igor Grossmann and colleagues have established four characteristics which enable us to make wise decisions. It is important to have a certain degree of ",
+          {
+            "drop": 31
+          },
+          " regarding the extent of our knowledge, and to take into account ",
+          {
+            "drop": 32
+          },
+          " which may not be the same as our own. We should also be able to take a broad ",
+          {
+            "drop": 33
+          },
+          " of any situation. Another key characteristic is being aware of the likelihood of alterations in the way that people relate to each other."
+        ],
+        [
+          "p",
+          "Grossmann also believes that it is better to regard scenarios with ",
+          {
+            "drop": 34
+          },
+          ". By avoiding the first-person perspective, we focus more on ",
+          {
+            "drop": 35
+          },
+          " and on other moral ideals, which in turn leads to wiser decision-making."
+        ],
+        {
+          "cards": [
+            {
+              "v": "A",
+              "t": "opinions"
+            },
+            {
+              "v": "B",
+              "t": "confidence"
+            },
+            {
+              "v": "C",
+              "t": "view"
+            },
+            {
+              "v": "D",
+              "t": "modesty"
+            },
+            {
+              "v": "E",
+              "t": "problems"
+            },
+            {
+              "v": "F",
+              "t": "objectivity"
+            },
+            {
+              "v": "G",
+              "t": "fairness"
+            },
+            {
+              "v": "H",
+              "t": "experiences"
+            },
+            {
+              "v": "I",
+              "t": "range"
+            },
+            {
+              "v": "J",
+              "t": "reasons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 36,
+      "to": 40,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the information given in the Reading Passage?"
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "TRUE"
+          ],
+          " if the statement agrees with the information"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "FALSE"
+          ],
+          " if the statement contradicts the information"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "NOT"
+          ],
+          " ",
+          [
+            "strong",
+            "GIVEN"
+          ],
+          " if there is no information on this"
+        ],
+        {
+          "choice": {
+            "q": [
+              36
+            ],
+            "multi": false,
+            "text": [
+              "Students participating in the job prospects experiment could choose one of two perspectives to take."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              37
+            ],
+            "multi": false,
+            "text": [
+              "Participants in the couples experiment were aware that they were taking part in a study about wise reasoning."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              38
+            ],
+            "multi": false,
+            "text": [
+              "In the couples experiment, the length of the couples’ relationships had an impact on the results."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              39
+            ],
+            "multi": false,
+            "text": [
+              "In both experiments, the participants who looked at the situation from a more detached viewpoint tended to make wiser decisions."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              40
+            ],
+            "multi": false,
+            "text": [
+              "Grossmann believes that a person’s wisdom is determined by their intelligence to only a very limited extent."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    }
   ]
 }

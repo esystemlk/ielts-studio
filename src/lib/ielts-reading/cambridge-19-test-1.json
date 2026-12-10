@@ -804,5 +804,1091 @@
       "title": "What happens when people encounter misinformation?",
       "text": "Although people have {31} to misinformation, there is debate about precisely how and when we label something as true or untrue. The philosophers Descartes and Spinoza had {32} about how people engage with information. While Descartes believed that people accept or reject information after considering whether it is true or not, Spinoza argued that people accepted all information they encountered (and by default misinformation) and did not verify or reject it until afterwards. Moreover, Spinoza believed that a distinct {33} is involved in these stages. Recent research has provided {34} for Spinoza's theory and it would appear that people accept all encountered information as if it were true, even if this is for an extremely {35}, and do not label the information as true or false until later. This is consistent with the fact that the resources for scepticism and the resources for perceiving and encoding are in {36} in the brain."
     }
+  ],
+  "layout": [
+    {
+      "part": 0,
+      "from": 1,
+      "to": 7,
+      "nodes": [
+        [
+          "p",
+          "Do the following statements agree with the information given in Reading Passage 1?"
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "TRUE "
+          ],
+          " if the statement agrees with the information"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "FALSE"
+          ],
+          " if the statement contradicts the information"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "NOT GIVEN "
+          ],
+          " if there is no information on this"
+        ],
+        {
+          "choice": {
+            "q": [
+              1
+            ],
+            "multi": false,
+            "text": [
+              "People had expected Andy Murray to become the world’s top tennis player for at least five years before 2016."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              2
+            ],
+            "multi": false,
+            "text": [
+              "The change that Andy Murray made to his rackets attracted a lot of attention."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              3
+            ],
+            "multi": false,
+            "text": [
+              "Most of the world’s top players take a professional racket stringer on tour with them."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              4
+            ],
+            "multi": false,
+            "text": [
+              "Mike and Bob Bryan use rackets that are light in comparison to the majority of rackets."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              5
+            ],
+            "multi": false,
+            "text": [
+              "Werner Fischer played with a spaghetti-strung racket that he designed himself."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              6
+            ],
+            "multi": false,
+            "text": [
+              "The weather can affect how professional players adjust the strings on their rackets."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              7
+            ],
+            "multi": false,
+            "text": [
+              "It was believed that the change Pete Sampras made to his rackets contributed to his strong serve."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "TRUE",
+                "t": "TRUE"
+              },
+              {
+                "l": "B",
+                "v": "FALSE",
+                "t": "FALSE"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 0,
+      "from": 8,
+      "to": 13,
+      "nodes": [
+        [
+          "p",
+          "Complete the notes below."
+        ],
+        [
+          "p",
+          "Choose ONE WORD ONLY from the passage for each answer."
+        ],
+        [
+          "p",
+          "The tennis racket and how it has changed"
+        ],
+        [
+          "ul",
+          " ",
+          [
+            "li",
+            "Mike and Bob Bryan made changes to the types of  ",
+            {
+              "gap": 8
+            },
+            " used on their racket frames."
+          ],
+          " ",
+          [
+            "li",
+            "Players were not allowed to use the spaghetti-strung racket because of the amount of  ",
+            {
+              "gap": 9
+            },
+            " it created."
+          ],
+          " ",
+          [
+            "li",
+            "Changes to rackets can be regarded as being as important as players’ diets or the  ",
+            {
+              "gap": 10
+            },
+            " they do."
+          ],
+          " ",
+          [
+            "li",
+            "All rackets used to have natural strings made from the  ",
+            {
+              "gap": 11
+            },
+            " of animals."
+          ],
+          " ",
+          [
+            "li",
+            "Pete Sampras had metal  ",
+            {
+              "gap": 12
+            },
+            " put into the frames of his rackets."
+          ],
+          " ",
+          [
+            "li",
+            "Gonçalo Oliveira changed the  ",
+            {
+              "gap": 13
+            },
+            " on his racket handles."
+          ],
+          " "
+        ]
+      ]
+    },
+    {
+      "part": 1,
+      "from": 14,
+      "to": 19,
+      "nodes": [
+        [
+          "p",
+          "Which paragraph contains the following information?"
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letter, ",
+            [
+              "strong",
+              "A-G"
+            ],
+            "."
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "NB"
+          ],
+          " You may use any letter more than once."
+        ],
+        {
+          "match": {
+            "letters": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G"
+            ],
+            "rows": [
+              {
+                "q": 14,
+                "text": [
+                  "a reference to a denial of involvement in piracy"
+                ]
+              },
+              {
+                "q": 15,
+                "text": [
+                  "details of how a campaign to eradicate piracy was carried out"
+                ]
+              },
+              {
+                "q": 16,
+                "text": [
+                  "a mention of the circumstances in which states in the ancient world would make use of pirates"
+                ]
+              },
+              {
+                "q": 17,
+                "text": [
+                  "a reference to how people today commonly view pirates"
+                ]
+              },
+              {
+                "q": 18,
+                "text": [
+                  "an explanation of how some people were encouraged not to return to piracy"
+                ]
+              },
+              {
+                "q": 19,
+                "text": [
+                  "a mention of the need for many sailing vessels to stay relatively close to land"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 20,
+      "to": 21,
+      "nodes": [
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "TWO"
+          ],
+          " letters, ",
+          [
+            "em",
+            [
+              "strong",
+              "A-E"
+            ]
+          ],
+          "."
+        ],
+        [
+          "p",
+          "Write the correct letters."
+        ],
+        {
+          "choice": {
+            "q": [
+              20,
+              21
+            ],
+            "multi": true,
+            "text": [
+              "Which",
+              [
+                "strong",
+                "TWO"
+              ],
+              "of the following statements does the writer make about inhabitants of the Mediterranean region in the ancient world?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "They often used stolen vessels to carry out pirate attacks."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "They managed to escape capture by the authorities because they knew the area so well."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "They paid for information about the routes merchant ships would take."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "They depended more on the sea for their livelihood than on farming."
+              },
+              {
+                "l": "E",
+                "v": "E",
+                "t": "They stored many of the goods taken in pirate attacks in coves along the coastline."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 22,
+      "to": 23,
+      "nodes": [
+        [
+          "p",
+          [
+            "em",
+            "Choose",
+            [
+              "strong",
+              " TWO "
+            ],
+            "letters",
+            [
+              "strong",
+              ", A–E."
+            ]
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letters."
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              22,
+              23
+            ],
+            "multi": true,
+            "text": [
+              "Which TWO of the following statements does the writer make about piracy and ancient Greece?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "The state estimated that very few people were involved in piracy."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Attitudes towards piracy changed shortly after the Iliad and the Odyssey were written."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Important officials were known to occasionally take part in piracy."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "Every citizen regarded pirate attacks on cities as unacceptable."
+              },
+              {
+                "l": "E",
+                "v": "E",
+                "t": "A favourable view of piracy is evident in certain ancient Greek texts."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 24,
+      "to": 26,
+      "nodes": [
+        [
+          "p",
+          "Complete the summary below."
+        ],
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "ONE WORD ONLY"
+          ],
+          " from the passage for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Ancient Rome and piracy"
+          ]
+        ],
+        [
+          "p",
+          "Piracy was an issue ancient Rome had to deal with, but it also brought some benefits for Rome. For example, pirates supplied slaves that were important for Rome’s industries. However, attacks on vessels transporting  ",
+          {
+            "gap": 24
+          },
+          " resulted in calls for  ",
+          {
+            "gap": 25
+          },
+          " for the pirates responsible. Nevertheless, piracy continued, with some pirates demanding a  ",
+          {
+            "gap": 26
+          },
+          " for the return of the Roman officials they captured."
+        ]
+      ]
+    },
+    {
+      "part": 2,
+      "from": 27,
+      "to": 30,
+      "nodes": [
+        [
+          "p",
+          [
+            "em",
+            "Choose the correct letter, ",
+            [
+              "strong",
+              "A"
+            ],
+            ", ",
+            [
+              "strong",
+              "B"
+            ],
+            ", ",
+            [
+              "strong",
+              "C"
+            ],
+            " or ",
+            [
+              "strong",
+              "D"
+            ],
+            "."
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letter."
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              27
+            ],
+            "multi": false,
+            "text": [
+              "What point does the writer make about misinformation in the first paragraph?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Misinformation is a relatively recent phenomenon."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Some people find it easy to identify misinformation."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Misinformation changes as it is passed from one person to another."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "There may be a number of reasons for the spread of misinformation."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              28
+            ],
+            "multi": false,
+            "text": [
+              "What does the writer say about the role of technology?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "It may at some point provide us with a solution to misinformation."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "It could fundamentally alter the way in which people regard information."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "It has changed the way in which organisations use misinformation."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "It has made it easier for people to check whether information is accurate."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              29
+            ],
+            "multi": false,
+            "text": [
+              "What is the writer doing in the fourth paragraph?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "comparing the different opinions people have of misinformation"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "explaining how the effects of misinformation have changed over time"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "outlining which issues connected with misinformation are significant today"
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "describing the attitude of policy makers towards misinformation in the media"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              30
+            ],
+            "multi": false,
+            "text": [
+              "What point does the writer make about regulation in the USA?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "The guidelines issued by the FDA need to be simplified."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Regulation does not affect people’s opinions of new prescription drugs."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "The USA has more regulatory bodies than most other countries."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "Regulation fails to prevent misinformation from appearing in the media."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 31,
+      "to": 36,
+      "nodes": [
+        [
+          "p",
+          [
+            "em",
+            "Complete the summary using the list of phrases, A-J, below"
+          ]
+        ],
+        [
+          "p",
+          [
+            "em",
+            "Write the correct letter, ",
+            [
+              "strong",
+              "A-J"
+            ]
+          ]
+        ],
+        [
+          "table",
+          " ",
+          [
+            "tbody",
+            " ",
+            [
+              "tr",
+              " ",
+              [
+                "td",
+                "A. constant conflict"
+              ],
+              " ",
+              [
+                "td",
+                "B. additional evidence"
+              ],
+              " ",
+              [
+                "td",
+                "C. different locations"
+              ],
+              " "
+            ],
+            " ",
+            [
+              "tr",
+              " ",
+              [
+                "td",
+                "D. experimental subjects"
+              ],
+              " ",
+              [
+                "td",
+                "E. short period"
+              ],
+              " ",
+              [
+                "td",
+                "F. extreme distrust"
+              ],
+              " "
+            ],
+            " ",
+            [
+              "tr",
+              " ",
+              [
+                "td",
+                "G. frequent exposure"
+              ],
+              " ",
+              [
+                "td",
+                "H. mental operation"
+              ],
+              " ",
+              [
+                "td",
+                "I. dubious reason"
+              ],
+              " "
+            ],
+            " ",
+            [
+              "tr",
+              " ",
+              [
+                "td",
+                "J. different ideas"
+              ],
+              " "
+            ],
+            " "
+          ],
+          " "
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "What happens when people encounter misinformation?"
+          ]
+        ],
+        [
+          "p",
+          "Although people have ",
+          {
+            "drop": 31
+          },
+          " to misinformation, there is debate about precisely how and when we label something as true or untrue. The philosophers Descartes and Spinoza had ",
+          {
+            "drop": 32
+          },
+          " about how people engage with information. While Descartes believed that people accept or reject information after considering whether it is true or not, Spinoza argued that people accepted all information they encountered (and by default misinformation) and did not verify or reject it until afterwards. Moreover, Spinoza believed that a distinct ",
+          {
+            "drop": 33
+          },
+          " is involved in these stages. Recent research has provided ",
+          {
+            "drop": 34
+          },
+          " for Spinoza’s theory and it would appear that people accept all encountered information as if it were true, even if this is for an extremely ",
+          {
+            "drop": 35
+          },
+          ", and do not label the information as true or false until later. This is consistent with the fact that the resources for scepticism and the resources for perceiving and encoding are in ",
+          {
+            "drop": 36
+          },
+          " in the brain."
+        ],
+        {
+          "cards": [
+            {
+              "v": "A",
+              "t": "constant conflict"
+            },
+            {
+              "v": "B",
+              "t": "additional evidence"
+            },
+            {
+              "v": "C",
+              "t": "different locations"
+            },
+            {
+              "v": "D",
+              "t": "experimental subjects"
+            },
+            {
+              "v": "E",
+              "t": "short period"
+            },
+            {
+              "v": "F",
+              "t": "extreme distrust"
+            },
+            {
+              "v": "G",
+              "t": "frequent exposure"
+            },
+            {
+              "v": "H",
+              "t": "mental operation"
+            },
+            {
+              "v": "I",
+              "t": "dubious reason"
+            },
+            {
+              "v": "J",
+              "t": "different ideas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 37,
+      "to": 40,
+      "nodes": [
+        [
+          "p",
+          "Write"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "YES"
+          ],
+          " if the statement agrees with the claims of the writer"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "NO"
+          ],
+          " if the statement contradicts the claims of the writer"
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "NOT GIVEN"
+          ],
+          " if it is impossible to say what the writer thinks about this"
+        ],
+        {
+          "choice": {
+            "q": [
+              37
+            ],
+            "multi": false,
+            "text": [
+              "Campaigns designed to correct misinformation will fail to achieve their purpose if people are unable to understand them."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              38
+            ],
+            "multi": false,
+            "text": [
+              "Attempts to teach elementary school students about misinformation have been opposed."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              39
+            ],
+            "multi": false,
+            "text": [
+              "It may be possible to overcome the problem of misinformation in a relatively short period."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              40
+            ],
+            "multi": false,
+            "text": [
+              "The need to keep up with new information is hugely exaggerated in today’s world."
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "YES",
+                "t": "YES"
+              },
+              {
+                "l": "B",
+                "v": "NO",
+                "t": "NO"
+              },
+              {
+                "l": "C",
+                "v": "NOT GIVEN",
+                "t": "NOT GIVEN"
+              }
+            ]
+          }
+        }
+      ]
+    }
   ]
 }
