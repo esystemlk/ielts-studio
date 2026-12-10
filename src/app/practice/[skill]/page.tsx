@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { ArrowLeft } from 'lucide-react';
 import { notFound } from 'next/navigation';
 import { SKILLS, SKILL_NAMES, testsFor, type Skill } from '@/lib/catalog';
 import { FREE_BOOKS } from '@/lib/plans';
@@ -13,6 +14,7 @@ export default async function SkillPage({ params }: { params: Promise<{ skill: s
   const books = [...new Set(tests.map(t => t.book))];
   return (
     <main className="main catalog">
+      <Link className="catalog-back" href="/dashboard"><ArrowLeft size={16} aria-hidden="true" /> Back to dashboard</Link>
       <p className="label">Free practice · books {FREE_BOOKS.from}–{FREE_BOOKS.to}</p>
       <h1 className="catalog-title">{SKILL_NAMES[skill as Skill]}</h1>
       <p className="muted">Every test is free, with instant results. AI feedback on each part comes with Plus.</p>
