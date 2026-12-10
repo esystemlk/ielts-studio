@@ -44,7 +44,7 @@ export function BuyButton({ productId, className = 'btn', children }: { productI
 
   return (
     <>
-      <button ref={ref} type="button" className={`${className}${picked ? ' picked' : ''}`} onClick={buy} disabled={busy || isUserLoading}>{busy ? 'Opening PayHere…' : children}</button>
+      <button ref={ref} type="button" className={`${className} no-app${picked ? ' picked' : ''}`} onClick={buy} disabled={busy || isUserLoading}>{busy ? 'Opening PayHere…' : children}</button>
       {error && <p role="alert" className="form-error" style={{ marginTop: 8 }}>{error}</p>}
     </>
   );

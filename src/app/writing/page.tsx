@@ -46,7 +46,7 @@ function Writing() {
           <div className="wr-allow">
             <div><span>Task 1 · Report</span><b>{allowText(allow?.task1)}</b></div>
             <div><span>Task 2 · Essay</span><b>{free && allow?.task2.ok ? '1 free essay' : allowText(allow?.task2)}</b></div>
-            {free && <Link className="btn accent small" href="/?plans">Get Plus for 5 a day</Link>}
+            {free && <Link className="btn accent small no-app" href="/?plans">Get Plus for 5 a day</Link>}
           </div>
         </section>
 

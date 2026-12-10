@@ -103,7 +103,7 @@ export function WritingPractice({ testN, title, task, t }: { testN: number; titl
               <textarea className="mk-textarea" value={text} onChange={e => setText(e.target.value)} spellCheck={false}
                 aria-label={`Your Task ${task} answer`} placeholder={task === 1 ? 'Describe the main features and make comparisons…' : 'Write your essay…'} />
               {error && <p role="alert" className="form-error">{error}</p>}
-              {upgrade && <p><Link className="btn accent small" href="/?plans">See plans</Link></p>}
+              {upgrade && <p><Link className="btn accent small no-app" href="/?plans">See plans</Link></p>}
               <button type="button" className="btn accent block" onClick={submit} disabled={words < 30}>Get my band and feedback</button>
               <p className="mk-hint">Your draft is saved on this device as you type. {words < 30 ? 'Write at least 30 words to get feedback.' : ''}</p>
             </div>

@@ -199,7 +199,7 @@ function Intro({ mock, onStart, starting, error, needCredits }: { mock: IeltsMoc
       <p className="mk-note"><b>Overall band = (Listening + Reading + Writing) ÷ 3.</b> Once you start, the sections run in order and the timers cannot be paused. Use headphones and a quiet room. Starting uses <b>1 mock test credit</b>.</p>
       {error && <p role="alert" className="form-error">{error}</p>}
       {needCredits ? (
-        <div className="mk-buy"><BuyButton productId="mock-1" className="btn accent">Buy 1 mock · $5</BuyButton><BuyButton productId="mock-3" className="btn secondary">3 mocks · $15</BuyButton></div>
+        <div className="mk-buy"><p className="app-only app-note">You need a mock credit to start. Credits can&apos;t be bought in the app.</p><BuyButton productId="mock-1" className="btn accent">Buy 1 mock · $5</BuyButton><BuyButton productId="mock-3" className="btn secondary">3 mocks · $15</BuyButton></div>
       ) : (
         <button type="button" className="btn accent block" onClick={onStart} disabled={starting}>{starting ? 'Starting…' : 'Start the mock test'}</button>
       )}

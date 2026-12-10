@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "lk.smartlabs.ielts",
+    "sha256_cert_fingerprints": [
+      "4C:42:06:A7:06:09:96:C5:52:B9:E9:91:F9:A0:34:08:86:53:3E:C6:F4:45:3E:58:3D:FF:61:CF:57:1E:14:5D"
+    ]
+  }
+}]

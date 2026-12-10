@@ -12,7 +12,7 @@ export function ComingSoon({ title, text }: { title: string; text: string }) {
         <p className="muted">{text}</p>
         <p style={{ marginTop: 24, display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
           <Link className="btn accent" href="/practice/listening">Practise Listening</Link>
-          <Link className="btn secondary" href="/?plans">See plans</Link>
+          <Link className="btn secondary no-app" href="/?plans">See plans</Link>
         </p>
       </main>
     </>

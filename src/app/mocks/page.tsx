@@ -47,7 +47,7 @@ function Mocks() {
             <p className="muted">Listening, Reading and Writing in one sitting. You get a band for each skill, an overall band, AI feedback on your Writing and a PDF report by email.</p>
             <div className="mk-credits">
               <div><span>Your credits</span><b className="num">{credits === null ? '—' : credits.unlimited ? 'Unlimited' : credits.remaining}</b></div>
-              <div className="mk-buy"><BuyButton productId="mock-1" className="btn accent small">1 mock · $5</BuyButton><BuyButton productId="mock-3" className="btn secondary small">3 · $15</BuyButton><BuyButton productId="mock-5" className="btn secondary small">5 · $25</BuyButton></div>
+              <div className="mk-buy"><p className="app-only app-note">Plans and mock credits can&apos;t be bought in the app.</p><BuyButton productId="mock-1" className="btn accent small">1 mock · $5</BuyButton><BuyButton productId="mock-3" className="btn secondary small">3 · $15</BuyButton><BuyButton productId="mock-5" className="btn secondary small">5 · $25</BuyButton></div>
             </div>
             <p className="mk-hint left">1 credit = 1 full mock test. Credits are shared with your Smart Labs account and don&apos;t expire while you keep using it.</p>
           </div>

@@ -242,7 +242,7 @@ export function ExamRunner(props: Props) {
       {ai.loading && <p className="exam-ai-loading">Thinking about this question…</p>}
       {ai.text && <p className="exam-ai-text">{ai.text}</p>}
       {ai.error && <p className="exam-error">{ai.error}</p>}
-      {ai.upgrade && <Link className="exam-ai-upgrade" href="/payment">See Plus and Unlimited</Link>}
+      {ai.upgrade && <Link className="exam-ai-upgrade no-app" href="/payment">See Plus and Unlimited</Link>}
     </aside>}
 
     {confirm && !review && <div className="exam-modal" role="dialog" aria-modal="true" aria-labelledby="exam-confirm-title">

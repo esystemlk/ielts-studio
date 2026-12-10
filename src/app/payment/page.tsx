@@ -47,7 +47,7 @@ function PaymentResult() {
         )}
         <p style={{ marginTop: 24, display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
           <Link className="btn accent" href={product?.kind === 'mock' ? '/mocks' : '/dashboard'}>{product?.kind === 'mock' ? 'Go to mock tests' : 'Go to dashboard'}</Link>
-          <Link className="btn secondary" href="/?plans">See plans</Link>
+          <Link className="btn secondary no-app" href="/?plans">See plans</Link>
         </p>
       </main>
     </>

@@ -23,6 +23,7 @@ export default function PlansPage() {
           <p>Listening and Reading practice for books 15–21 are free for everyone, with instant results. Paid plans add AI feedback, Speaking and more Writing.</p>
         </section>
       
+        <p className="app-only app-note" style={{ textAlign: "center", margin: "0 0 16px" }}>Plans and mock credits can&apos;t be bought in the app.</p>
         <section className="plans" aria-label="Plans">
           <article className="plan">
             <div className="plan-head"><picture><source srcSet="/studio/badge-free-dark.png" media="(prefers-color-scheme: dark)" /><img src="/studio/badge-free.png" alt="" width="256" height="256" /></picture><h2>Free</h2></div>
@@ -71,7 +72,7 @@ export default function PlansPage() {
             <h2 id="mock-h">Full mock tests</h2>
             <p>Sit Listening, Reading and Writing in one go, timed like test day. You get a band for each skill, an overall band and a score report you can download.</p>
           </div>
-          <div className="mock-buy">
+          <div className="mock-buy no-app">
             <div className="price"><b>$5</b><span>/ mock test</span></div>
             <p className="muted" style={{margin: "0 0 12px", fontSize: "13px"}}>1 credit = 1 full mock test. Credits don’t expire while you keep using your account.</p>
             <div className="mock-packs"><BuyButton productId="mock-1" className="btn accent">1 mock · $5</BuyButton><BuyButton productId="mock-3" className="btn secondary">3 mocks · $15</BuyButton><BuyButton productId="mock-5" className="btn secondary">5 mocks · $25</BuyButton></div>

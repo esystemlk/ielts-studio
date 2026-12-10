@@ -293,3 +293,15 @@ div.ielts-studio { background: var(--surface); color: var(--ink); --line: var(--
 .site-footer a:hover, .site-footer button:hover { color: var(--accent); }
 @media (max-width: 600px) { .cookie-details { margin-left: 0; } }
 @media print { .cookie-notice, .site-footer { display: none; } }
+
+/* Android app: no purchase options (Play rules; plans and credits are bought on the website). */
+.app-only { display: none; }
+html[data-app="android"] .app-only { display: block; }
+html[data-app="android"] .no-app,
+html[data-app="android"] .site-footer,
+html[data-app="android"] .cookie-notice,
+html[data-app="android"] .plans .price,
+html[data-app="android"] .plans .renew { display: none !important; }
+.app-note { margin: 0; font-size: 13px; color: var(--ink-2); }
+/* Feel like an app, not a web page: no pull bounce, no grey tap flash. */
+html[data-app="android"] { overscroll-behavior: none; -webkit-tap-highlight-color: transparent; }

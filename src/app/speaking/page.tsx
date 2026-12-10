@@ -46,7 +46,7 @@ function Speaking() {
             {locked ? (<>
               <div><span>Your plan</span><b>Free</b></div>
               <p className="muted" style={{ margin: 0, fontSize: 14 }}>Speaking is included in Plus and Unlimited.</p>
-              <Link className="btn accent small" href="/?plans">Get Plus</Link>
+              <Link className="btn accent small no-app" href="/?plans">Get Plus</Link>
             </>) : (<>
               <div><span>Marked answers today</span><b>{!info ? '…' : info.allowance.ok ? `${(info.allowance.left ?? 0) + 1} left` : 'Limit reached'}</b></div>
               <div><span>How it works</span><b>3 parts per test</b></div>
