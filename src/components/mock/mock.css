@@ -145,3 +145,18 @@
 .mk-done b { color: var(--accent); font-size: 17px; }
 .mk-item .go { transition: transform .25s, color .25s; }
 .mk-item:hover .go { transform: translateX(4px); color: var(--accent); }
+
+/* Lecturer share link + report page */
+.mk-share { display: grid; gap: 12px; }
+.mk-share h3 { margin: 0 0 4px; }
+.mk-share-row { display: flex; gap: 8px; flex-wrap: wrap; }
+.mk-share-row input { flex: 1 1 260px; min-width: 0; padding: 9px 12px; border: 1px solid var(--rule-strong); border-radius: 10px; font: 13px var(--sans); background: var(--tint); color: var(--ink); }
+.rp-print { margin-left: auto; display: inline-flex; align-items: center; gap: 6px; }
+.rp-ai p:last-child { white-space: pre-line; line-height: 1.7; color: var(--ink-2); margin: 6px 0 0; }
+.rp-skill .mk-head { flex-wrap: wrap; gap: 4px 12px; }
+.rp-paper { height: auto; min-height: 0; margin-top: 14px; display: block; }
+.rp-sub { display: flex; align-items: center; gap: 6px; font-weight: 600; margin: 0 0 12px; }
+@media print {
+  .mk-top { position: static; }
+  .rp-print { display: none; }
+}

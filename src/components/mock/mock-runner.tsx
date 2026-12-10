@@ -346,10 +346,10 @@ function WritingPhase({ writing, t1, setT1, t2, setT2, onSubmit, error, staff }:
   );
 }
 
-export function EssayFeedback({ r, question, response }: { r: IeltsEssayResult; question?: string; response?: string }) {
+export function EssayFeedback({ r, question, response, open }: { r: IeltsEssayResult; question?: string; response?: string; open?: boolean }) {
   return (
     <div className="mk-feedback">
-      {response && <details className="mk-card"><summary>Question and your answer</summary>{question && <p className="mk-prompt">{question}</p>}<p className="mk-response">{response}</p></details>}
+      {response && <details className="mk-card" open={open}><summary>{open ? 'Question and the student’s answer' : 'Question and your answer'}</summary>{question && <p className="mk-prompt">{question}</p>}<p className="mk-response">{response}</p></details>}
       <div className="mk-criteria">{r.criteria.map(c => (
         <div key={c.code} className="mk-card mk-crit">
           <div className="mk-crit-head"><b>{c.name}</b><span className="num">{c.band}</span></div>
@@ -395,6 +395,35 @@ function Review({ attemptId }: { attemptId: string }) {
   );
 }
 
+/** Private link to a read-only report a lecturer can open without signing in. */
+export function ShareReport({ attemptId }: { attemptId: string }) {
+  const { user } = useUser();
+  const [url, setUrl] = useState('');
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState('');
+  const [copied, setCopied] = useState(false);
+  async function make() {
+    if (!user) return;
+    setBusy(true); setError('');
+    try {
+      const res = await fetch('/api/mock-share', { method: 'POST', headers: { 'content-type': 'application/json', authorization: `Bearer ${await user.getIdToken()}` }, body: JSON.stringify({ attemptId }) });
+      const d = await res.json().catch(() => ({}));
+      if (res.ok && d.url) setUrl(d.url); else setError(d.error || 'Could not make the link.');
+    } catch { setError('Could not make the link. Check your connection.'); }
+    setBusy(false);
+  }
+  async function copy() { try { await navigator.clipboard.writeText(url); setCopied(true); setTimeout(() => setCopied(false), 2000); } catch { /* the link is still shown to copy by hand */ } }
+  return (
+    <section className="mk-card mk-share">
+      <div><h3>Share with your lecturer</h3><p className="muted">A private link to your bands, an AI review, every Listening and Reading question with your answers, and your Writing feedback. Anyone with the link can open it.</p></div>
+      {url
+        ? <div className="mk-share-row"><input readOnly value={url} onFocus={e => e.currentTarget.select()} aria-label="Report link" /><button type="button" className="btn accent small" onClick={copy}>{copied ? 'Copied' : 'Copy link'}</button><a className="btn secondary small" href={url} target="_blank" rel="noreferrer">Open</a></div>
+        : <button type="button" className="btn accent small" onClick={make} disabled={busy}>{busy ? 'Making the report… (up to a minute)' : 'Get the report link'}</button>}
+      {error && <p role="alert" className="form-error">{error}</p>}
+    </section>
+  );
+}
+
 function Result({ r, attemptId }: { r: IeltsMockResult; attemptId: string }) {
   const [open, setOpen] = useState<'t1' | 't2'>('t2');
   return (
@@ -418,6 +447,7 @@ function Result({ r, attemptId }: { r: IeltsMockResult; attemptId: string }) {
         </div>
         {open === 't1' ? <EssayFeedback r={r.writing.task1} question={r.writing.task1Question} response={r.writing.task1Response} /> : <EssayFeedback r={r.writing.task2} question={r.writing.task2Question} response={r.writing.task2Response} />}
       </section>
+      <ShareReport attemptId={attemptId} />
       <Review attemptId={attemptId} />
       <p className="mk-actions"><Link className="btn accent" href="/mocks">More mock tests</Link><Link className="btn secondary" href="/dashboard">Dashboard</Link></p>
       <p className="mk-hint">Estimated bands for practice. This is not an official IELTS result.</p>
