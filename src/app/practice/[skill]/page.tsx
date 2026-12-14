@@ -18,6 +18,7 @@ export default async function SkillPage({ params }: { params: Promise<{ skill: s
       <p className="label">Free practice · books {FREE_BOOKS.from}–{FREE_BOOKS.to}</p>
       <h1 className="catalog-title">{SKILL_NAMES[skill as Skill]}</h1>
       <p className="muted">Every test is free, with instant results. AI feedback on each part comes with Plus.</p>
+      <p><Link className="btn secondary small" href={`/sessions#${skill}`}>Levelled practice: Beginner to Hard →</Link></p>
       {books.map(book => (
         <section key={book} className="section">
           <h2 className="catalog-book">Book {book}</h2>

@@ -1,0 +1,6505 @@
+[
+ {
+  "id": "R1",
+  "skill": "reading",
+  "title": "Matching information",
+  "instructions": "The reading passage has labelled paragraphs. Which paragraph contains the following information? Choose the correct letter. You may use any letter more than once. Some letters are not used.",
+  "levels": [
+   {
+    "level": 1,
+    "name": "Beginner",
+    "badge": "bronze",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "The night train returns",
+    "questions": [
+     {
+      "n": 1,
+      "explanation": "\"costs €49 … costs €160\"",
+      "prompt": "a reference to the price of a ticket",
+      "type": "choice",
+      "answer": "C",
+      "options": [
+       {
+        "k": "A",
+        "t": ""
+       },
+       {
+        "k": "B",
+        "t": ""
+       },
+       {
+        "k": "C",
+        "t": ""
+       },
+       {
+        "k": "D",
+        "t": ""
+       },
+       {
+        "k": "E",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 2,
+        "from": 0,
+        "to": 85
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "explanation": "\"Fewer people were using it\"",
+      "prompt": "a reason why the service ended in the past",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": ""
+       },
+       {
+        "k": "B",
+        "t": ""
+       },
+       {
+        "k": "C",
+        "t": ""
+       },
+       {
+        "k": "D",
+        "t": ""
+       },
+       {
+        "k": "E",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 78,
+        "to": 148
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "explanation": "\"private rooms or … shared carriages\"",
+      "prompt": "a description of the different places to sleep",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": ""
+       },
+       {
+        "k": "B",
+        "t": ""
+       },
+       {
+        "k": "C",
+        "t": ""
+       },
+       {
+        "k": "D",
+        "t": ""
+       },
+       {
+        "k": "E",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 1,
+        "from": 111,
+        "to": 192
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "explanation": "\"far less carbon than a plane\"",
+      "prompt": "an environmental benefit of travelling by train",
+      "type": "choice",
+      "answer": "D",
+      "options": [
+       {
+        "k": "A",
+        "t": ""
+       },
+       {
+        "k": "B",
+        "t": ""
+       },
+       {
+        "k": "C",
+        "t": ""
+       },
+       {
+        "k": "D",
+        "t": ""
+       },
+       {
+        "k": "E",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 3,
+        "from": 0,
+        "to": 91
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "explanation": "\"needs more trains first … three years\"",
+      "prompt": "a problem that may slow down the company's plans",
+      "type": "choice",
+      "answer": "E",
+      "options": [
+       {
+        "k": "A",
+        "t": ""
+       },
+       {
+        "k": "B",
+        "t": ""
+       },
+       {
+        "k": "C",
+        "t": ""
+       },
+       {
+        "k": "D",
+        "t": ""
+       },
+       {
+        "k": "E",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 4,
+        "from": 52,
+        "to": 138
+       }
+      ]
+     }
+    ],
+    "passage": {
+     "title": "The night train returns",
+     "paragraphs": [
+      {
+       "label": "A",
+       "text": "Twenty years ago, the overnight train between the two cities stopped running. Fewer people were using it, and cheap flights had become very popular."
+      },
+      {
+       "label": "B",
+       "text": "Now a new company has brought the service back. The train leaves at 9 pm and arrives at 7 am the next morning. Passengers can sleep in small private rooms or in shared carriages with six beds."
+      },
+      {
+       "label": "C",
+       "text": "A bed in a shared carriage costs €49, while a private room for two people costs €160. Breakfast is included in both prices."
+      },
+      {
+       "label": "D",
+       "text": "Many travellers say they prefer the train because it produces far less carbon than a plane. Others simply enjoy waking up in the city centre instead of at an airport far outside it."
+      },
+      {
+       "label": "E",
+       "text": "The company plans to add two more routes next year. However, it needs more trains first, and building a new train takes about three years."
+      }
+     ]
+    }
+   },
+   {
+    "level": 2,
+    "name": "Medium",
+    "badge": "silver",
+    "passMark": 4,
+    "timeLimitSec": 480,
+    "title": "Farming on city rooftops",
+    "questions": [
+     {
+      "n": 6,
+      "explanation": "\"lightweight … coconut fibre\" (load = weight)",
+      "prompt": "an example of a material used to reduce the load on a roof",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": ""
+       },
+       {
+        "k": "B",
+        "t": ""
+       },
+       {
+        "k": "C",
+        "t": ""
+       },
+       {
+        "k": "D",
+        "t": ""
+       },
+       {
+        "k": "E",
+        "t": ""
+       },
+       {
+        "k": "F",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 1,
+        "from": 116,
+        "to": 297
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "explanation": "\"usually profitable … rarely justify the cost\"",
+      "prompt": "a comparison of crops that do and do not make money",
+      "type": "choice",
+      "answer": "D",
+      "options": [
+       {
+        "k": "A",
+        "t": ""
+       },
+       {
+        "k": "B",
+        "t": ""
+       },
+       {
+        "k": "C",
+        "t": ""
+       },
+       {
+        "k": "D",
+        "t": ""
+       },
+       {
+        "k": "E",
+        "t": ""
+       },
+       {
+        "k": "F",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 3,
+        "from": 36,
+        "to": 127
+       },
+       {
+        "p": 3,
+        "from": 128,
+        "to": 253
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "explanation": "\"up to 3°C lower\"",
+      "prompt": "a measurement showing the cooling effect of plants",
+      "type": "choice",
+      "answer": "C",
+      "options": [
+       {
+        "k": "A",
+        "t": ""
+       },
+       {
+        "k": "B",
+        "t": ""
+       },
+       {
+        "k": "C",
+        "t": ""
+       },
+       {
+        "k": "D",
+        "t": ""
+       },
+       {
+        "k": "E",
+        "t": ""
+       },
+       {
+        "k": "F",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 2,
+        "from": 165,
+        "to": 275
+       }
+      ]
+     },
+     {
+      "n": 9,
+      "explanation": "\"an addition … rather than a replacement\"",
+      "prompt": "a claim that urban farming cannot take the place of traditional agriculture",
+      "type": "choice",
+      "answer": "F",
+      "options": [
+       {
+        "k": "A",
+        "t": ""
+       },
+       {
+        "k": "B",
+        "t": ""
+       },
+       {
+        "k": "C",
+        "t": ""
+       },
+       {
+        "k": "D",
+        "t": ""
+       },
+       {
+        "k": "E",
+        "t": ""
+       },
+       {
+        "k": "F",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 5,
+        "from": 140,
+        "to": 253
+       }
+      ]
+     },
+     {
+      "n": 10,
+      "explanation": "\"offer training to young people\"",
+      "prompt": "a reference to an educational programme",
+      "type": "choice",
+      "answer": "E",
+      "options": [
+       {
+        "k": "A",
+        "t": ""
+       },
+       {
+        "k": "B",
+        "t": ""
+       },
+       {
+        "k": "C",
+        "t": ""
+       },
+       {
+        "k": "D",
+        "t": ""
+       },
+       {
+        "k": "E",
+        "t": ""
+       },
+       {
+        "k": "F",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 4,
+        "from": 31,
+        "to": 228
+       }
+      ]
+     }
+    ],
+    "passage": {
+     "title": "Farming on city rooftops",
+     "paragraphs": [
+      {
+       "label": "A",
+       "text": "In many crowded cities, flat roofs are among the least used spaces. Over the past decade, however, a growing number of these surfaces have been converted into vegetable gardens and small commercial farms. Supporters argue that this land, which would otherwise sit empty, can help cities produce a modest share of their own fresh food."
+      },
+      {
+       "label": "B",
+       "text": "The first challenge is weight. A roof designed only to keep out rain may not be able to support tonnes of wet soil. For this reason, engineers must assess each building before any planting begins, and many projects use lightweight growing materials such as coconut fibre instead of ordinary earth."
+      },
+      {
+       "label": "C",
+       "text": "Rooftop farms also have an unexpected effect on the buildings beneath them. Plants and soil act as a layer of insulation, so the floors below stay cooler in summer. One study in Singapore recorded indoor temperatures up to 3°C lower than in similar buildings without gardens."
+      },
+      {
+       "label": "D",
+       "text": "Economically, the picture is mixed. Leafy greens and herbs, which grow quickly and sell at high prices, are usually profitable. Heavier crops such as potatoes, by contrast, rarely justify the cost of carrying soil, water and equipment several floors up."
+      },
+      {
+       "label": "E",
+       "text": "There are social benefits too. Several rooftop projects in New York offer training to young people who have left school without qualifications, teaching them practical skills that can lead to jobs in landscaping and food retail."
+      },
+      {
+       "label": "F",
+       "text": "Critics point out that even if every suitable roof in a city were farmed, the harvest would meet only a small fraction of residents' needs. Rooftop agriculture, they argue, should be seen as an addition to rural farming rather than a replacement for it."
+      }
+     ]
+    }
+   },
+   {
+    "level": 3,
+    "name": "Hard",
+    "badge": "gold",
+    "passMark": 4,
+    "timeLimitSec": 420,
+    "title": "The testing effect",
+    "questions": [
+     {
+      "n": 11,
+      "explanation": "\"attracted little attention, partly because …\"",
+      "prompt": "an explanation of why an early discovery was largely ignored",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": ""
+       },
+       {
+        "k": "B",
+        "t": ""
+       },
+       {
+        "k": "C",
+        "t": ""
+       },
+       {
+        "k": "D",
+        "t": ""
+       },
+       {
+        "k": "E",
+        "t": ""
+       },
+       {
+        "k": "F",
+        "t": ""
+       },
+       {
+        "k": "G",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 1,
+        "from": 226,
+        "to": 380
+       }
+      ]
+     },
+     {
+      "n": 12,
+      "explanation": "\"a sense of fluency that learners mistake for genuine mastery\"",
+      "prompt": "a reason why learners favour less effective methods",
+      "type": "choice",
+      "answer": "E",
+      "options": [
+       {
+        "k": "A",
+        "t": ""
+       },
+       {
+        "k": "B",
+        "t": ""
+       },
+       {
+        "k": "C",
+        "t": ""
+       },
+       {
+        "k": "D",
+        "t": ""
+       },
+       {
+        "k": "E",
+        "t": ""
+       },
+       {
+        "k": "F",
+        "t": ""
+       },
+       {
+        "k": "G",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 4,
+        "from": 86,
+        "to": 276
+       }
+      ]
+     },
+     {
+      "n": 13,
+      "explanation": "\"five minutes later … after a week … reversed\"",
+      "prompt": "a description of results that changed over time",
+      "type": "choice",
+      "answer": "C",
+      "options": [
+       {
+        "k": "A",
+        "t": ""
+       },
+       {
+        "k": "B",
+        "t": ""
+       },
+       {
+        "k": "C",
+        "t": ""
+       },
+       {
+        "k": "D",
+        "t": ""
+       },
+       {
+        "k": "E",
+        "t": ""
+       },
+       {
+        "k": "F",
+        "t": ""
+       },
+       {
+        "k": "G",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 2,
+        "from": 176,
+        "to": 365
+       }
+      ]
+     },
+     {
+      "n": 14,
+      "explanation": "\"may raise anxiety\"",
+      "prompt": "a reference to possible negative emotional effects",
+      "type": "choice",
+      "answer": "F",
+      "options": [
+       {
+        "k": "A",
+        "t": ""
+       },
+       {
+        "k": "B",
+        "t": ""
+       },
+       {
+        "k": "C",
+        "t": ""
+       },
+       {
+        "k": "D",
+        "t": ""
+       },
+       {
+        "k": "E",
+        "t": ""
+       },
+       {
+        "k": "F",
+        "t": ""
+       },
+       {
+        "k": "G",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 5,
+        "from": 85,
+        "to": 280
+       }
+      ]
+     },
+     {
+      "n": 15,
+      "explanation": "\"unsuccessful attempts to recall are themselves beneficial\"",
+      "prompt": "a suggestion that making mistakes can help learning",
+      "type": "choice",
+      "answer": "D",
+      "options": [
+       {
+        "k": "A",
+        "t": ""
+       },
+       {
+        "k": "B",
+        "t": ""
+       },
+       {
+        "k": "C",
+        "t": ""
+       },
+       {
+        "k": "D",
+        "t": ""
+       },
+       {
+        "k": "E",
+        "t": ""
+       },
+       {
+        "k": "F",
+        "t": ""
+       },
+       {
+        "k": "G",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 3,
+        "from": 135,
+        "to": 317
+       }
+      ]
+     }
+    ],
+    "passage": {
+     "title": "The testing effect",
+     "paragraphs": [
+      {
+       "label": "A",
+       "text": "For much of the twentieth century, educators assumed that tests merely measured what students had learnt. The act of retrieving information from memory was regarded as a neutral process, one that revealed knowledge without altering it. This assumption has since been overturned by a substantial body of research."
+      },
+      {
+       "label": "B",
+       "text": "The phenomenon now known as the \"testing effect\" was documented as early as 1917, when Arthur Gates found that children who spent much of their study time reciting material from memory outperformed those who simply reread it. Yet his findings attracted little attention, partly because they appeared to contradict the prevailing belief that repetition alone strengthened learning."
+      },
+      {
+       "label": "C",
+       "text": "Interest revived in the early 2000s. In one widely cited experiment, university students read a short prose passage and then either reread it or took a free-recall test on it. When assessed five minutes later, the rereading group performed marginally better; after a week, however, the pattern was reversed, with the tested group recalling roughly 50 per cent more."
+      },
+      {
+       "label": "D",
+       "text": "Researchers have proposed several mechanisms. One holds that retrieval strengthens the routes by which a memory can later be accessed. Another suggests that unsuccessful attempts to recall are themselves beneficial, since they prime the learner to attend more closely when the correct answer is subsequently provided."
+      },
+      {
+       "label": "E",
+       "text": "Despite this evidence, students consistently underestimate the value of self-testing. Surveys indicate that rereading notes and highlighting remain the most popular revision strategies, largely because they produce a sense of fluency that learners mistake for genuine mastery."
+      },
+      {
+       "label": "F",
+       "text": "The practical implications are considerable, but they are not without complications. Frequent low-stakes quizzes may raise anxiety in some pupils, and teachers working within crowded curricula may be reluctant to devote lesson time to activities that do not introduce new content."
+      },
+      {
+       "label": "G",
+       "text": "Nonetheless, a growing number of schools have adopted brief retrieval exercises at the start of lessons. Early evaluations suggest modest but consistent gains, particularly among lower-achieving students, although researchers caution that longer-term data are still needed."
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "R2",
+  "skill": "reading",
+  "title": "Matching features",
+  "instructions": "Look at the following statements and the list of people. Match each statement with the correct person. You may use any letter more than once.",
+  "levels": [
+   {
+    "level": 1,
+    "name": "Beginner",
+    "badge": "bronze",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "Should schools start later?",
+    "questions": [
+     {
+      "n": 1,
+      "explanation": "\"Attendance went up\"",
+      "prompt": "Students were absent less often after the change.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "Dr Maria Lopez"
+       },
+       {
+        "k": "B",
+        "t": "James Carter"
+       },
+       {
+        "k": "C",
+        "t": "Priya Nair"
+       },
+       {
+        "k": "D",
+        "t": "Tom Reed"
+       }
+      ],
+      "evidence": [
+       {
+        "p": 2,
+        "from": 76,
+        "to": 129
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "explanation": "\"body clocks change during puberty\"",
+      "prompt": "Teenagers' sleep patterns change for biological reasons.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "Dr Maria Lopez"
+       },
+       {
+        "k": "B",
+        "t": "James Carter"
+       },
+       {
+        "k": "C",
+        "t": "Priya Nair"
+       },
+       {
+        "k": "D",
+        "t": "Tom Reed"
+       }
+      ],
+      "evidence": [
+       {
+        "p": 1,
+        "from": 0,
+        "to": 76
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "explanation": "\"cost a lot of money\"",
+      "prompt": "A later start could be expensive for one business.",
+      "type": "choice",
+      "answer": "D",
+      "options": [
+       {
+        "k": "A",
+        "t": "Dr Maria Lopez"
+       },
+       {
+        "k": "B",
+        "t": "James Carter"
+       },
+       {
+        "k": "C",
+        "t": "Priya Nair"
+       },
+       {
+        "k": "D",
+        "t": "Tom Reed"
+       }
+      ],
+      "evidence": [
+       {
+        "p": 4,
+        "from": 85,
+        "to": 134
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "explanation": "\"a later start is difficult\"",
+      "prompt": "Some families may find a later start inconvenient.",
+      "type": "choice",
+      "answer": "C",
+      "options": [
+       {
+        "k": "A",
+        "t": "Dr Maria Lopez"
+       },
+       {
+        "k": "B",
+        "t": "James Carter"
+       },
+       {
+        "k": "C",
+        "t": "Priya Nair"
+       },
+       {
+        "k": "D",
+        "t": "Tom Reed"
+       }
+      ],
+      "evidence": [
+       {
+        "p": 3,
+        "from": 0,
+        "to": 69
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "explanation": "\"cannot fall asleep before 11 pm\"",
+      "prompt": "Many young people cannot sleep early in the evening.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "Dr Maria Lopez"
+       },
+       {
+        "k": "B",
+        "t": "James Carter"
+       },
+       {
+        "k": "C",
+        "t": "Priya Nair"
+       },
+       {
+        "k": "D",
+        "t": "Tom Reed"
+       }
+      ],
+      "evidence": [
+       {
+        "p": 1,
+        "from": 77,
+        "to": 168
+       }
+      ]
+     }
+    ],
+    "passage": {
+     "title": "Should schools start later?",
+     "paragraphs": [
+      {
+       "text": "A town is discussing whether its secondary schools should start at 9 am instead of 7.30 am. Four people gave their opinions."
+      },
+      {
+       "label": "A",
+       "text": "Dr Maria Lopez, sleep doctor: \"Teenagers' body clocks change during puberty. Most of them cannot fall asleep before 11 pm, so a 7.30 start means they are always tired.\""
+      },
+      {
+       "label": "B",
+       "text": "James Carter, head teacher: \"We moved our start time to 9 am two years ago. Attendance went up, and fewer students arrived late.\""
+      },
+      {
+       "label": "C",
+       "text": "Priya Nair, parent: \"For working parents, a later start is difficult. I have to leave for work at 8, so my son is alone in the morning.\""
+      },
+      {
+       "label": "D",
+       "text": "Tom Reed, bus company manager: \"Changing school times means changing all our routes. It would cost a lot of money, at least at first.\""
+      }
+     ]
+    }
+   },
+   {
+    "level": 2,
+    "name": "Medium",
+    "badge": "silver",
+    "passMark": 4,
+    "timeLimitSec": 480,
+    "title": "Why do we procrastinate?",
+    "questions": [
+     {
+      "n": 6,
+      "explanation": "\"lower stress in the first weeks … higher stress … by the end\"",
+      "prompt": "Putting off work may feel good at first but causes problems later.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "Professor Helen Ward"
+       },
+       {
+        "k": "B",
+        "t": "Dr Kenji Sato"
+       },
+       {
+        "k": "C",
+        "t": "Dr Amara Osei"
+       },
+       {
+        "k": "D",
+        "t": "Professor Lukas Brandt"
+       }
+      ],
+      "evidence": [
+       {
+        "p": 1,
+        "from": 65,
+        "to": 129
+       },
+       {
+        "p": 1,
+        "from": 130,
+        "to": 234
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "explanation": "\"warns against treating all delay as harmful\"",
+      "prompt": "Not every form of delay should be seen as a problem.",
+      "type": "choice",
+      "answer": "C",
+      "options": [
+       {
+        "k": "A",
+        "t": "Professor Helen Ward"
+       },
+       {
+        "k": "B",
+        "t": "Dr Kenji Sato"
+       },
+       {
+        "k": "C",
+        "t": "Dr Amara Osei"
+       },
+       {
+        "k": "D",
+        "t": "Professor Lukas Brandt"
+       }
+      ],
+      "evidence": [
+       {
+        "p": 2,
+        "from": 0,
+        "to": 58
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "explanation": "\"not really a problem of time management … anxious or bored\"",
+      "prompt": "Procrastination is linked more to feelings than to poor planning.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "Professor Helen Ward"
+       },
+       {
+        "k": "B",
+        "t": "Dr Kenji Sato"
+       },
+       {
+        "k": "C",
+        "t": "Dr Amara Osei"
+       },
+       {
+        "k": "D",
+        "t": "Professor Lukas Brandt"
+       }
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 0,
+        "to": 92
+       },
+       {
+        "p": 0,
+        "from": 93,
+        "to": 260
+       }
+      ]
+     },
+     {
+      "n": 9,
+      "explanation": "\"begin with a tiny first step\"",
+      "prompt": "Starting with a very small action is an effective strategy.",
+      "type": "choice",
+      "answer": "D",
+      "options": [
+       {
+        "k": "A",
+        "t": "Professor Helen Ward"
+       },
+       {
+        "k": "B",
+        "t": "Dr Kenji Sato"
+       },
+       {
+        "k": "C",
+        "t": "Dr Amara Osei"
+       },
+       {
+        "k": "D",
+        "t": "Professor Lukas Brandt"
+       }
+      ],
+      "evidence": [
+       {
+        "p": 3,
+        "from": 118,
+        "to": 242
+       }
+      ]
+     },
+     {
+      "n": 10,
+      "explanation": "\"will often reach a better decision\"",
+      "prompt": "Waiting can sometimes lead to improved choices.",
+      "type": "choice",
+      "answer": "C",
+      "options": [
+       {
+        "k": "A",
+        "t": "Professor Helen Ward"
+       },
+       {
+        "k": "B",
+        "t": "Dr Kenji Sato"
+       },
+       {
+        "k": "C",
+        "t": "Dr Amara Osei"
+       },
+       {
+        "k": "D",
+        "t": "Professor Lukas Brandt"
+       }
+      ],
+      "evidence": [
+       {
+        "p": 2,
+        "from": 59,
+        "to": 222
+       }
+      ]
+     }
+    ],
+    "passage": {
+     "title": "Why do we procrastinate?",
+     "paragraphs": [
+      {
+       "label": "A",
+       "text": "Professor Helen Ward argues that procrastination is not really a problem of time management. In her view, people put off tasks that make them feel anxious or bored because avoiding the task improves their mood immediately, even though the relief does not last."
+      },
+      {
+       "label": "B",
+       "text": "Dr Kenji Sato followed 600 university students for one semester. Those who delayed most reported lower stress in the first weeks. By the end of the semester, however, they reported higher stress and more illness than their classmates."
+      },
+      {
+       "label": "C",
+       "text": "Dr Amara Osei warns against treating all delay as harmful. Some postponement is deliberate, she says: a person who waits until more information is available will often reach a better decision than someone who acts at once."
+      },
+      {
+       "label": "D",
+       "text": "Professor Lukas Brandt compared several ways of reducing delay. Strict deadlines and rewards had only a small effect. The most successful method was asking people to begin with a tiny first step, such as writing a single sentence of an essay."
+      }
+     ]
+    },
+    "note": "A also mentions short-term relief, but only B reports a change measured over time (Q6)."
+   },
+   {
+    "level": 3,
+    "name": "Hard",
+    "badge": "gold",
+    "passMark": 4,
+    "timeLimitSec": 420,
+    "title": "Rewilding",
+    "questions": [
+     {
+      "n": 11,
+      "explanation": "\"reflect the enthusiasm of advocates rather than rigorous measurement\"",
+      "prompt": "Claims of ecological improvement may be exaggerated by a project's supporters.",
+      "type": "choice",
+      "answer": "E",
+      "options": [
+       {
+        "k": "A",
+        "t": "Dr Sarah Whitlock"
+       },
+       {
+        "k": "B",
+        "t": "Professor Owen Hale"
+       },
+       {
+        "k": "C",
+        "t": "Dr Inès Moreau"
+       },
+       {
+        "k": "D",
+        "t": "Professor Raj Menon"
+       },
+       {
+        "k": "E",
+        "t": "Dr Freya Lund"
+       }
+      ],
+      "evidence": [
+       {
+        "p": 4,
+        "from": 60,
+        "to": 219
+       }
+      ]
+     },
+     {
+      "n": 12,
+      "explanation": "\"recreate a particular historical landscape … misguided nostalgia\"",
+      "prompt": "Efforts to restore land to a specific earlier condition are mistaken.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "Dr Sarah Whitlock"
+       },
+       {
+        "k": "B",
+        "t": "Professor Owen Hale"
+       },
+       {
+        "k": "C",
+        "t": "Dr Inès Moreau"
+       },
+       {
+        "k": "D",
+        "t": "Professor Raj Menon"
+       },
+       {
+        "k": "E",
+        "t": "Dr Freya Lund"
+       }
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 110,
+        "to": 282
+       }
+      ]
+     },
+     {
+      "n": 13,
+      "explanation": "\"generated employment in eco-tourism … win support\"",
+      "prompt": "Financial opportunities can affect how people respond to rewilding.",
+      "type": "choice",
+      "answer": "C",
+      "options": [
+       {
+        "k": "A",
+        "t": "Dr Sarah Whitlock"
+       },
+       {
+        "k": "B",
+        "t": "Professor Owen Hale"
+       },
+       {
+        "k": "C",
+        "t": "Dr Inès Moreau"
+       },
+       {
+        "k": "D",
+        "t": "Professor Raj Menon"
+       },
+       {
+        "k": "E",
+        "t": "Dr Freya Lund"
+       }
+      ],
+      "evidence": [
+       {
+        "p": 2,
+        "from": 105,
+        "to": 267
+       }
+      ]
+     },
+     {
+      "n": 14,
+      "explanation": "\"obliged to cull animals\"",
+      "prompt": "Human action is sometimes still required to control animal numbers.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "Dr Sarah Whitlock"
+       },
+       {
+        "k": "B",
+        "t": "Professor Owen Hale"
+       },
+       {
+        "k": "C",
+        "t": "Dr Inès Moreau"
+       },
+       {
+        "k": "D",
+        "t": "Professor Raj Menon"
+       },
+       {
+        "k": "E",
+        "t": "Dr Freya Lund"
+       }
+      ],
+      "evidence": [
+       {
+        "p": 1,
+        "from": 39,
+        "to": 205
+       }
+      ]
+     },
+     {
+      "n": 15,
+      "explanation": "\"Small reserves … cannot accommodate predators\"",
+      "prompt": "Isolated areas of habitat are inadequate for certain species.",
+      "type": "choice",
+      "answer": "D",
+      "options": [
+       {
+        "k": "A",
+        "t": "Dr Sarah Whitlock"
+       },
+       {
+        "k": "B",
+        "t": "Professor Owen Hale"
+       },
+       {
+        "k": "C",
+        "t": "Dr Inès Moreau"
+       },
+       {
+        "k": "D",
+        "t": "Professor Raj Menon"
+       },
+       {
+        "k": "E",
+        "t": "Dr Freya Lund"
+       }
+      ],
+      "evidence": [
+       {
+        "p": 3,
+        "from": 38,
+        "to": 189
+       }
+      ]
+     }
+    ],
+    "passage": {
+     "title": "Rewilding",
+     "paragraphs": [
+      {
+       "label": "A",
+       "text": "Dr Sarah Whitlock maintains that the appeal of rewilding lies precisely in its refusal to fix a target state. Ecosystems, she argues, should be permitted to develop unpredictably; attempts to recreate a particular historical landscape amount to little more than misguided nostalgia."
+      },
+      {
+       "label": "B",
+       "text": "Professor Owen Hale is more sceptical. He points out that several projects which reintroduced large herbivores have later been obliged to cull animals once populations exceeded what the land could sustain. This, he contends, undermines the claim that nature will regulate itself."
+      },
+      {
+       "label": "C",
+       "text": "Dr Inès Moreau believes that the outcome of rewilding depends less on ecology than on local communities. Schemes imposed without consulting farmers have repeatedly provoked resistance, whereas those that generated employment in eco-tourism have tended to win support."
+      },
+      {
+       "label": "D",
+       "text": "Professor Raj Menon emphasises scale. Small reserves, however carefully managed, cannot accommodate predators such as wolves, which require territories of several hundred square kilometres. Only by linking fragmented habitats through wildlife corridors, he argues, can meaningful results be achieved."
+      },
+      {
+       "label": "E",
+       "text": "Dr Freya Lund cautions that the evidence base remains thin. Few projects have been monitored for long enough, and early reports of success frequently reflect the enthusiasm of advocates rather than rigorous measurement."
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "id": "R3",
+  "skill": "reading",
+  "title": "Fill in the blanks",
+  "intro": "Skim for the right part of the text, then scan for the exact word. Copy your answer from the passage, spell it correctly and stay within the word limit.",
+  "levels": [
+   {
+    "level": 1,
+    "name": "Beginner",
+    "badge": "bronze",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "The early bicycle",
+    "limit": "ONE WORD ONLY",
+    "questions": [
+     {
+      "n": 1,
+      "explanation": "\"It was made of wood and had no pedals; riders pushed it along with their feet.\"",
+      "prompt": "The first machine was made of ______.",
+      "type": "text",
+      "answer": [
+       "wood"
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 75,
+        "to": 153
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "explanation": "\"It was made of wood and had no pedals; riders pushed it along with their feet.\"",
+      "prompt": "Early riders moved the machine with their ______.",
+      "type": "text",
+      "answer": [
+       "feet"
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 75,
+        "to": 153
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "explanation": "\"These machines were very uncomfortable, and people called them \"boneshakers\".\"",
+      "prompt": "The \"boneshakers\" of the 1860s were very ______ to ride.",
+      "type": "text",
+      "answer": [
+       "uncomfortable"
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 215,
+        "to": 292
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "explanation": "\"It was fast but dangerous, because riders sat very high and could easily fall.\"",
+      "prompt": "The penny-farthing was fast but ______.",
+      "type": "text",
+      "answer": [
+       "dangerous"
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 354,
+        "to": 432
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "explanation": "\"The \"safety bicycle\" of the 1880s had two wheels of the same size and a chain to drive the back wheel.\"",
+      "prompt": "The safety bicycle used a ______ to turn the back wheel.",
+      "type": "text",
+      "answer": [
+       "chain"
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 433,
+        "to": 535
+       }
+      ]
+     }
+    ],
+    "maxWords": 1,
+    "passage": {
+     "title": "The early bicycle",
+     "paragraphs": [
+      {
+       "text": "The first bicycle-like machine was built in Germany in 1817 by Karl Drais. It was made of wood and had no pedals; riders pushed it along with their feet. In the 1860s, French makers added pedals to the front wheel. These machines were very uncomfortable, and people called them \"boneshakers\". Later came the penny-farthing, which had a huge front wheel. It was fast but dangerous, because riders sat very high and could easily fall. The \"safety bicycle\" of the 1880s had two wheels of the same size and a chain to drive the back wheel. Soon after, air-filled rubber tyres made riding much smoother, and cycling became popular with both men and women."
+      }
+     ]
+    },
+    "instructions": "Complete the notes below. Write ONE WORD ONLY from the passage for each answer."
+   },
+   {
+    "level": 2,
+    "name": "Medium",
+    "badge": "silver",
+    "passMark": 4,
+    "timeLimitSec": 480,
+    "title": "Mangrove forests",
+    "limit": "NO MORE THAN TWO WORDS",
+    "questions": [
+     {
+      "n": 6,
+      "explanation": "\"Mangrove forests grow along tropical coastlines where few other trees can survive, in salty water that floods and drains with the tides.\"",
+      "prompt": "Mangroves grow in ______ that rises and falls with the tide.",
+      "type": "text",
+      "answer": [
+       "salty water"
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 0,
+        "to": 136
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "explanation": "\"To cope with these conditions, many species have developed roots that grow upwards out of the mud, allowing them to take in oxygen at low tide.\"",
+      "prompt": "Some roots grow upwards so that the tree can absorb ______.",
+      "type": "text",
+      "answer": [
+       "oxygen"
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 137,
+        "to": 280
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "explanation": "\"Mangroves also provide a natural barrier against storms: their dense roots reduce the height of waves and help prevent coastal erosion.\"",
+      "prompt": "The roots lower wave height and protect the shore from ______.",
+      "type": "text",
+      "answer": [
+       "coastal erosion",
+       "erosion"
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 281,
+        "to": 416
+       }
+      ]
+     },
+     {
+      "n": 9,
+      "explanation": "\"In addition, they serve as nurseries for young fish, which shelter among the roots until they are large enough to move to the open sea.\"",
+      "prompt": "Young fish use mangroves as ______ before moving to the open sea.",
+      "type": "text",
+      "answer": [
+       "nurseries"
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 417,
+        "to": 552
+       }
+      ]
+     },
+     {
+      "n": 10,
+      "explanation": "\"Despite these benefits, around a third of the world's mangroves have disappeared since 1980, mainly cleared to make way for shrimp farms.\"",
+      "prompt": "Mangroves have mostly been removed to create ______.",
+      "type": "text",
+      "answer": [
+       "shrimp farms"
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 553,
+        "to": 690
+       }
+      ]
+     }
+    ],
+    "maxWords": 2,
+    "passage": {
+     "title": "Mangrove forests",
+     "paragraphs": [
+      {
+       "text": "Mangrove forests grow along tropical coastlines where few other trees can survive, in salty water that floods and drains with the tides. To cope with these conditions, many species have developed roots that grow upwards out of the mud, allowing them to take in oxygen at low tide. Mangroves also provide a natural barrier against storms: their dense roots reduce the height of waves and help prevent coastal erosion. In addition, they serve as nurseries for young fish, which shelter among the roots until they are large enough to move to the open sea. Despite these benefits, around a third of the world's mangroves have disappeared since 1980, mainly cleared to make way for shrimp farms. Restoration projects are now under way in several countries, but scientists stress that replanting succeeds only where the original water flow has been restored."
+      }
+     ]
+    },
+    "instructions": "Complete the sentences below. Write NO MORE THAN TWO WORDS from the passage for each answer."
+   },
+   {
+    "level": 3,
+    "name": "Hard",
+    "badge": "gold",
+    "passMark": 4,
+    "timeLimitSec": 420,
+    "title": "The longitude problem",
+    "limit": "NO MORE THAN TWO WORDS",
+    "questions": [
+     {
+      "n": 11,
+      "explanation": "\"measuring the angle of the sun\"",
+      "type": "text",
+      "answer": [
+       "sun"
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 0,
+        "to": 117
+       }
+      ]
+     },
+     {
+      "n": 12,
+      "explanation": "\"fluctuations in temperature and humidity\"",
+      "type": "text",
+      "answer": [
+       "humidity"
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 338,
+        "to": 518
+       }
+      ]
+     },
+     {
+      "n": 13,
+      "explanation": "\"attributed largely to navigational error\" (blamed on = attributed to)",
+      "type": "text",
+      "answer": [
+       "navigational error"
+      ],
+      "evidence": [
+       {
+        "p": 1,
+        "from": 62,
+        "to": 221
+       }
+      ]
+     },
+     {
+      "n": 14,
+      "explanation": "\"assumed that the solution would come from astronomy\"",
+      "type": "text",
+      "answer": [
+       "astronomy"
+      ],
+      "evidence": [
+       {
+        "p": 2,
+        "from": 0,
+        "to": 172
+       }
+      ]
+     },
+     {
+      "n": 15,
+      "explanation": "\"a self-taught carpenter\"",
+      "type": "text",
+      "answer": [
+       "carpenter"
+      ],
+      "evidence": [
+       {
+        "p": 2,
+        "from": 173,
+        "to": 266
+       }
+      ]
+     }
+    ],
+    "maxWords": 2,
+    "passage": {
+     "title": "The longitude problem",
+     "paragraphs": [
+      {
+       "text": "For centuries, sailors could calculate their latitude with relative ease by measuring the angle of the sun at midday. Longitude, however, proved far more elusive. Since the Earth rotates fifteen degrees every hour, a navigator could in principle determine his position east or west by comparing local time with the time at his home port. The difficulty lay in keeping accurate time at sea: the pendulum clocks of the period were rendered useless by the motion of a ship and by fluctuations in temperature and humidity."
+      },
+      {
+       "text": "The consequences of this uncertainty were often catastrophic. In 1707, four British warships ran aground off the Isles of Scilly with the loss of more than 1,400 lives, a disaster attributed largely to navigational error. Seven years later, Parliament passed the Longitude Act, offering a reward of up to £20,000 to anyone who could devise a practical method of finding longitude."
+      },
+      {
+       "text": "Most leading scientists of the day assumed that the solution would come from astronomy, in particular from precise observation of the moon's position relative to the stars. John Harrison, a self-taught carpenter from Yorkshire, pursued a mechanical approach instead. Over four decades he built a series of timekeepers, culminating in a compact watch known as H4, which lost only a few seconds on a voyage to Jamaica in 1761. Even so, the Board of Longitude, dominated by astronomers, repeatedly delayed awarding him the full prize."
+      }
+     ]
+    },
+    "summary": "Although sailors could find their latitude by observing the (11), finding longitude depended on knowing the time. Clocks of the period failed at sea because of the ship's movement and changes in temperature and (12). A disaster in 1707, blamed mainly on (13), led Parliament to offer a large reward. While most experts expected a solution based on (14), Harrison, who had originally worked as a (15), developed a series of mechanical timekeepers.",
+    "instructions": "Complete the summary below. Write NO MORE THAN TWO WORDS from the passage for each answer."
+   }
+  ]
+ },
+ {
+  "id": "R4",
+  "skill": "reading",
+  "title": "True / False / Not Given",
+  "instructions": "Do the following statements agree with the information in the passage? Choose TRUE if the statement agrees with the information, FALSE if it contradicts the information, and NOT GIVEN if there is no information on this.",
+  "levels": [
+   {
+    "level": 1,
+    "name": "Beginner",
+    "badge": "bronze",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "Honeybees",
+    "questions": [
+     {
+      "n": 1,
+      "explanation": "\"only one of them is the queen\"",
+      "prompt": "Each colony has only one queen.",
+      "type": "choice",
+      "answer": "TRUE",
+      "options": [
+       {
+        "k": "TRUE",
+        "t": ""
+       },
+       {
+        "k": "FALSE",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 48,
+        "to": 129
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "explanation": "around 1,500",
+      "prompt": "The queen lays more than 2,000 eggs a day.",
+      "type": "choice",
+      "answer": "FALSE",
+      "options": [
+       {
+        "k": "TRUE",
+        "t": ""
+       },
+       {
+        "k": "FALSE",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 130,
+        "to": 212
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "explanation": "young workers clean; older workers fly out",
+      "prompt": "Older workers stay inside the hive to clean it.",
+      "type": "choice",
+      "answer": "FALSE",
+      "options": [
+       {
+        "k": "TRUE",
+        "t": ""
+       },
+       {
+        "k": "FALSE",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 256,
+        "to": 375
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "explanation": "\"tell each other where to find food\"",
+      "prompt": "The waggle dance is used to share information about food.",
+      "type": "choice",
+      "answer": "TRUE",
+      "options": [
+       {
+        "k": "TRUE",
+        "t": ""
+       },
+       {
+        "k": "FALSE",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 376,
+        "to": 455
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "explanation": "honey production by season is not mentioned",
+      "prompt": "Honeybees make more honey in summer than in spring.",
+      "type": "choice",
+      "answer": "NOT GIVEN",
+      "options": [
+       {
+        "k": "TRUE",
+        "t": ""
+       },
+       {
+        "k": "FALSE",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": []
+     }
+    ],
+    "passage": {
+     "title": "Honeybees",
+     "paragraphs": [
+      {
+       "text": "Honeybees live in large groups called colonies. A single colony can contain up to 60,000 bees, but only one of them is the queen. The queen's main job is to lay eggs, and she can lay around 1,500 eggs in one day. Most of the other bees are female workers. Young workers clean the hive and feed the young, while older workers fly out to collect nectar and pollen from flowers. Bees tell each other where to find food by performing a special \"waggle dance\". In winter, honeybees do not sleep. Instead, they stay close together in the hive and move their wing muscles to keep warm."
+      }
+     ]
+    }
+   },
+   {
+    "level": 2,
+    "name": "Medium",
+    "badge": "silver",
+    "passMark": 4,
+    "timeLimitSec": 480,
+    "title": "The value of salt",
+    "questions": [
+     {
+      "n": 6,
+      "explanation": "\"Before refrigeration … stored for months\"",
+      "prompt": "Salt was used to stop food going bad before fridges existed.",
+      "type": "choice",
+      "answer": "TRUE",
+      "options": [
+       {
+        "k": "TRUE",
+        "t": ""
+       },
+       {
+        "k": "FALSE",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 101,
+        "to": 192
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "explanation": "\"the government controlled salt production\"",
+      "prompt": "In ancient China, salt production was run by private merchants.",
+      "type": "choice",
+      "answer": "FALSE",
+      "options": [
+       {
+        "k": "TRUE",
+        "t": ""
+       },
+       {
+        "k": "FALSE",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 193,
+        "to": 335
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "explanation": "it was unpopular, but its size compared with other taxes is not stated",
+      "prompt": "The gabelle was the highest tax in France.",
+      "type": "choice",
+      "answer": "NOT GIVEN",
+      "options": [
+       {
+        "k": "TRUE",
+        "t": ""
+       },
+       {
+        "k": "FALSE",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 336,
+        "to": 469
+       }
+      ]
+     },
+     {
+      "n": 9,
+      "explanation": "\"underground deposits left by ancient seas\"",
+      "prompt": "Some salt comes from deposits formed by seas long ago.",
+      "type": "choice",
+      "answer": "TRUE",
+      "options": [
+       {
+        "k": "TRUE",
+        "t": ""
+       },
+       {
+        "k": "FALSE",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 470,
+        "to": 602
+       }
+      ]
+     },
+     {
+      "n": 10,
+      "explanation": "they consume \"far more than they need\"",
+      "prompt": "Medical experts say most people eat too little salt.",
+      "type": "choice",
+      "answer": "FALSE",
+      "options": [
+       {
+        "k": "TRUE",
+        "t": ""
+       },
+       {
+        "k": "FALSE",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 603,
+        "to": 740
+       }
+      ]
+     }
+    ],
+    "passage": {
+     "title": "The value of salt",
+     "paragraphs": [
+      {
+       "text": "Salt has been valued for thousands of years, not only for its flavour but because it preserves food. Before refrigeration, meat and fish could be stored for months if they were packed in salt. In parts of ancient China, the government controlled salt production and collected taxes on it, which provided a major source of state income. Similar taxes existed in many European countries; in France, an unpopular salt tax known as the gabelle remained in place until 1790. Today, most salt is produced either by evaporating seawater in shallow ponds or by mining underground deposits left by ancient seas. Although salt is essential to human health, medical organisations now warn that people in many countries consume far more than they need."
+      }
+     ]
+    }
+   },
+   {
+    "level": 3,
+    "name": "Hard",
+    "badge": "gold",
+    "passMark": 4,
+    "timeLimitSec": 420,
+    "title": "The origins of writing",
+    "questions": [
+     {
+      "n": 11,
+      "explanation": "Egyptian hieroglyphs appear \"at roughly the same time\"; which came first is not stated",
+      "prompt": "Writing appeared in Mesopotamia before it appeared anywhere else.",
+      "type": "choice",
+      "answer": "NOT GIVEN",
+      "options": [
+       {
+        "k": "TRUE",
+        "t": ""
+       },
+       {
+        "k": "FALSE",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 334,
+        "to": 569
+       }
+      ]
+     },
+     {
+      "n": 12,
+      "explanation": "they \"remain the subject of debate\"",
+      "prompt": "It is certain that Egyptian hieroglyphs developed without Mesopotamian influence.",
+      "type": "choice",
+      "answer": "FALSE",
+      "options": [
+       {
+        "k": "TRUE",
+        "t": ""
+       },
+       {
+        "k": "FALSE",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 334,
+        "to": 569
+       }
+      ]
+     },
+     {
+      "n": 13,
+      "explanation": "\"in all likelihood driven by the need to record personal names\"",
+      "prompt": "The need to write people's names probably helped writing to represent speech more fully.",
+      "type": "choice",
+      "answer": "TRUE",
+      "options": [
+       {
+        "k": "TRUE",
+        "t": ""
+       },
+       {
+        "k": "FALSE",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 1,
+        "from": 135,
+        "to": 363
+       }
+      ]
+     },
+     {
+      "n": 14,
+      "explanation": "\"not literary works but administrative records\"",
+      "prompt": "The first Mesopotamian texts recorded myths and stories.",
+      "type": "choice",
+      "answer": "FALSE",
+      "options": [
+       {
+        "k": "TRUE",
+        "t": ""
+       },
+       {
+        "k": "FALSE",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 1,
+        "from": 0,
+        "to": 134
+       }
+      ]
+     },
+     {
+      "n": 15,
+      "explanation": "\"the great majority … could neither read nor write\"",
+      "prompt": "For a long period, only a minority of people in literate societies could read.",
+      "type": "choice",
+      "answer": "TRUE",
+      "options": [
+       {
+        "k": "TRUE",
+        "t": ""
+       },
+       {
+        "k": "FALSE",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 2,
+        "from": 113,
+        "to": 332
+       }
+      ]
+     }
+    ],
+    "passage": {
+     "title": "The origins of writing",
+     "paragraphs": [
+      {
+       "text": "It was once widely held that writing was invented only once, in Mesopotamia, and subsequently spread to other civilisations. Most scholars now reject this view, recognising at least three independent origins: in Mesopotamia around 3200 BCE, in China by approximately 1200 BCE, and in Mesoamerica some centuries before the Common Era. Egyptian hieroglyphs, which appear at roughly the same time as the earliest Mesopotamian script, remain the subject of debate; some researchers regard them as a fourth independent invention, while others suspect Mesopotamian influence."
+      },
+      {
+       "text": "The earliest Mesopotamian texts were not literary works but administrative records, listing quantities of grain, livestock and labour. Only gradually did the script acquire the capacity to represent spoken language in full, a development that was in all likelihood driven by the need to record personal names, which could not easily be conveyed by pictures alone."
+      },
+      {
+       "text": "It is often assumed that literacy spread rapidly once writing became available. The evidence suggests otherwise. For many centuries, reading and writing remained the preserve of a small class of trained scribes, and even in societies with extensive written records, the great majority of the population could neither read nor write."
+      }
+     ]
+    },
+    "note": "Q11 and Q12: watch for words like first, only, certain and all. A text that says \"debate\" or \"roughly the same time\" never supports a certain claim."
+   }
+  ]
+ },
+ {
+  "id": "R5",
+  "skill": "reading",
+  "title": "Yes / No / Not Given",
+  "instructions": "Do the following statements agree with the views or claims of the writer? Choose YES if the statement agrees with the writer's views, NO if it contradicts the writer's views, and NOT GIVEN if it is impossible to say what the writer thinks about this.",
+  "levels": [
+   {
+    "level": 1,
+    "name": "Beginner",
+    "badge": "bronze",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "Phones in the classroom",
+    "questions": [
+     {
+      "n": 1,
+      "explanation": "\"schools are right to ban mobile phones\"",
+      "prompt": "Schools should ban phones during lessons.",
+      "type": "choice",
+      "answer": "YES",
+      "options": [
+       {
+        "k": "YES",
+        "t": ""
+       },
+       {
+        "k": "NO",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 0,
+        "to": 64
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "explanation": "\"even a quick look can break their concentration\"",
+      "prompt": "Looking at a phone briefly does not affect concentration.",
+      "type": "choice",
+      "answer": "NO",
+      "options": [
+       {
+        "k": "YES",
+        "t": ""
+       },
+       {
+        "k": "NO",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 65,
+        "to": 189
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "explanation": "\"I understand this worry\"",
+      "prompt": "Parents' safety concerns are understandable.",
+      "type": "choice",
+      "answer": "YES",
+      "options": [
+       {
+        "k": "YES",
+        "t": ""
+       },
+       {
+        "k": "NO",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 190,
+        "to": 268
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "explanation": "\"technology is useful … schools can provide laptops\"",
+      "prompt": "Schools should not use any technology in lessons.",
+      "type": "choice",
+      "answer": "NO",
+      "options": [
+       {
+        "k": "YES",
+        "t": ""
+       },
+       {
+        "k": "NO",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 332,
+        "to": 427
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "explanation": "exam results are not mentioned",
+      "prompt": "Students' exam results improve after a phone ban.",
+      "type": "choice",
+      "answer": "NOT GIVEN",
+      "options": [
+       {
+        "k": "YES",
+        "t": ""
+       },
+       {
+        "k": "NO",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": []
+     }
+    ],
+    "passage": {
+     "title": "Phones in the classroom",
+     "paragraphs": [
+      {
+       "text": "I believe schools are right to ban mobile phones during lessons. When phones are on desks, students check messages instead of listening, and even a quick look can break their concentration. Some parents say children need phones for safety, and I understand this worry. However, phones can be kept in a locker and used at lunchtime. Of course, technology is useful for learning, but schools can provide laptops for that purpose. In my view, a few hours a day without a phone will not harm anyone; in fact, it may help young people to talk to each other more."
+      }
+     ]
+    }
+   },
+   {
+    "level": 2,
+    "name": "Medium",
+    "badge": "silver",
+    "passMark": 4,
+    "timeLimitSec": 480,
+    "title": "In defence of the public library",
+    "questions": [
+     {
+      "n": 6,
+      "explanation": "\"misunderstands what libraries do\"",
+      "prompt": "The view that libraries are unnecessary is based on a misunderstanding.",
+      "type": "choice",
+      "answer": "YES",
+      "options": [
+       {
+        "k": "YES",
+        "t": ""
+       },
+       {
+        "k": "NO",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 120,
+        "to": 180
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "explanation": "\"some reduction … may be unavoidable\"",
+      "prompt": "Libraries should never reduce their opening hours.",
+      "type": "choice",
+      "answer": "NO",
+      "options": [
+       {
+        "k": "YES",
+        "t": ""
+       },
+       {
+        "k": "NO",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 181,
+        "to": 304
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "explanation": "\"without being expected to buy something\"",
+      "prompt": "Libraries give people a place where they are not pressured to spend money.",
+      "type": "choice",
+      "answer": "YES",
+      "options": [
+       {
+        "k": "YES",
+        "t": ""
+       },
+       {
+        "k": "NO",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 305,
+        "to": 419
+       }
+      ]
+     },
+     {
+      "n": 9,
+      "explanation": "\"a false economy: the costs simply reappear elsewhere\"",
+      "prompt": "Closing libraries saves public money in the long term.",
+      "type": "choice",
+      "answer": "NO",
+      "options": [
+       {
+        "k": "YES",
+        "t": ""
+       },
+       {
+        "k": "NO",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 566,
+        "to": 689
+       }
+      ]
+     },
+     {
+      "n": 10,
+      "explanation": "workshops are mentioned, but not visitor numbers",
+      "prompt": "Libraries with maker workshops have seen visitor numbers rise.",
+      "type": "choice",
+      "answer": "NOT GIVEN",
+      "options": [
+       {
+        "k": "YES",
+        "t": ""
+       },
+       {
+        "k": "NO",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 690,
+        "to": 772
+       }
+      ]
+     }
+    ],
+    "passage": {
+     "title": "In defence of the public library",
+     "paragraphs": [
+      {
+       "text": "It has become fashionable to claim that public libraries are no longer needed now that information is available online. This argument, in my view, misunderstands what libraries do. Certainly, fewer people now visit libraries simply to borrow books, and some reduction in opening hours may be unavoidable. But libraries are among the few indoor spaces where anyone can spend time without being expected to buy something. For people without a computer at home, they offer free internet access, and staff help older users complete online forms for government services. Closing branches to save money is therefore a false economy: the costs simply reappear elsewhere, in other public services. Libraries do need to change, and some have added study spaces and maker workshops. Whether these new services will attract young people in large numbers, however, remains to be seen."
+      }
+     ]
+    }
+   },
+   {
+    "level": 3,
+    "name": "Hard",
+    "badge": "gold",
+    "passMark": 4,
+    "timeLimitSec": 420,
+    "title": "Beyond GDP",
+    "questions": [
+     {
+      "n": 11,
+      "explanation": "\"urgency of a sports result … never intended as a measure of national well-being\"",
+      "prompt": "GDP figures receive more attention than their meaning justifies.",
+      "type": "choice",
+      "answer": "YES",
+      "options": [
+       {
+        "k": "YES",
+        "t": ""
+       },
+       {
+        "k": "NO",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 68,
+        "to": 237
+       },
+       {
+        "p": 0,
+        "from": 238,
+        "to": 301
+       }
+      ]
+     },
+     {
+      "n": 12,
+      "explanation": "\"a caution that has been largely ignored\"",
+      "prompt": "Kuznets' warning about GDP has received the attention it deserved.",
+      "type": "choice",
+      "answer": "NO",
+      "options": [
+       {
+        "k": "YES",
+        "t": ""
+       },
+       {
+        "k": "NO",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 302,
+        "to": 493
+       }
+      ]
+     },
+     {
+      "n": 13,
+      "explanation": "\"a mistake … to conclude that GDP should simply be abandoned\"",
+      "prompt": "GDP should be replaced entirely by a better measure.",
+      "type": "choice",
+      "answer": "NO",
+      "options": [
+       {
+        "k": "YES",
+        "t": ""
+       },
+       {
+        "k": "NO",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 2,
+        "from": 0,
+        "to": 80
+       }
+      ]
+     },
+     {
+      "n": 14,
+      "explanation": "the writer says GDP ignores unpaid care but gives no view on paying for it",
+      "prompt": "Governments should pay people for unpaid care work.",
+      "type": "choice",
+      "answer": "NOT GIVEN",
+      "options": [
+       {
+        "k": "YES",
+        "t": ""
+       },
+       {
+        "k": "NO",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 1,
+        "from": 37,
+        "to": 187
+       }
+      ]
+     },
+     {
+      "n": 15,
+      "explanation": "\"none of the proposed alternatives has yet achieved comparable reliability\"",
+      "prompt": "Existing alternatives to GDP are less dependable than GDP itself.",
+      "type": "choice",
+      "answer": "YES",
+      "options": [
+       {
+        "k": "YES",
+        "t": ""
+       },
+       {
+        "k": "NO",
+        "t": ""
+       },
+       {
+        "k": "NOT GIVEN",
+        "t": ""
+       }
+      ],
+      "evidence": [
+       {
+        "p": 2,
+        "from": 81,
+        "to": 258
+       }
+      ]
+     }
+    ],
+    "passage": {
+     "title": "Beyond GDP",
+     "paragraphs": [
+      {
+       "text": "Few statistics command as much attention as gross domestic product. Governments set targets for it, journalists report its quarterly movements with the urgency of a sports result, and electoral fortunes are said to rise and fall with it. Yet GDP was never intended as a measure of national well-being. Its principal architect, Simon Kuznets, warned in the 1930s that the welfare of a nation could scarcely be inferred from a measure of national income, a caution that has been largely ignored."
+      },
+      {
+       "text": "The shortcomings are well rehearsed. GDP counts the money spent cleaning up after an oil spill as a contribution to output, while assigning no value at all to unpaid care within families. It is also indifferent to how income is distributed, so that an economy may grow steadily while most households see no improvement."
+      },
+      {
+       "text": "It would be a mistake, however, to conclude that GDP should simply be abandoned. For all its limitations, it remains an indispensable tool for managing short-term economic policy, and none of the proposed alternatives has yet achieved comparable reliability. The more sensible course is to place it alongside other indicators of health, education and environmental quality, so that policymakers are not tempted to treat growth as an end in itself. Several countries have begun to publish such \"dashboards\", though it is too early to judge whether they have altered political decisions."
+      }
+     ]
+    }
+   }
+  ],
+  "reminder": "TRUE / FALSE / NOT GIVEN checks facts. YES / NO / NOT GIVEN checks the writer's opinions."
+ },
+ {
+  "id": "R6",
+  "skill": "reading",
+  "title": "Drag and drop",
+  "instructions": "Complete the summary using the list of words. Drag the correct word into each gap. There are more words than gaps.",
+  "levels": [
+   {
+    "level": 1,
+    "name": "Beginner",
+    "badge": "bronze",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "Coffee",
+    "questions": [
+     {
+      "n": 1,
+      "explanation": "\"hilly areas with plenty of rain\" (H dry contradicts the rain)",
+      "type": "dragdrop",
+      "answer": "B",
+      "evidence": [
+       {
+        "p": 0,
+        "from": 0,
+        "to": 106
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "explanation": "\"a small red berry\"",
+      "type": "dragdrop",
+      "answer": "D",
+      "evidence": [
+       {
+        "p": 0,
+        "from": 107,
+        "to": 216
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "explanation": "\"picked, usually by hand\"",
+      "type": "dragdrop",
+      "answer": "G",
+      "evidence": [
+       {
+        "p": 0,
+        "from": 217,
+        "to": 307
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "explanation": "\"roasted … gives them their brown colour\"",
+      "type": "dragdrop",
+      "answer": "F",
+      "evidence": [
+       {
+        "p": 0,
+        "from": 308,
+        "to": 405
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "explanation": "\"the largest producer\"",
+      "type": "dragdrop",
+      "answer": "J",
+      "evidence": [
+       {
+        "p": 0,
+        "from": 406,
+        "to": 460
+       }
+      ]
+     }
+    ],
+    "passage": {
+     "title": "Coffee",
+     "paragraphs": [
+      {
+       "text": "Coffee plants grow best in warm countries near the equator, especially in hilly areas with plenty of rain. The fruit of the plant is a small red berry, and inside each berry are two seeds, which we call coffee beans. After the berries are picked, usually by hand, the beans are removed and dried in the sun. They are then roasted at high temperatures, which gives them their brown colour and strong smell. Brazil is the largest producer of coffee in the world."
+      }
+     ]
+    },
+    "summary": "Coffee grows well in warm, (1) places with a lot of rain. The plant produces red (2), each with two seeds inside. Workers usually pick them by (3). The beans are dried and then (4), which makes them brown. The country that grows the most coffee is (5).",
+    "options": [
+     {
+      "k": "A",
+      "t": "leaves"
+     },
+     {
+      "k": "B",
+      "t": "hilly"
+     },
+     {
+      "k": "C",
+      "t": "machine"
+     },
+     {
+      "k": "D",
+      "t": "berries"
+     },
+     {
+      "k": "E",
+      "t": "Colombia"
+     },
+     {
+      "k": "F",
+      "t": "roasted"
+     },
+     {
+      "k": "G",
+      "t": "hand"
+     },
+     {
+      "k": "H",
+      "t": "dry"
+     },
+     {
+      "k": "I",
+      "t": "frozen"
+     },
+     {
+      "k": "J",
+      "t": "Brazil"
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "name": "Medium",
+    "badge": "silver",
+    "passMark": 4,
+    "timeLimitSec": 480,
+    "title": "Coral reefs",
+    "questions": [
+     {
+      "n": 6,
+      "explanation": "\"less than one per cent\"",
+      "type": "dragdrop",
+      "answer": "C",
+      "evidence": [
+       {
+        "p": 0,
+        "from": 0,
+        "to": 117
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "explanation": "\"the algae produce food\" (A shelter is what the coral gives)",
+      "type": "dragdrop",
+      "answer": "F",
+      "evidence": [
+       {
+        "p": 0,
+        "from": 198,
+        "to": 296
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "explanation": "\"not dead … can recover\"",
+      "type": "dragdrop",
+      "answer": "B",
+      "evidence": [
+       {
+        "p": 0,
+        "from": 442,
+        "to": 522
+       }
+      ]
+     },
+     {
+      "n": 9,
+      "explanation": "\"protect coastlines by absorbing the energy of waves\"",
+      "type": "dragdrop",
+      "answer": "D",
+      "evidence": [
+       {
+        "p": 0,
+        "from": 570,
+        "to": 707
+       }
+      ]
+     },
+     {
+      "n": 10,
+      "explanation": "\"bring income to many island nations\"",
+      "type": "dragdrop",
+      "answer": "H",
+      "evidence": [
+       {
+        "p": 0,
+        "from": 570,
+        "to": 707
+       }
+      ]
+     }
+    ],
+    "passage": {
+     "title": "Coral reefs",
+     "paragraphs": [
+      {
+       "text": "Coral reefs cover less than one per cent of the ocean floor, yet they support around a quarter of all marine species. Corals are animals, but they rely on tiny algae that live inside their tissues. The algae produce food through photosynthesis, and in return the coral provides them with shelter. When sea temperatures rise even slightly above normal for several weeks, corals push out the algae and turn white, a process known as bleaching. Bleached corals are not dead, and they can recover if temperatures fall quickly. If the stress continues, however, they starve. Reefs also protect coastlines by absorbing the energy of waves, and they bring income to many island nations through tourism and fishing."
+      }
+     ]
+    },
+    "summary": "Although reefs occupy only a (6) part of the seabed, they are home to a large share of ocean life. Corals depend on algae, which supply them with (7). If the water stays unusually warm, corals lose their algae and become pale. This damage is not always (8), as corals can recover. Reefs also act as a (9) for coasts and are economically (10) for island countries.",
+    "options": [
+     {
+      "k": "A",
+      "t": "shelter"
+     },
+     {
+      "k": "B",
+      "t": "permanent"
+     },
+     {
+      "k": "C",
+      "t": "tiny"
+     },
+     {
+      "k": "D",
+      "t": "barrier"
+     },
+     {
+      "k": "E",
+      "t": "large"
+     },
+     {
+      "k": "F",
+      "t": "nutrition"
+     },
+     {
+      "k": "G",
+      "t": "costly"
+     },
+     {
+      "k": "H",
+      "t": "important"
+     },
+     {
+      "k": "I",
+      "t": "visible"
+     },
+     {
+      "k": "J",
+      "t": "habitat"
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "name": "Hard",
+    "badge": "gold",
+    "passMark": 4,
+    "timeLimitSec": 420,
+    "title": "Urban heat islands",
+    "questions": [
+     {
+      "n": 11,
+      "explanation": "\"cool far less after sunset\"",
+      "type": "dragdrop",
+      "answer": "D",
+      "evidence": [
+       {
+        "p": 0,
+        "from": 124,
+        "to": 319
+       }
+      ]
+     },
+     {
+      "n": 12,
+      "explanation": "\"scarcity of vegetation\" (F abundance is the opposite)",
+      "type": "dragdrop",
+      "answer": "B",
+      "evidence": [
+       {
+        "p": 0,
+        "from": 320,
+        "to": 481
+       }
+      ]
+     },
+     {
+      "n": 13,
+      "explanation": "\"mortality rises markedly\" (J illness is not stated)",
+      "type": "dragdrop",
+      "answer": "E",
+      "evidence": [
+       {
+        "p": 1,
+        "from": 43,
+        "to": 176
+       }
+      ]
+     },
+     {
+      "n": 14,
+      "explanation": "\"paradoxically, releases more heat\"",
+      "type": "dragdrop",
+      "answer": "I",
+      "evidence": [
+       {
+        "p": 1,
+        "from": 177,
+        "to": 341
+       }
+      ]
+     },
+     {
+      "n": 15,
+      "explanation": "\"neither approach is without drawbacks\" (A expenses is not stated)",
+      "type": "dragdrop",
+      "answer": "G",
+      "evidence": [
+       {
+        "p": 2,
+        "from": 280,
+        "to": 450
+       }
+      ]
+     }
+    ],
+    "passage": {
+     "title": "Urban heat islands",
+     "paragraphs": [
+      {
+       "text": "Cities are frequently several degrees warmer than the surrounding countryside, a phenomenon known as the urban heat island. The effect arises chiefly because asphalt, concrete and brick absorb solar radiation during the day and release it slowly at night, so that urban areas cool far less after sunset than rural ones. The scarcity of vegetation compounds the problem: trees and plants lower temperatures through evaporation, a process largely absent from densely built districts. Waste heat from vehicles, air-conditioning units and industry adds a further increment."
+      },
+      {
+       "text": "The consequences extend beyond discomfort. During heatwaves, mortality rises markedly in cities, with elderly residents and those in poorly ventilated housing at greatest risk. Higher temperatures also increase demand for air-conditioning, which in turn raises electricity consumption and, paradoxically, releases more heat into the streets."
+      },
+      {
+       "text": "Mitigation strategies fall broadly into two categories. The first involves altering surfaces, for example by painting roofs in reflective colours or using lighter paving materials. The second involves expanding green infrastructure, such as parks, street trees and planted roofs. Neither approach is without drawbacks: reflective surfaces can create glare, while trees require water and years of growth before their cooling benefit is fully realised."
+      }
+     ]
+    },
+    "summary": "The urban heat island effect is caused mainly by building materials that store heat and release it gradually, so cities experience limited (11) at night. The (12) of plants worsens the situation, since vegetation cools the air through evaporation. Heat from human activity adds to the effect. Heatwaves are linked to higher (13) in urban areas, especially among older people. Greater use of air-conditioning creates a (14) situation, because it adds heat to the environment. Solutions include reflective surfaces and more greenery, though both have certain (15).",
+    "options": [
+     {
+      "k": "A",
+      "t": "expenses"
+     },
+     {
+      "k": "B",
+      "t": "absence"
+     },
+     {
+      "k": "C",
+      "t": "beneficial"
+     },
+     {
+      "k": "D",
+      "t": "cooling"
+     },
+     {
+      "k": "E",
+      "t": "mortality"
+     },
+     {
+      "k": "F",
+      "t": "abundance"
+     },
+     {
+      "k": "G",
+      "t": "disadvantages"
+     },
+     {
+      "k": "H",
+      "t": "warming"
+     },
+     {
+      "k": "I",
+      "t": "self-defeating"
+     },
+     {
+      "k": "J",
+      "t": "illness"
+     },
+     {
+      "k": "K",
+      "t": "growth"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "L1",
+  "skill": "listening",
+  "title": "Matching",
+  "intro": "Speakers often mention an option and then reject it, or change their minds. Wait for the final decision before you choose.",
+  "levels": [
+   {
+    "level": 1,
+    "name": "Beginner",
+    "badge": "bronze",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "University open day",
+    "questions": [
+     {
+      "n": 1,
+      "explanation": "\"a talk about study skills\"",
+      "prompt": "Library",
+      "type": "choice",
+      "answer": "E",
+      "evidence": [
+       {
+        "p": 0,
+        "from": 86,
+        "to": 154
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "explanation": "\"try the climbing wall\"",
+      "prompt": "Sports Centre",
+      "type": "choice",
+      "answer": "D",
+      "evidence": [
+       {
+        "p": 0,
+        "from": 155,
+        "to": 233
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "explanation": "\"selling snacks\"",
+      "prompt": "Main Hall",
+      "type": "choice",
+      "answer": "A",
+      "evidence": [
+       {
+        "p": 0,
+        "from": 234,
+        "to": 325
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "explanation": "\"watch a chemistry experiment\"",
+      "prompt": "Science Block",
+      "type": "choice",
+      "answer": "C",
+      "evidence": [
+       {
+        "p": 0,
+        "from": 326,
+        "to": 420
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "explanation": "\"exhibition of students' paintings\" (F is a trap: the café is closed)",
+      "prompt": "Art Building",
+      "type": "choice",
+      "answer": "B",
+      "evidence": [
+       {
+        "p": 0,
+        "from": 421,
+        "to": 495
+       }
+      ]
+     }
+    ],
+    "audioUrl": "/audio/sessions/L1-1.mp3",
+    "plays": 2,
+    "previewSec": 60,
+    "script": [
+     {
+      "speaker": "Guide",
+      "text": "Welcome to the open day, everyone. Let me tell you what's happening in each building. In the Library, there's a talk about study skills at eleven o'clock. The Sports Centre is where you can try the climbing wall, and it's free today. If you're hungry, go to the Main Hall, because the students' union is selling snacks there. The Science Block has lab demonstrations all morning, so you can watch a chemistry experiment. Finally, the Art Building is showing an exhibition of students' paintings. Oh, and I should say that the café in the Art Building is closed today, so please don't go there for lunch."
+     }
+    ],
+    "instructions": "What can visitors do in each building? Choose the correct letter, A–G.",
+    "options": [
+     {
+      "k": "A",
+      "t": "buy food"
+     },
+     {
+      "k": "B",
+      "t": "see artwork"
+     },
+     {
+      "k": "C",
+      "t": "watch an experiment"
+     },
+     {
+      "k": "D",
+      "t": "try a physical activity"
+     },
+     {
+      "k": "E",
+      "t": "attend a talk"
+     },
+     {
+      "k": "F",
+      "t": "have lunch in a café"
+     },
+     {
+      "k": "G",
+      "t": "collect a free map"
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "name": "Medium",
+    "badge": "silver",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "Summer festivals",
+    "questions": [
+     {
+      "n": 6,
+      "explanation": "boat races \"dropped\"; \"the highlight will be the evening fireworks\"",
+      "prompt": "Riverside Festival",
+      "type": "choice",
+      "answer": "B",
+      "evidence": [
+       {
+        "p": 0,
+        "from": 33,
+        "to": 175
+       },
+       {
+        "p": 0,
+        "from": 176,
+        "to": 244
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "explanation": "\"sample produce from local farms\" (D is mentioned but not the main reason)",
+      "prompt": "Greenfield Food Fair",
+      "type": "choice",
+      "answer": "C",
+      "evidence": [
+       {
+        "p": 1,
+        "from": 43,
+        "to": 186
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "explanation": "\"young musicians from the area\" (F was in past years)",
+      "prompt": "Hillside Music Weekend",
+      "type": "choice",
+      "answer": "E",
+      "evidence": [
+       {
+        "p": 2,
+        "from": 0,
+        "to": 197
+       }
+      ]
+     },
+     {
+      "n": 9,
+      "explanation": "\"buildings that are normally closed\" (H is fully booked)",
+      "prompt": "Old Town Heritage Day",
+      "type": "choice",
+      "answer": "G",
+      "evidence": [
+       {
+        "p": 3,
+        "from": 104,
+        "to": 198
+       }
+      ]
+     },
+     {
+      "n": 10,
+      "explanation": "\"children build their own\"",
+      "prompt": "Harbour Kite Festival",
+      "type": "choice",
+      "answer": "I",
+      "evidence": [
+       {
+        "p": 4,
+        "from": 40,
+        "to": 148
+       }
+      ]
+     }
+    ],
+    "audioUrl": "/audio/sessions/L1-2.mp3",
+    "plays": 2,
+    "previewSec": 45,
+    "script": [
+     {
+      "speaker": "Presenter",
+      "text": "Now for this summer's festivals. The Riverside Festival used to be mainly about boat races, but this year the organisers have dropped those because the water level is too low. Instead, the highlight will be the evening fireworks over the river."
+     },
+     {
+      "speaker": "Presenter",
+      "text": "Over at Greenfield, the Food Fair is back. You might expect cooking demonstrations, and there will be a few, but what most people go for is the chance to sample produce from local farms."
+     },
+     {
+      "speaker": "Presenter",
+      "text": "The Hillside Music Weekend has always been known for big-name bands, but this year's budget is tighter, so the focus is on young musicians from the area, and personally I think that's a good thing."
+     },
+     {
+      "speaker": "Presenter",
+      "text": "The Old Town Heritage Day offers guided walks as usual, although I'm told they're already fully booked. What you can still do is look round historic buildings that are normally closed to the public."
+     },
+     {
+      "speaker": "Presenter",
+      "text": "And finally, the Harbour Kite Festival. No surprise, it's all about kites, but the main draw this year is a workshop where children build their own."
+     }
+    ],
+    "instructions": "What is the main attraction at each festival this year? Choose the correct letter, A–I.",
+    "options": [
+     {
+      "k": "A",
+      "t": "boat races"
+     },
+     {
+      "k": "B",
+      "t": "fireworks"
+     },
+     {
+      "k": "C",
+      "t": "tasting local food"
+     },
+     {
+      "k": "D",
+      "t": "cooking classes"
+     },
+     {
+      "k": "E",
+      "t": "performances by new local artists"
+     },
+     {
+      "k": "F",
+      "t": "famous bands"
+     },
+     {
+      "k": "G",
+      "t": "entry to buildings that are usually closed"
+     },
+     {
+      "k": "H",
+      "t": "guided walks"
+     },
+     {
+      "k": "I",
+      "t": "a making activity for children"
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "name": "Hard",
+    "badge": "gold",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "Planning a research project",
+    "questions": [
+     {
+      "n": 11,
+      "explanation": "\"keep the questionnaire but rewrite those sections\" (A is the trap: \"already agreed\")",
+      "prompt": "Questionnaires",
+      "type": "choice",
+      "answer": "B",
+      "evidence": [
+       {
+        "p": 3,
+        "from": 6,
+        "to": 62
+       }
+      ]
+     },
+     {
+      "n": 12,
+      "explanation": "\"an hour to arrange and then transcribe … only three weeks\"",
+      "prompt": "Interviews with staff",
+      "type": "choice",
+      "answer": "C",
+      "evidence": [
+       {
+        "p": 6,
+        "from": 0,
+        "to": 116
+       }
+      ]
+     },
+     {
+      "n": 13,
+      "explanation": "\"I don't think we could trust those numbers\"",
+      "prompt": "Weighing the bins",
+      "type": "choice",
+      "answer": "D",
+      "evidence": [
+       {
+        "p": 11,
+        "from": 26,
+        "to": 73
+       }
+      ]
+     },
+     {
+      "n": 14,
+      "explanation": "\"just to set the scene … for context\"",
+      "prompt": "Government report",
+      "type": "choice",
+      "answer": "E",
+      "evidence": [
+       {
+        "p": 13,
+        "from": 0,
+        "to": 104
+       },
+       {
+        "p": 14,
+        "from": 0,
+        "to": 36
+       }
+      ]
+     },
+     {
+      "n": 15,
+      "explanation": "\"check with Dr Hughes before we decide\"",
+      "prompt": "Photographs of trays",
+      "type": "choice",
+      "answer": "F",
+      "evidence": [
+       {
+        "p": 17,
+        "from": 0,
+        "to": 53
+       }
+      ]
+     }
+    ],
+    "audioUrl": "/audio/sessions/L1-3.mp3",
+    "plays": 1,
+    "previewSec": 30,
+    "script": [
+     {
+      "speaker": "Lucy",
+      "text": "So, the methods for our food waste project. Shall we start with the questionnaires?"
+     },
+     {
+      "speaker": "Ahmed",
+      "text": "I thought we'd already agreed on those."
+     },
+     {
+      "speaker": "Lucy",
+      "text": "We had, but when I looked at the draft again, half the questions were about shopping habits, which isn't really our focus."
+     },
+     {
+      "speaker": "Ahmed",
+      "text": "True. So we keep the questionnaire but rewrite those sections?"
+     },
+     {
+      "speaker": "Lucy",
+      "text": "Yes, let's do that."
+     },
+     {
+      "speaker": "Ahmed",
+      "text": "What about interviews with the canteen staff?"
+     },
+     {
+      "speaker": "Lucy",
+      "text": "I'd love to do them, but each one would take an hour to arrange and then transcribe, and we've only got three weeks."
+     },
+     {
+      "speaker": "Ahmed",
+      "text": "Mm, I'm afraid you're right. Let's leave them out."
+     },
+     {
+      "speaker": "Lucy",
+      "text": "Then there's weighing the bins every day."
+     },
+     {
+      "speaker": "Ahmed",
+      "text": "The trouble is, the cleaners empty them at different times, so the figures wouldn't really mean anything."
+     },
+     {
+      "speaker": "Lucy",
+      "text": "Unless we asked them to change their routine?"
+     },
+     {
+      "speaker": "Ahmed",
+      "text": "We can't really ask that. No, I don't think we could trust those numbers."
+     },
+     {
+      "speaker": "Lucy",
+      "text": "And the government report on household waste?"
+     },
+     {
+      "speaker": "Ahmed",
+      "text": "It isn't about canteens specifically, but it would be useful in our introduction, just to set the scene."
+     },
+     {
+      "speaker": "Lucy",
+      "text": "Fine, we'll use it for context then."
+     },
+     {
+      "speaker": "Ahmed",
+      "text": "Last one: photographing students' trays after lunch."
+     },
+     {
+      "speaker": "Lucy",
+      "text": "That might raise privacy issues. I'm not sure we're allowed to."
+     },
+     {
+      "speaker": "Ahmed",
+      "text": "Let's check with Dr Hughes before we decide anything."
+     }
+    ],
+    "instructions": "What do the students decide about each research method? Choose the correct letter, A–G.",
+    "options": [
+     {
+      "k": "A",
+      "t": "use it as originally planned"
+     },
+     {
+      "k": "B",
+      "t": "change it before using it"
+     },
+     {
+      "k": "C",
+      "t": "drop it because it takes too long"
+     },
+     {
+      "k": "D",
+      "t": "drop it because the results would be unreliable"
+     },
+     {
+      "k": "E",
+      "t": "use it only to provide background"
+     },
+     {
+      "k": "F",
+      "t": "get advice before deciding"
+     },
+     {
+      "k": "G",
+      "t": "replace it with an online survey"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "L2",
+  "skill": "listening",
+  "title": "Fill in the blanks",
+  "intro": "Listen for spelling, numbers and speakers who correct themselves. Type your answers as you listen and stay within the word limit.",
+  "levels": [
+   {
+    "level": 1,
+    "name": "Beginner",
+    "badge": "bronze",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "Booking swimming lessons",
+    "limit": "ONE WORD AND/OR A NUMBER",
+    "questions": [
+     {
+      "n": 1,
+      "explanation": "\"That's W-A-T-S-O-N.\"",
+      "prompt": "Child's surname: ______",
+      "type": "text",
+      "answer": [
+       "Watson"
+      ],
+      "evidence": [
+       {
+        "p": 3,
+        "from": 14,
+        "to": 33
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "explanation": "\"She's seven.\"",
+      "prompt": "Age: ______",
+      "type": "text",
+      "answer": [
+       "7",
+       "seven"
+      ],
+      "evidence": [
+       {
+        "p": 5,
+        "from": 0,
+        "to": 12
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "explanation": "\"She has piano on Tuesdays, so Saturday, please.\"",
+      "prompt": "Day of class: ______",
+      "type": "text",
+      "answer": [
+       "Saturday"
+      ],
+      "evidence": [
+       {
+        "p": 7,
+        "from": 0,
+        "to": 47
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "explanation": "\"That class starts at 10.30 in the small pool.\"",
+      "prompt": "Start time: ______",
+      "type": "text",
+      "answer": [
+       "10.30",
+       "10:30"
+      ],
+      "evidence": [
+       {
+        "p": 8,
+        "from": 0,
+        "to": 45
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "explanation": "\"It's £8 per lesson, or £70 if you pay for ten lessons at once.\" £8 is the price of one lesson.",
+      "prompt": "Amount paid for ten lessons: £______",
+      "type": "text",
+      "answer": [
+       "70"
+      ],
+      "evidence": [
+       {
+        "p": 10,
+        "from": 0,
+        "to": 62
+       }
+      ]
+     }
+    ],
+    "maxWords": 2,
+    "audioUrl": "/audio/sessions/L2-1.mp3",
+    "plays": 2,
+    "previewSec": 60,
+    "script": [
+     {
+      "speaker": "Receptionist",
+      "text": "Good morning, Lakeside Leisure Centre."
+     },
+     {
+      "speaker": "Caller",
+      "text": "Hi. I'd like to book swimming lessons for my daughter, please."
+     },
+     {
+      "speaker": "Receptionist",
+      "text": "Of course. What's her name?"
+     },
+     {
+      "speaker": "Caller",
+      "text": "Emily Watson. That's W-A-T-S-O-N."
+     },
+     {
+      "speaker": "Receptionist",
+      "text": "And how old is she?"
+     },
+     {
+      "speaker": "Caller",
+      "text": "She's seven."
+     },
+     {
+      "speaker": "Receptionist",
+      "text": "We have classes for her age on Tuesdays and Saturdays."
+     },
+     {
+      "speaker": "Caller",
+      "text": "She has piano on Tuesdays, so Saturday, please."
+     },
+     {
+      "speaker": "Receptionist",
+      "text": "That class starts at 10.30 in the small pool."
+     },
+     {
+      "speaker": "Caller",
+      "text": "And how much does it cost?"
+     },
+     {
+      "speaker": "Receptionist",
+      "text": "It's £8 per lesson, or £70 if you pay for ten lessons at once."
+     },
+     {
+      "speaker": "Caller",
+      "text": "I'll pay for ten, then."
+     }
+    ],
+    "instructions": "Complete the booking form below. Write ONE WORD AND/OR A NUMBER for each answer."
+   },
+   {
+    "level": 2,
+    "name": "Medium",
+    "badge": "silver",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "City museum tour",
+    "limit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+    "questions": [
+     {
+      "n": 6,
+      "explanation": "\"It was originally a railway station, built in 1880, which is why the main hall has such a high glass roof.\"",
+      "prompt": "Building first used as a ______",
+      "type": "text",
+      "answer": [
+       "railway station"
+      ],
+      "evidence": [
+       {
+        "p": 0,
+        "from": 99,
+        "to": 205
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "explanation": "\"Most of it covers the textile industry, which employed thousands of people here in the nineteenth century.\"",
+      "prompt": "Ground floor: history of the ______ industry",
+      "type": "text",
+      "answer": [
+       "textile"
+      ],
+      "evidence": [
+       {
+        "p": 1,
+        "from": 54,
+        "to": 160
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "explanation": "\"It's now about photography.\" Maps is the trap: that exhibition finished last week.",
+      "prompt": "Current temporary exhibition: ______",
+      "type": "text",
+      "answer": [
+       "photography"
+      ],
+      "evidence": [
+       {
+        "p": 2,
+        "from": 114,
+        "to": 166
+       }
+      ]
+     },
+     {
+      "n": 9,
+      "explanation": "\"The museum is open every day except Monday, from ten until five.\"",
+      "prompt": "Closed on ______",
+      "type": "text",
+      "answer": [
+       "Monday",
+       "Mondays"
+      ],
+      "evidence": [
+       {
+        "p": 3,
+        "from": 0,
+        "to": 64
+       }
+      ]
+     },
+     {
+      "n": 10,
+      "explanation": "\"If you're coming back with a group, please remember that group tickets must be booked at least 48 hours in advance.\"",
+      "prompt": "Groups must book ______ in advance",
+      "type": "text",
+      "answer": [
+       "48 hours"
+      ],
+      "evidence": [
+       {
+        "p": 3,
+        "from": 65,
+        "to": 180
+       }
+      ]
+     }
+    ],
+    "maxWords": 3,
+    "audioUrl": "/audio/sessions/L2-2.mp3",
+    "plays": 2,
+    "previewSec": 45,
+    "script": [
+     {
+      "speaker": "Guide",
+      "text": "Welcome to the City Museum. The museum opened in 1925, although the building itself is much older. It was originally a railway station, built in 1880, which is why the main hall has such a high glass roof."
+     },
+     {
+      "speaker": "Guide",
+      "text": "The ground floor is about the city's industrial past. Most of it covers the textile industry, which employed thousands of people here in the nineteenth century. The first floor is devoted to natural history."
+     },
+     {
+      "speaker": "Guide",
+      "text": "We also have a temporary exhibition on the second floor. It's about maps … oh no, sorry, that finished last week. It's now about photography, and it runs until March."
+     },
+     {
+      "speaker": "Guide",
+      "text": "The museum is open every day except Monday, from ten until five. If you're coming back with a group, please remember that group tickets must be booked at least 48 hours in advance."
+     }
+    ],
+    "instructions": "Complete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer."
+   },
+   {
+    "level": 3,
+    "name": "Hard",
+    "badge": "gold",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "Lecture on bird navigation",
+    "limit": "ONE WORD ONLY",
+    "questions": [
+     {
+      "n": 11,
+      "explanation": "\"Birds use its position as a compass, but because the sun moves across the sky during the day, they must compensate by using an internal clock.\"",
+      "prompt": "Sun: birds need an internal ______ to adjust for the sun's movement.",
+      "type": "text",
+      "answer": [
+       "clock"
+      ],
+      "evidence": [
+       {
+        "p": 1,
+        "from": 22,
+        "to": 164
+       }
+      ]
+     },
+     {
+      "n": 12,
+      "explanation": "\"What they learn is the centre of rotation of the night sky.\"",
+      "prompt": "Stars: birds learn the centre of the sky's ______.",
+      "type": "text",
+      "answer": [
+       "rotation"
+      ],
+      "evidence": [
+       {
+        "p": 2,
+        "from": 138,
+        "to": 197
+       }
+      ]
+     },
+     {
+      "n": 13,
+      "explanation": "\"It was long thought that tiny particles of iron in the beak were responsible, but this explanation has largely been abandoned.\"",
+      "prompt": "Magnetic sense, old theory: iron particles in the ______.",
+      "type": "text",
+      "answer": [
+       "beak"
+      ],
+      "evidence": [
+       {
+        "p": 3,
+        "from": 70,
+        "to": 196
+       }
+      ]
+     },
+     {
+      "n": 14,
+      "explanation": "\"Current research points instead to proteins in the eye, which may allow birds literally to see the magnetic field.\"",
+      "prompt": "Magnetic sense, current theory: proteins in the ______.",
+      "type": "text",
+      "answer": [
+       "eye",
+       "eyes"
+      ],
+      "evidence": [
+       {
+        "p": 3,
+        "from": 197,
+        "to": 311
+       }
+      ]
+     },
+     {
+      "n": 15,
+      "explanation": "\"This was dismissed at first, yet experiments with shearwaters, a type of seabird, showed that birds unable to smell could not find their way home across the open ocean, while birds with disrupted magnetic sensing were not affected.\"",
+      "prompt": "Smell: experiments on ______ showed its importance over the ocean.",
+      "type": "text",
+      "answer": [
+       "shearwaters",
+       "seabirds"
+      ],
+      "evidence": [
+       {
+        "p": 4,
+        "from": 24,
+        "to": 255
+       }
+      ]
+     }
+    ],
+    "maxWords": 1,
+    "audioUrl": "/audio/sessions/L2-3.mp3",
+    "plays": 1,
+    "previewSec": 30,
+    "script": [
+     {
+      "speaker": "Lecturer",
+      "text": "Today I want to look at how migratory birds navigate. Researchers have identified several mechanisms, and most birds probably combine them."
+     },
+     {
+      "speaker": "Lecturer",
+      "text": "The first is the sun. Birds use its position as a compass, but because the sun moves across the sky during the day, they must compensate by using an internal clock. This was shown in experiments in which birds' sense of time was shifted artificially; they then flew in the wrong direction."
+     },
+     {
+      "speaker": "Lecturer",
+      "text": "Many species migrate at night, however, and for them the stars are crucial. Interestingly, birds don't seem to memorise individual stars. What they learn is the centre of rotation of the night sky. Young birds raised under an artificial planetarium sky learned to orient themselves by whatever point that sky turned around."
+     },
+     {
+      "speaker": "Lecturer",
+      "text": "The third mechanism, magnetic sensing, has generated the most debate. It was long thought that tiny particles of iron in the beak were responsible, but this explanation has largely been abandoned. Current research points instead to proteins in the eye, which may allow birds literally to see the magnetic field."
+     },
+     {
+      "speaker": "Lecturer",
+      "text": "Finally, there's smell. This was dismissed at first, yet experiments with shearwaters, a type of seabird, showed that birds unable to smell could not find their way home across the open ocean, while birds with disrupted magnetic sensing were not affected."
+     }
+    ],
+    "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer."
+   }
+  ]
+ },
+ {
+  "id": "G1",
+  "skill": "grammar",
+  "title": "Compound and complex sentences",
+  "intro": "Move from simple sentences to the range of sentences examiners reward in Writing.",
+  "rule": "A compound sentence joins two main clauses with and, but, or, so, yet (put a comma before the linker). A complex sentence has a main clause and a dependent clause starting with although, because, when, which, who, if.",
+  "levels": [
+   {
+    "level": 1,
+    "name": "Beginner",
+    "badge": "bronze",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "Compound sentences",
+    "questions": [
+     {
+      "n": 1,
+      "explanation": "so shows a result",
+      "prompt": "The library was closed. We studied at home.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "The library was closed, so we studied at home."
+       },
+       {
+        "k": "B",
+        "t": "The library was closed, but we studied at home."
+       },
+       {
+        "k": "C",
+        "t": "The library was closed, or we studied at home."
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "explanation": "but shows an unexpected contrast",
+      "prompt": "She revised for weeks. She still found the exam difficult.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "…, so she still found …"
+       },
+       {
+        "k": "B",
+        "t": "…, but she still found …"
+       },
+       {
+        "k": "C",
+        "t": "…, and she still found …"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "explanation": "comma goes before the linker; B is a comma splice",
+      "prompt": "Which sentence is punctuated correctly?",
+      "type": "choice",
+      "answer": "C",
+      "options": [
+       {
+        "k": "A",
+        "t": "I wanted to go but, it was raining."
+       },
+       {
+        "k": "B",
+        "t": "I wanted to go, it was raining."
+       },
+       {
+        "k": "C",
+        "t": "I wanted to go, but it was raining."
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "explanation": "or gives a choice",
+      "prompt": "You can submit the form online. You can post it.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "… online, so you can post it."
+       },
+       {
+        "k": "B",
+        "t": "… online, or you can post it."
+       },
+       {
+        "k": "C",
+        "t": "… online, yet you can post it."
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "explanation": "and adds information",
+      "prompt": "The city has a good bus network. It also has a modern metro.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "… network, and it also has …"
+       },
+       {
+        "k": "B",
+        "t": "… network, but it also has …"
+       },
+       {
+        "k": "C",
+        "t": "… network, so it also has …"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "name": "Medium",
+    "badge": "silver",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "Complex sentences",
+    "questions": [
+     {
+      "n": 6,
+      "explanation": "contrast between the two ideas",
+      "prompt": "Prices rose. Demand remained high.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "Because prices rose, demand remained high."
+       },
+       {
+        "k": "B",
+        "t": "Although prices rose, demand remained high."
+       },
+       {
+        "k": "C",
+        "t": "If prices rose, demand remained high."
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "explanation": "the second clause gives the reason",
+      "prompt": "The project failed. It was poorly funded.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "The project failed although it was poorly funded."
+       },
+       {
+        "k": "B",
+        "t": "The project failed because it was poorly funded."
+       },
+       {
+        "k": "C",
+        "t": "The project failed, which was poorly funded."
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "explanation": "it has a dependent when clause",
+      "prompt": "Which is a complex sentence?",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "The data were collected and analysed."
+       },
+       {
+        "k": "B",
+        "t": "When the data had been collected, they were analysed carefully."
+       },
+       {
+        "k": "C",
+        "t": "The data were collected; the analysis followed."
+       }
+      ]
+     },
+     {
+      "n": 9,
+      "explanation": "non-defining clauses use which with commas",
+      "prompt": "The report was published in 2020. It changed government policy.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "The report, which was published in 2020, changed government policy."
+       },
+       {
+        "k": "B",
+        "t": "The report, that was published in 2020, changed government policy."
+       },
+       {
+        "k": "C",
+        "t": "The report was published in 2020, it changed government policy."
+       }
+      ]
+     },
+     {
+      "n": 10,
+      "explanation": "never use although and but together",
+      "prompt": "Find the error: \"Although the experiment was successful, but more research is needed.\"",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "remove Although or but"
+       },
+       {
+        "k": "B",
+        "t": "change was to is"
+       },
+       {
+        "k": "C",
+        "t": "remove the comma"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "name": "Hard",
+    "badge": "gold",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "Advanced combining",
+    "questions": [
+     {
+      "n": 11,
+      "explanation": "one relative clause with two verbs; B is a comma splice; C stacks clauses awkwardly",
+      "prompt": "Many students work part-time. This reduces their study time. It may lower their grades.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "Many students work part-time, which reduces their study time and may lower their grades."
+       },
+       {
+        "k": "B",
+        "t": "Many students work part-time, this reduces their study time, it may lower their grades."
+       },
+       {
+        "k": "C",
+        "t": "Many students work part-time, which reduces their study time, which may lower their grades."
+       }
+      ]
+     },
+     {
+      "n": 12,
+      "explanation": "the subject must be the people who analysed (A and C are dangling participles)",
+      "prompt": "Having analysed the results, ______",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "several conclusions were drawn."
+       },
+       {
+        "k": "B",
+        "t": "the researchers drew several conclusions."
+       },
+       {
+        "k": "C",
+        "t": "it was clear that the method worked."
+       }
+      ]
+     },
+     {
+      "n": 13,
+      "explanation": "not only at the start needs inversion",
+      "prompt": "Not only ______, but it also funds conservation.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "tourism creates jobs"
+       },
+       {
+        "k": "B",
+        "t": "does tourism create jobs"
+       },
+       {
+        "k": "C",
+        "t": "tourism does create jobs"
+       }
+      ]
+     },
+     {
+      "n": 14,
+      "explanation": "all three ideas linked correctly with cause and contrast",
+      "prompt": "Remote working has grown. It saves commuting time. Some employees feel isolated.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "While remote working has grown because it saves commuting time, some employees report feeling isolated."
+       },
+       {
+        "k": "B",
+        "t": "Remote working has grown, it saves commuting time, but some employees feel isolated."
+       },
+       {
+        "k": "C",
+        "t": "Remote working, which has grown, saves commuting time, some employees feel isolated."
+       }
+      ]
+     },
+     {
+      "n": 15,
+      "explanation": "whose shows possession",
+      "prompt": "The countries ______ economies depend on tourism were hit hardest.",
+      "type": "choice",
+      "answer": "C",
+      "options": [
+       {
+        "k": "A",
+        "t": "which"
+       },
+       {
+        "k": "B",
+        "t": "that"
+       },
+       {
+        "k": "C",
+        "t": "whose"
+       },
+       {
+        "k": "D",
+        "t": "who"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "G2",
+  "skill": "grammar",
+  "title": "Connective words",
+  "intro": "Choose linkers by meaning (adding, contrast, cause, result, condition) and use the correct grammar after them.",
+  "rule": "Because, although, whereas + a clause (subject + verb). Despite, due to, because of + a noun or -ing. However, moreover, therefore start a new sentence or follow a semicolon, with a comma after them.",
+  "levels": [
+   {
+    "level": 1,
+    "name": "Beginner",
+    "badge": "bronze",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "questions": [
+     {
+      "n": 1,
+      "explanation": "result",
+      "prompt": "I was tired, ______ I went to bed early.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "but"
+       },
+       {
+        "k": "B",
+        "t": "so"
+       },
+       {
+        "k": "C",
+        "t": "or"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "explanation": "contrast",
+      "prompt": "______ it was raining, the match continued.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "Because"
+       },
+       {
+        "k": "B",
+        "t": "Although"
+       },
+       {
+        "k": "C",
+        "t": "So"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "explanation": "contrast between two sentences",
+      "prompt": "The museum is popular. ______, it is expensive.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "However"
+       },
+       {
+        "k": "B",
+        "t": "Because"
+       },
+       {
+        "k": "C",
+        "t": "Therefore"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "explanation": "reason",
+      "prompt": "He couldn't attend ______ he was ill.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "because"
+       },
+       {
+        "k": "B",
+        "t": "so"
+       },
+       {
+        "k": "C",
+        "t": "although"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "explanation": "adding a point",
+      "prompt": "You should revise grammar. ______, you should learn new vocabulary.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "However"
+       },
+       {
+        "k": "B",
+        "t": "In addition"
+       },
+       {
+        "k": "C",
+        "t": "As a result"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "name": "Medium",
+    "badge": "silver",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "questions": [
+     {
+      "n": 6,
+      "explanation": "despite + noun phrase",
+      "prompt": "______ the high cost, many families choose private schools.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "Although"
+       },
+       {
+        "k": "B",
+        "t": "Despite"
+       },
+       {
+        "k": "C",
+        "t": "However"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "explanation": "result, after a semicolon",
+      "prompt": "Cities have grown rapidly; ______, housing prices have risen.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "consequently"
+       },
+       {
+        "k": "B",
+        "t": "whereas"
+       },
+       {
+        "k": "C",
+        "t": "despite"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "explanation": "direct comparison of two groups (useful in Task 1)",
+      "prompt": "Men spent more on transport, ______ women spent more on clothing.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "therefore"
+       },
+       {
+        "k": "B",
+        "t": "whereas"
+       },
+       {
+        "k": "C",
+        "t": "moreover"
+       }
+      ]
+     },
+     {
+      "n": 9,
+      "explanation": "adding a second benefit",
+      "prompt": "Exercise improves physical health. ______, it reduces stress.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "Moreover"
+       },
+       {
+        "k": "B",
+        "t": "Nevertheless"
+       },
+       {
+        "k": "C",
+        "t": "Otherwise"
+       }
+      ]
+     },
+     {
+      "n": 10,
+      "explanation": "owing to + noun phrase gives the cause",
+      "prompt": "______ the rise in temperature, crop yields fell.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "Because"
+       },
+       {
+        "k": "B",
+        "t": "Owing to"
+       },
+       {
+        "k": "C",
+        "t": "Although"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "name": "Hard",
+    "badge": "gold",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "questions": [
+     {
+      "n": 11,
+      "explanation": "contrast: unpopular but successful",
+      "prompt": "The policy was unpopular; ______, it achieved its aims.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "therefore"
+       },
+       {
+        "k": "B",
+        "t": "nevertheless"
+       },
+       {
+        "k": "C",
+        "t": "furthermore"
+       },
+       {
+        "k": "D",
+        "t": "similarly"
+       }
+      ]
+     },
+     {
+      "n": 12,
+      "explanation": "condition (= only if)",
+      "prompt": "Funding will continue ______ the project meets its targets.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "provided that"
+       },
+       {
+        "k": "B",
+        "t": "in case"
+       },
+       {
+        "k": "C",
+        "t": "even though"
+       },
+       {
+        "k": "D",
+        "t": "so that"
+       }
+      ]
+     },
+     {
+      "n": 13,
+      "explanation": "despite the fact that + clause; never despite of",
+      "prompt": "Which sentence is correct?",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "Despite of the fact that it was expensive, it sold well."
+       },
+       {
+        "k": "B",
+        "t": "Despite the fact that it was expensive, it sold well."
+       },
+       {
+        "k": "C",
+        "t": "Although of the high price, it sold well."
+       }
+      ]
+     },
+     {
+      "n": 14,
+      "explanation": "opposite trends",
+      "prompt": "Online sales rose sharply. ______, sales in physical stores declined.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "In contrast"
+       },
+       {
+        "k": "B",
+        "t": "Likewise"
+       },
+       {
+        "k": "C",
+        "t": "Hence"
+       },
+       {
+        "k": "D",
+        "t": "In addition"
+       }
+      ]
+     },
+     {
+      "n": 15,
+      "explanation": "while = although, at the start of a concession; whereas compares two facts",
+      "prompt": "______ it may seem logical, this assumption is not supported by evidence.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "Despite"
+       },
+       {
+        "k": "B",
+        "t": "While"
+       },
+       {
+        "k": "C",
+        "t": "Unless"
+       },
+       {
+        "k": "D",
+        "t": "Whereas"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "G3",
+  "skill": "grammar",
+  "title": "Academic writing style",
+  "intro": "Replace spoken English with the formal, impersonal style expected in Writing Task 1 and Task 2. Choose the most academic version each time.",
+  "rule": "No contractions (it's), no informal words (kids, lots of, stuff), few phrasal verbs, no you, careful hedging (may, tend to, it could be argued), and nouns in place of some verbs (grow → growth).",
+  "levels": [
+   {
+    "level": 1,
+    "name": "Beginner",
+    "badge": "bronze",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "Formal words and no contractions",
+    "questions": [
+     {
+      "n": 1,
+      "explanation": "\"A large number of people\" and \"overcrowded\" are formal; \"lots of\" and \"loads of\" are spoken English.",
+      "prompt": "Lots of people think cities are too crowded.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "Lots of people believe cities are too crowded."
+       },
+       {
+        "k": "B",
+        "t": "A large number of people believe that cities are overcrowded."
+       },
+       {
+        "k": "C",
+        "t": "Loads of people reckon cities are crowded."
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "explanation": "No contractions, and \"did not succeed\" is more formal than \"didn't work\".",
+      "prompt": "It's clear that the plan didn't work.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "It is clear that the plan did not succeed."
+       },
+       {
+        "k": "B",
+        "t": "It's clear the plan failed."
+       },
+       {
+        "k": "C",
+        "t": "Clearly the plan didn't work out."
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "explanation": "\"Increased significantly\" is formal; \"went up\", \"loads\" and \"got\" are informal.",
+      "prompt": "The price went up a lot.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "The price went up loads."
+       },
+       {
+        "k": "B",
+        "t": "The price increased significantly."
+       },
+       {
+        "k": "C",
+        "t": "The price got much higher."
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "explanation": "\"Children\" and \"excessive\" are formal; \"kids\", \"way too much\" and \"loads of\" are not.",
+      "prompt": "Kids spend too much time online.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "Children spend excessive time online."
+       },
+       {
+        "k": "B",
+        "t": "Kids are online way too much."
+       },
+       {
+        "k": "C",
+        "t": "Youngsters spend loads of time online."
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "explanation": "\"It is evident that\" is impersonal. Academic writing avoids \"you\".",
+      "prompt": "You can see that sales fell.",
+      "type": "choice",
+      "answer": "C",
+      "options": [
+       {
+        "k": "A",
+        "t": "You can see sales fell."
+       },
+       {
+        "k": "B",
+        "t": "As you can see, sales fell."
+       },
+       {
+        "k": "C",
+        "t": "It is evident that sales fell."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "name": "Medium",
+    "badge": "silver",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "Impersonal style, passives and nouns",
+    "questions": [
+     {
+      "n": 6,
+      "explanation": "impersonal and hedged",
+      "prompt": "I think tourism is bad for the environment.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "I strongly think tourism is very bad."
+       },
+       {
+        "k": "B",
+        "t": "Tourism may have a detrimental impact on the environment."
+       },
+       {
+        "k": "C",
+        "t": "Tourism is bad for the environment, in my opinion."
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "explanation": "nominalisation: grew quickly → rapid growth",
+      "prompt": "Because the population grew quickly, …",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "Because the population grew fast, …"
+       },
+       {
+        "k": "B",
+        "t": "Due to the rapid growth of the population, …"
+       },
+       {
+        "k": "C",
+        "t": "Since there were way more people, …"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "explanation": "passive focuses on the action",
+      "prompt": "Scientists did the experiment in 2019.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "The experiment was conducted in 2019."
+       },
+       {
+        "k": "B",
+        "t": "Scientists did the experiment in 2019."
+       },
+       {
+        "k": "C",
+        "t": "They did the experiment in 2019."
+       }
+      ]
+     },
+     {
+      "n": 9,
+      "explanation": "single formal verb, not a phrasal verb",
+      "prompt": "Researchers want to find out why this happens.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "… want to find out why …"
+       },
+       {
+        "k": "B",
+        "t": "… aim to determine why …"
+       },
+       {
+        "k": "C",
+        "t": "… are looking into why …"
+       }
+      ]
+     },
+     {
+      "n": 10,
+      "explanation": "avoid absolute claims",
+      "prompt": "Smartphones always harm teenagers.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "Smartphones always harm teenagers."
+       },
+       {
+        "k": "B",
+        "t": "Smartphones can have harmful effects on teenagers."
+       },
+       {
+        "k": "C",
+        "t": "Smartphones are totally harmful to teens."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "name": "Hard",
+    "badge": "gold",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "Hedging, cohesion and tone",
+    "questions": [
+     {
+      "n": 11,
+      "explanation": "balanced, cautious claim",
+      "prompt": "Choose the best hedged claim.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "It is a fact that remote work increases productivity."
+       },
+       {
+        "k": "B",
+        "t": "It could be argued that remote work tends to increase productivity."
+       },
+       {
+        "k": "C",
+        "t": "Remote work obviously increases productivity."
+       }
+      ]
+     },
+     {
+      "n": 12,
+      "explanation": "nominalised cause and effect",
+      "prompt": "Governments invested more in renewable energy, so carbon emissions fell.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "Governments put more money into green energy, so emissions went down."
+       },
+       {
+        "k": "B",
+        "t": "Increased government investment in renewable energy led to a reduction in carbon emissions."
+       },
+       {
+        "k": "C",
+        "t": "Because governments invested more, emissions fell a lot."
+       }
+      ]
+     },
+     {
+      "n": 13,
+      "explanation": "no rhetorical questions in Task 2",
+      "prompt": "Why do people move to cities? Because there are more jobs.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "Why do people move to cities? Jobs."
+       },
+       {
+        "k": "B",
+        "t": "People move to cities mainly for employment opportunities."
+       },
+       {
+        "k": "C",
+        "t": "People move to cities because there are loads of jobs."
+       }
+      ]
+     },
+     {
+      "n": 14,
+      "explanation": "plus as a sentence linker is spoken English",
+      "prompt": "Which linker is too informal for an essay?",
+      "type": "choice",
+      "answer": "C",
+      "options": [
+       {
+        "k": "A",
+        "t": "Furthermore"
+       },
+       {
+        "k": "B",
+        "t": "Consequently"
+       },
+       {
+        "k": "C",
+        "t": "Plus"
+       },
+       {
+        "k": "D",
+        "t": "Nevertheless"
+       }
+      ]
+     },
+     {
+      "n": 15,
+      "explanation": "formal, balanced, gives a clear position",
+      "prompt": "Choose the best concluding sentence.",
+      "type": "choice",
+      "answer": "C",
+      "options": [
+       {
+        "k": "A",
+        "t": "So that's why I believe technology is good."
+       },
+       {
+        "k": "B",
+        "t": "To sum up everything I said, technology is good and bad."
+       },
+       {
+        "k": "C",
+        "t": "In conclusion, although technology presents certain risks, its benefits clearly outweigh its drawbacks."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "G4",
+  "skill": "grammar",
+  "title": "If clauses and could / would",
+  "intro": "Use conditionals accurately to suggest solutions and predict results in Task 2 (\"If governments invested more …, crime could fall\").",
+  "rule": "Zero: If + present, present (facts). First: If + present, will / can (real future). Second: If + past, would / could / might (unreal or less likely). Third: If + had + past participle, would have + past participle (the past). Never use would in the if part.",
+  "levels": [
+   {
+    "level": 1,
+    "name": "Beginner",
+    "badge": "bronze",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "Zero and first conditional",
+    "questions": [
+     {
+      "n": 1,
+      "explanation": "Zero conditional for facts: if + present, present.",
+      "prompt": "If you heat ice, it ______.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "melts"
+       },
+       {
+        "k": "B",
+        "t": "will melted"
+       },
+       {
+        "k": "C",
+        "t": "melting"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "explanation": "First conditional for a real future: if + present, will + verb.",
+      "prompt": "If it rains tomorrow, we ______ indoors.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "stay"
+       },
+       {
+        "k": "B",
+        "t": "will stay"
+       },
+       {
+        "k": "C",
+        "t": "would stayed"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "explanation": "Use the present simple after \"if\", not \"will\".",
+      "prompt": "If you ______ hard, you will pass.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "will study"
+       },
+       {
+        "k": "B",
+        "t": "study"
+       },
+       {
+        "k": "C",
+        "t": "studied"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "explanation": "\"Unless\" means \"if not\", so the verb after it is positive and in the present.",
+      "prompt": "Unless you ______, you will be late.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "hurry"
+       },
+       {
+        "k": "B",
+        "t": "don't hurry"
+       },
+       {
+        "k": "C",
+        "t": "will hurry"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "explanation": "Zero conditional for a scientific fact: if + present, present.",
+      "prompt": "If water reaches 100°C, it ______.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "boils"
+       },
+       {
+        "k": "B",
+        "t": "would boil"
+       },
+       {
+        "k": "C",
+        "t": "boiled"
+       }
+      ]
+     }
+    ],
+    "note": "Q4: unless already means if not, so it is never followed by a negative."
+   },
+   {
+    "level": 2,
+    "name": "Medium",
+    "badge": "silver",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "Second conditional with would and could",
+    "questions": [
+     {
+      "n": 6,
+      "explanation": "second conditional: past simple",
+      "prompt": "If I ______ more time, I would learn Japanese.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "have"
+       },
+       {
+        "k": "B",
+        "t": "had"
+       },
+       {
+        "k": "C",
+        "t": "would have"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "explanation": "unreal present result",
+      "prompt": "If governments invested in public transport, traffic ______ fall.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "will"
+       },
+       {
+        "k": "B",
+        "t": "would"
+       },
+       {
+        "k": "C",
+        "t": "is"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "explanation": "advice",
+      "prompt": "If I were you, I ______ apply early.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "will"
+       },
+       {
+        "k": "B",
+        "t": "would"
+       },
+       {
+        "k": "C",
+        "t": "am"
+       }
+      ]
+     },
+     {
+      "n": 9,
+      "explanation": "no would after if",
+      "prompt": "Which sentence is correct?",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "If I would have money, I would travel."
+       },
+       {
+        "k": "B",
+        "t": "If I had money, I would travel."
+       },
+       {
+        "k": "C",
+        "t": "If I had money, I will travel."
+       }
+      ]
+     },
+     {
+      "n": 10,
+      "explanation": "could = it would be possible",
+      "prompt": "If the city built more cycle lanes, more people ______ cycle to work.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "could"
+       },
+       {
+        "k": "B",
+        "t": "can"
+       },
+       {
+        "k": "C",
+        "t": "will"
+       },
+       {
+        "k": "D",
+        "t": "are"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "name": "Hard",
+    "badge": "gold",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "Third, mixed and formal conditionals",
+    "questions": [
+     {
+      "n": 11,
+      "explanation": "third conditional",
+      "prompt": "If she ______ harder, she would have passed.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "studied"
+       },
+       {
+        "k": "B",
+        "t": "had studied"
+       },
+       {
+        "k": "C",
+        "t": "would study"
+       }
+      ]
+     },
+     {
+      "n": 12,
+      "explanation": "mixed: past condition, present result",
+      "prompt": "If I had accepted that job, I ______ in London now.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "would have lived"
+       },
+       {
+        "k": "B",
+        "t": "would be living"
+       },
+       {
+        "k": "C",
+        "t": "will live"
+       }
+      ]
+     },
+     {
+      "n": 13,
+      "explanation": "formal inversion of if the government had acted",
+      "prompt": "______ the government acted sooner, the crisis could have been avoided.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "If"
+       },
+       {
+        "k": "B",
+        "t": "Had"
+       },
+       {
+        "k": "C",
+        "t": "Should"
+       },
+       {
+        "k": "D",
+        "t": "Were"
+       }
+      ]
+     },
+     {
+      "n": 14,
+      "explanation": "formal should = if (by chance)",
+      "prompt": "______ more funding become available, the project will expand.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "Should"
+       },
+       {
+        "k": "B",
+        "t": "Had"
+       },
+       {
+        "k": "C",
+        "t": "Were"
+       },
+       {
+        "k": "D",
+        "t": "If"
+       }
+      ]
+     },
+     {
+      "n": 15,
+      "explanation": "second conditional passive",
+      "prompt": "If young people ______ taught financial skills at school, they could avoid debt later.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "are"
+       },
+       {
+        "k": "B",
+        "t": "were"
+       },
+       {
+        "k": "C",
+        "t": "would be"
+       },
+       {
+        "k": "D",
+        "t": "had"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "G5",
+  "skill": "grammar",
+  "title": "Prepositions",
+  "intro": "Fix the preposition errors that appear most in Task 1 reports and Task 2 essays: time, numbers and trends, and fixed collocations.",
+  "rule": "At + a time or a single value (peaked at 40%), on + a day, in + a month or year. Rise by = the amount of change; rise to = the final figure; from … to = start and end.",
+  "levels": [
+   {
+    "level": 1,
+    "name": "Beginner",
+    "badge": "bronze",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "Time and common adjectives",
+    "questions": [
+     {
+      "n": 1,
+      "explanation": "on + a day",
+      "prompt": "The meeting is ______ Monday.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "in"
+       },
+       {
+        "k": "B",
+        "t": "on"
+       },
+       {
+        "k": "C",
+        "t": "at"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "explanation": "in + a year",
+      "prompt": "She was born ______ 2005.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "in"
+       },
+       {
+        "k": "B",
+        "t": "on"
+       },
+       {
+        "k": "C",
+        "t": "at"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "explanation": "at + a clock time",
+      "prompt": "The class starts ______ 9 am.",
+      "type": "choice",
+      "answer": "C",
+      "options": [
+       {
+        "k": "A",
+        "t": "in"
+       },
+       {
+        "k": "B",
+        "t": "on"
+       },
+       {
+        "k": "C",
+        "t": "at"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "explanation": "interested in",
+      "prompt": "He is interested ______ science.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "on"
+       },
+       {
+        "k": "B",
+        "t": "in"
+       },
+       {
+        "k": "C",
+        "t": "about"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "explanation": "good at",
+      "prompt": "She is good ______ mathematics.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "in"
+       },
+       {
+        "k": "B",
+        "t": "at"
+       },
+       {
+        "k": "C",
+        "t": "on"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "name": "Medium",
+    "badge": "silver",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "Trends and academic collocations",
+    "questions": [
+     {
+      "n": 6,
+      "explanation": "increase in + the thing that rose",
+      "prompt": "There was a sharp increase ______ the number of students.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "of"
+       },
+       {
+        "k": "B",
+        "t": "in"
+       },
+       {
+        "k": "C",
+        "t": "on"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "explanation": "by = amount of change",
+      "prompt": "The price rose ______ 20%, from $10 to $12.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "to"
+       },
+       {
+        "k": "B",
+        "t": "by"
+       },
+       {
+        "k": "C",
+        "t": "at"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "explanation": "start and end figures",
+      "prompt": "Unemployment fell ______ 8% ______ 5%.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "from / to"
+       },
+       {
+        "k": "B",
+        "t": "by / to"
+       },
+       {
+        "k": "C",
+        "t": "at / in"
+       }
+      ]
+     },
+     {
+      "n": 9,
+      "explanation": "effect on",
+      "prompt": "Smoking has a negative effect ______ health.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "to"
+       },
+       {
+        "k": "B",
+        "t": "on"
+       },
+       {
+        "k": "C",
+        "t": "for"
+       }
+      ]
+     },
+     {
+      "n": 10,
+      "explanation": "reason for",
+      "prompt": "This is the main reason ______ the decline.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "of"
+       },
+       {
+        "k": "B",
+        "t": "for"
+       },
+       {
+        "k": "C",
+        "t": "to"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 3,
+    "name": "Hard",
+    "badge": "gold",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "Mixed collocations for reports and essays",
+    "questions": [
+     {
+      "n": 11,
+      "explanation": "in + year, at + the peak value",
+      "prompt": "Sales peaked ______ 2015 ______ 4 million units.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "in / at"
+       },
+       {
+        "k": "B",
+        "t": "at / in"
+       },
+       {
+        "k": "C",
+        "t": "on / by"
+       },
+       {
+        "k": "D",
+        "t": "in / by"
+       }
+      ]
+     },
+     {
+      "n": 12,
+      "explanation": "consistent with",
+      "prompt": "These results are consistent ______ previous studies.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "to"
+       },
+       {
+        "k": "B",
+        "t": "with"
+       },
+       {
+        "k": "C",
+        "t": "on"
+       },
+       {
+        "k": "D",
+        "t": "for"
+       }
+      ]
+     },
+     {
+      "n": 13,
+      "explanation": "in contrast to",
+      "prompt": "______ contrast ______ cities, rural areas saw little growth.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "On / with"
+       },
+       {
+        "k": "B",
+        "t": "In / to"
+       },
+       {
+        "k": "C",
+        "t": "By / of"
+       },
+       {
+        "k": "D",
+        "t": "In / from"
+       }
+      ]
+     },
+     {
+      "n": 14,
+      "explanation": "access to",
+      "prompt": "Access ______ clean water remains a problem in many regions.",
+      "type": "choice",
+      "answer": "C",
+      "options": [
+       {
+        "k": "A",
+        "t": "for"
+       },
+       {
+        "k": "B",
+        "t": "of"
+       },
+       {
+        "k": "C",
+        "t": "to"
+       },
+       {
+        "k": "D",
+        "t": "at"
+       }
+      ]
+     },
+     {
+      "n": 15,
+      "explanation": "account for = make up a share",
+      "prompt": "Students from Asia accounted ______ 40% of all enrolments.",
+      "type": "choice",
+      "answer": "C",
+      "options": [
+       {
+        "k": "A",
+        "t": "to"
+       },
+       {
+        "k": "B",
+        "t": "with"
+       },
+       {
+        "k": "C",
+        "t": "for"
+       },
+       {
+        "k": "D",
+        "t": "of"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "G6",
+  "skill": "grammar",
+  "title": "Academic synonyms",
+  "intro": "Build a bank of formal words for your writing. Check that a synonym fits the sentence, not just the dictionary meaning. Replace the words in bold.",
+  "levels": [
+   {
+    "level": 1,
+    "name": "Beginner",
+    "badge": "bronze",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "One-word upgrades",
+    "questions": [
+     {
+      "n": 1,
+      "explanation": "You obtain information. You achieve a goal and earn money.",
+      "prompt": "Students can **get** information online.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "obtain"
+       },
+       {
+        "k": "B",
+        "t": "achieve"
+       },
+       {
+        "k": "C",
+        "t": "earn"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "explanation": "A graph illustrates data. It does not prove it.",
+      "prompt": "The graph **shows** the number of visitors.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "illustrates"
+       },
+       {
+        "k": "B",
+        "t": "displays itself"
+       },
+       {
+        "k": "C",
+        "t": "proves"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "explanation": "A substantial rise is a natural phrase. \"Wide\" and \"tall\" do not describe a rise.",
+      "prompt": "There was a **big** rise in prices.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "wide"
+       },
+       {
+        "k": "B",
+        "t": "substantial"
+       },
+       {
+        "k": "C",
+        "t": "tall"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "explanation": "\"Assist\" fits before \"with\": assist students with. \"Support with students\" is the wrong order, and \"serve\" changes the meaning.",
+      "prompt": "Teachers **help** students with their projects.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "assist"
+       },
+       {
+        "k": "B",
+        "t": "serve"
+       },
+       {
+        "k": "C",
+        "t": "support with"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "explanation": "A significant issue is a natural academic phrase.",
+      "prompt": "Education is an **important** issue.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "heavy"
+       },
+       {
+        "k": "B",
+        "t": "significant"
+       },
+       {
+        "k": "C",
+        "t": "serious-minded"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "name": "Medium",
+    "badge": "silver",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "Phrasal verbs and everyday phrases",
+    "questions": [
+     {
+      "n": 6,
+      "explanation": "\"Increased\" needs no object. \"Raised\" needs one, and \"ascended\" means climbed.",
+      "prompt": "The number of cars **went up** after 2010.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "ascended"
+       },
+       {
+        "k": "B",
+        "t": "increased"
+       },
+       {
+        "k": "C",
+        "t": "raised"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "explanation": "\"Declined\" needs no object. \"Lowered\" needs one, and \"sank down\" is not used for sales.",
+      "prompt": "Sales **went down** in the final year.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "declined"
+       },
+       {
+        "k": "B",
+        "t": "lowered"
+       },
+       {
+        "k": "C",
+        "t": "sank down"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "explanation": "\"People\" is countable, so use \"number\". \"Amount\" and \"a great deal of\" go with uncountable nouns.",
+      "prompt": "**A lot of** people use public transport.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "A considerable number of"
+       },
+       {
+        "k": "B",
+        "t": "A considerable amount of"
+       },
+       {
+        "k": "C",
+        "t": "A great deal of"
+       }
+      ]
+     },
+     {
+      "n": 9,
+      "explanation": "\"Purchase\" is the formal word for buy.",
+      "prompt": "Most customers **buy** products online.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "acquire"
+       },
+       {
+        "k": "B",
+        "t": "purchase"
+       },
+       {
+        "k": "C",
+        "t": "gain"
+       }
+      ]
+     },
+     {
+      "n": 10,
+      "explanation": "\"Consider\" takes an object directly. \"Reflect\" needs \"on\", and \"ponder over\" is not academic style.",
+      "prompt": "Governments should **think about** the cost.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "consider"
+       },
+       {
+        "k": "B",
+        "t": "reflect"
+       },
+       {
+        "k": "C",
+        "t": "ponder over"
+       }
+      ]
+     }
+    ],
+    "note": "Q6 and Q8: raise needs an object (the government raised taxes), and amount / a great deal of are for uncountable nouns, so they do not fit people."
+   },
+   {
+    "level": 3,
+    "name": "Hard",
+    "badge": "gold",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "Collocation and context",
+    "questions": [
+     {
+      "n": 11,
+      "explanation": "a marked difference is a strong collocation",
+      "prompt": "The data show a **big** difference between the two groups.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "marked"
+       },
+       {
+        "k": "B",
+        "t": "heavy"
+       },
+       {
+        "k": "C",
+        "t": "massive-scale"
+       },
+       {
+        "k": "D",
+        "t": "grand"
+       }
+      ]
+     },
+     {
+      "n": 12,
+      "explanation": "quality deteriorates; it does not decrease",
+      "prompt": "Air quality in the city is **getting worse**.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "deteriorating"
+       },
+       {
+        "k": "B",
+        "t": "decreasing"
+       },
+       {
+        "k": "C",
+        "t": "falling down"
+       },
+       {
+        "k": "D",
+        "t": "lessening"
+       }
+      ]
+     },
+     {
+      "n": 13,
+      "explanation": "tackle a problem",
+      "prompt": "Governments must **deal with** youth unemployment.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "handle with"
+       },
+       {
+        "k": "B",
+        "t": "tackle"
+       },
+       {
+        "k": "C",
+        "t": "cope"
+       },
+       {
+        "k": "D",
+        "t": "treat with"
+       }
+      ]
+     },
+     {
+      "n": 14,
+      "explanation": "give rise to = cause; arise has no object",
+      "prompt": "Urban growth **causes** many social problems.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "gives rise to"
+       },
+       {
+        "k": "B",
+        "t": "rises"
+       },
+       {
+        "k": "C",
+        "t": "arises"
+       },
+       {
+        "k": "D",
+        "t": "brings up"
+       }
+      ]
+     },
+     {
+      "n": 15,
+      "explanation": "stringent regulations",
+      "prompt": "The new rules on waste are very **strict**.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "stringent"
+       },
+       {
+        "k": "B",
+        "t": "tight-fisted"
+       },
+       {
+        "k": "C",
+        "t": "rigid-minded"
+       },
+       {
+        "k": "D",
+        "t": "severe-looking"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "wordBank": [
+   [
+    "show",
+    "illustrate, indicate, demonstrate, reveal"
+   ],
+   [
+    "big",
+    "substantial, considerable, significant, marked"
+   ],
+   [
+    "small",
+    "slight, marginal, modest, minor"
+   ],
+   [
+    "go up",
+    "increase, rise, grow, climb"
+   ],
+   [
+    "go down",
+    "decrease, decline, fall, drop"
+   ],
+   [
+    "get",
+    "obtain, acquire, gain"
+   ],
+   [
+    "help",
+    "assist, support, facilitate"
+   ],
+   [
+    "problem",
+    "issue, challenge, concern"
+   ],
+   [
+    "cause",
+    "lead to, result in, give rise to"
+   ],
+   [
+    "because of",
+    "due to, owing to, as a result of"
+   ],
+   [
+    "think about",
+    "consider, take into account"
+   ],
+   [
+    "deal with",
+    "address, tackle, handle"
+   ]
+  ]
+ },
+ {
+  "id": "G7",
+  "skill": "grammar",
+  "title": "Comparison language for report writing",
+  "intro": "Compare data accurately in Writing Task 1. Choose the words that match the numbers.",
+  "rule": "Short adjectives add -er / -est (higher, the highest); long ones use more / the most. Use fewer with countable nouns and less with uncountable nouns. Use that of / those of to avoid repeating a noun. Show the size of a difference with slightly, considerably, significantly, twice as … as.",
+  "levels": [
+   {
+    "level": 1,
+    "name": "Beginner",
+    "badge": "bronze",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "Comparatives and superlatives",
+    "questions": [
+     {
+      "n": 1,
+      "explanation": "Long adjectives use \"more\", and \"than\" needs the comparative.",
+      "prompt": "Train travel is ______ than bus travel.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "expensiver"
+       },
+       {
+        "k": "B",
+        "t": "more expensive"
+       },
+       {
+        "k": "C",
+        "t": "most expensive"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "explanation": "\"The\" + superlative. Short adjectives add -est: largest.",
+      "prompt": "Tokyo is the ______ city shown in the chart.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "larger"
+       },
+       {
+        "k": "B",
+        "t": "largest"
+       },
+       {
+        "k": "C",
+        "t": "most large"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "explanation": "as + adjective + as shows that two things are equal.",
+      "prompt": "Sales in 2020 were ______ high ______ in 2019.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "as / as"
+       },
+       {
+        "k": "B",
+        "t": "so / than"
+       },
+       {
+        "k": "C",
+        "t": "more / as"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "explanation": "\"Money\" is uncountable, so use \"less\". \"Than\" needs the comparative.",
+      "prompt": "Women spent ______ money than men on fuel.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "fewer"
+       },
+       {
+        "k": "B",
+        "t": "less"
+       },
+       {
+        "k": "C",
+        "t": "least"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "explanation": "A number is \"low\" or \"high\", so use \"the lowest number\".",
+      "prompt": "Spain received the ______ number of tourists of the five countries.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "lowest"
+       },
+       {
+        "k": "B",
+        "t": "least"
+       },
+       {
+        "k": "C",
+        "t": "fewer"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "level": 2,
+    "name": "Medium",
+    "badge": "silver",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "Comparing with data",
+    "questions": [
+     {
+      "n": 6,
+      "explanation": "sets up a comparison",
+      "prompt": "______ Japan, Korea spent a larger share on education.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "Compared with"
+       },
+       {
+        "k": "B",
+        "t": "Despite"
+       },
+       {
+        "k": "C",
+        "t": "As opposed"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "explanation": "two different trends",
+      "prompt": "Coffee consumption rose sharply, ______ tea consumption remained stable.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "whereas"
+       },
+       {
+        "k": "B",
+        "t": "therefore"
+       },
+       {
+        "k": "C",
+        "t": "moreover"
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "explanation": "52% and 50% are close",
+      "prompt": "The figure for France was ______ higher than that for Italy.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "significantly"
+       },
+       {
+        "k": "B",
+        "t": "slightly"
+       },
+       {
+        "k": "C",
+        "t": "twice"
+       }
+      ]
+     },
+     {
+      "n": 9,
+      "explanation": "that replaces the proportion",
+      "prompt": "The proportion of graduates in France was higher than ______ in Italy.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "it"
+       },
+       {
+        "k": "B",
+        "t": "that"
+       },
+       {
+        "k": "C",
+        "t": "those"
+       }
+      ]
+     },
+     {
+      "n": 10,
+      "explanation": "40% and 41%",
+      "prompt": "The proportion of graduates in Canada was ______ in the UK.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "similar to that"
+       },
+       {
+        "k": "B",
+        "t": "the same like"
+       },
+       {
+        "k": "C",
+        "t": "as similar as"
+       }
+      ]
+     }
+    ],
+    "data": "household spending on education – Japan 8%, Korea 11%. Coffee consumption – rose from 2 to 5 cups a week. Tea consumption – stayed at 3 cups. University graduates – France 52%, Italy 50%, Canada 40%, UK 41%."
+   },
+   {
+    "level": 3,
+    "name": "Hard",
+    "badge": "gold",
+    "passMark": 4,
+    "timeLimitSec": null,
+    "title": "Precise comparison",
+    "questions": [
+     {
+      "n": 11,
+      "explanation": "$90 bn is 3 × $30 bn",
+      "prompt": "Germany spent ______ Spain on research.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "three times as much as"
+       },
+       {
+        "k": "B",
+        "t": "three times more as"
+       },
+       {
+        "k": "C",
+        "t": "triple than"
+       }
+      ]
+     },
+     {
+      "n": 12,
+      "explanation": "by far + superlative",
+      "prompt": "The car was by far the ______ form of transport.",
+      "type": "choice",
+      "answer": "B",
+      "options": [
+       {
+        "k": "A",
+        "t": "more popular"
+       },
+       {
+        "k": "B",
+        "t": "most popular"
+       },
+       {
+        "k": "C",
+        "t": "popularest"
+       }
+      ]
+     },
+     {
+      "n": 13,
+      "explanation": "$410 m is about 2 × $210 m",
+      "prompt": "Spending on health was ______ that on defence.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "nearly double"
+       },
+       {
+        "k": "B",
+        "t": "slightly above"
+       },
+       {
+        "k": "C",
+        "t": "equal to"
+       }
+      ]
+     },
+     {
+      "n": 14,
+      "explanation": "an overview states main features without detailed numbers",
+      "prompt": "Choose the best overview sentence.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "Overall, the car was the most common way to commute, while walking was the least common."
+       },
+       {
+        "k": "B",
+        "t": "Overall, the car is 62% and walking is 8%."
+       },
+       {
+        "k": "C",
+        "t": "Overall, people like cars more than walking."
+       }
+      ]
+     },
+     {
+      "n": 15,
+      "explanation": "the + comparative, the + comparative",
+      "prompt": "______ people earned, the more they spent on leisure.",
+      "type": "choice",
+      "answer": "A",
+      "options": [
+       {
+        "k": "A",
+        "t": "The more"
+       },
+       {
+        "k": "B",
+        "t": "More"
+       },
+       {
+        "k": "C",
+        "t": "As more"
+       },
+       {
+        "k": "D",
+        "t": "The most"
+       }
+      ]
+     }
+    ],
+    "data": "research spending – Germany $90 bn, Spain $30 bn. Commuting – car 62%, bus 18%, bicycle 12%, walking 8%. Government spending – health $410 m, defence $210 m. Income and leisure spending – rose together across all income groups."
+   }
+  ]
+ }
+]

@@ -12,6 +12,7 @@ import './dashboard.css';
 import { Pic, Wordmark } from '@/components/ui';
 import { CountUp, WordsReveal } from '@/components/motion';
 import { PLAN_PRICES, planLabel, planOf } from '@/lib/plans';
+import { SESSION_SKILL_NAMES } from '@/lib/sessions/shared';
 
 type Profile = Record<string, any>; // eslint-disable-line @typescript-eslint/no-explicit-any
 interface MockResult { title: string; overall: number; listening: { band: number }; reading: { band: number }; writing: { band: number } }
@@ -74,6 +75,7 @@ function Dashboard() {
           <Link href="/dashboard" aria-current="page">Dashboard</Link>
           <p>Practice</p>
           {skills.map((s, i) => <Link key={s.id} href={s.href} style={{ '--i': i + 2 } as React.CSSProperties}><span className="nl"><Pic name={s.id} className={s.id === 'speaking' && plan === 'free' ? 'ic faded' : 'ic'} />{s.name}</span></Link>)}
+          <Link href="/sessions"><span className="nl"><Pic name="results" />Levelled practice</span></Link>
           <p>Tests</p>
           <Link href="/mocks"><span className="nl"><Pic name="mocks" />Mock tests</span><small>${PLAN_PRICES.mock}</small></Link>
           <p>Account</p>
@@ -133,6 +135,15 @@ function Dashboard() {
                   </Link>
                 );
               })}
+            </div>
+          </section>
+
+          <section className="section" aria-labelledby="levels-h">
+            <div className="section-head"><h2 id="levels-h">Levelled practice</h2><Link href="/sessions">See your badges →</Link></div>
+            <div className="catalog-grid levels">
+              {([['reading', '6 sessions'], ['listening', '2 sessions'], ['grammar', '7 sessions']] as const).map(([k, n]) => (
+                <Link key={k} className="catalog-card" href={`/sessions#${k}`}><b>{SESSION_SKILL_NAMES[k]}</b><span className="muted">{n} · Beginner to Hard →</span></Link>
+              ))}
             </div>
           </section>
 

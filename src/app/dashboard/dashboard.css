@@ -39,3 +39,4 @@
   .hero-copy { padding: 18px 20px 22px; border-left: 0; border-top: 3px solid var(--accent); }
 }
 @media (prefers-reduced-motion: reduce) { .rail-card { animation: none; } .rail-card img, .hero-art { transition: none; } }
+.catalog-grid.levels { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
