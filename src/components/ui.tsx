@@ -40,8 +40,8 @@ export function AuthFooter() {
   return (
     <footer className="no-app">
       <span>© {new Date().getFullYear()} Smart Labs</span>
-      <a href="https://www.smartlabs.lk/policies#privacy" target="_blank" rel="noreferrer">Privacy</a>
-      <a href="https://www.smartlabs.lk/policies#terms" target="_blank" rel="noreferrer">Terms</a>
+      <a href="/policies#privacy" target="_blank" rel="noreferrer">Privacy</a>
+      <a href="/policies#terms" target="_blank" rel="noreferrer">Terms</a>
       <a href="https://www.smartlabs.lk/contact" target="_blank" rel="noreferrer">Help</a>
     </footer>
   );

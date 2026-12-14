@@ -3,32 +3,10 @@
 import { useEffect, useRef, useState } from 'react';
 import { usePathname } from 'next/navigation';
 import { Cookie, X } from 'lucide-react';
+import { ON_DEVICE, POLICY, SERVICES } from '@/lib/policy';
 
-const MAIN = 'https://www.smartlabs.lk/policies';
-export const POLICY = { privacy: `${MAIN}#privacy`, cookies: `${MAIN}#cookies`, terms: `${MAIN}#terms`, refunds: `${MAIN}#refunds` };
 const CONSENT_KEY = 'studio-cookie-consent';
 const OPEN_EVENT = 'studio-cookie-details';
-
-/** Everything this site keeps on the device. Keep in step with the code when adding storage. */
-const ON_DEVICE: [string, string, string][] = [
-  ['Sign-in (Firebase Authentication, by Google)', 'Keeps you signed in to your IELTS Studio / Smart Labs account.', 'Until you sign out'],
-  ['Test progress (ielts-reading…, ielts-listening…)', 'Saves your answers, timer and part in a practice test so you can come back to it.', 'Until you clear it or retake the test'],
-  ['Writing drafts (studio-writing…)', 'Saves the essay you are writing so it is not lost.', 'Until you submit it'],
-  ['Theme (studio-theme)', 'Remembers light or dark theme.', 'Until you change it'],
-  ['Study robot (studio-robot-off)', 'Remembers if you hid the robot helper.', 'Until you show it again'],
-  ['This notice (studio-cookie-consent)', 'Remembers that you have seen this notice.', 'Until you clear your browser data'],
-];
-
-/** Services that receive data when you use a feature. None of them track you for advertising. */
-const SERVICES: [string, string][] = [
-  ['Google Firebase', 'Your account, plan and results are stored in the same database as smartlabs.lk.'],
-  ['Google Gemini (AI)', 'Your Writing, Speaking recordings and answers you ask about are sent to it for marking and feedback.'],
-  ['Smart Labs (smartlabs.lk)', 'Mock tests and mock credits are run and marked there.'],
-  ['PayHere', 'Handles payment on its own page. It may set its own cookies there.'],
-  ['Google sign-in', 'If you choose “Continue with Google”, Google may set its own cookies.'],
-  ['Google Fonts', 'Loads the fonts this site uses. Google receives your IP address.'],
-  ['Vercel', 'Hosts this site and keeps short-term server logs (such as IP address).'],
-];
 
 /** First-visit notice with the full list of what we store, and a way to reopen it from the footer. */
 export function CookieNotice() {
@@ -79,7 +57,7 @@ export function CookieNotice() {
         <div className="cookie-list">{SERVICES.map(([n, d]) => (
           <details key={n}><summary>{n}</summary><p>{d}</p></details>
         ))}</div>
-        <p className="muted">You can delete these in your browser settings at any time. Deleting sign-in data signs you out. Read the full <a href={POLICY.privacy} target="_blank" rel="noreferrer">Privacy Policy</a> and <a href={POLICY.cookies} target="_blank" rel="noreferrer">Cookie Policy</a> on smartlabs.lk.</p>
+        <p className="muted">You can delete these in your browser settings at any time. Deleting sign-in data signs you out. Read the full <a href={POLICY.privacy} target="_blank" rel="noreferrer">Privacy Policy</a> and <a href={POLICY.cookies} target="_blank" rel="noreferrer">Cookie Policy</a>.</p>
       </div>}
       <div className="cookie-actions">
         <button type="button" className="btn secondary small" onClick={() => setDetails(d => !d)} aria-expanded={details}>{details ? 'Hide details' : 'See details'}</button>
@@ -90,7 +68,7 @@ export function CookieNotice() {
   );
 }
 
-/** Small site-wide footer with the smartlabs.lk policy links. */
+/** Small site-wide footer with the policy links. */
 export function SiteFooter() {
   // Sign-in pages have their own footer with the same links.
   if (['/login', '/signup', '/forgot-password'].includes(usePathname() ?? '')) return null;
