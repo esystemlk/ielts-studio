@@ -1,6 +1,7 @@
 /* Levelled practice: hub and step pages. Builds on mock.css. */
 .ls-intro h1 { font: 500 34px/1.15 var(--serif); margin: 4px 0 8px; }
 .ls-skill { margin-top: 34px; scroll-margin-top: 80px; }
+.ls-skill .section-head { flex-wrap: wrap; gap: 6px 12px; }
 .ls-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 12px; }
 .ls-card { display: grid; gap: 4px; align-content: start; padding: 18px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--surface); color: inherit; text-decoration: none; }
 .ls-card:hover { border-color: var(--accent); }

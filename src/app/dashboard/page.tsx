@@ -9,6 +9,7 @@ import { collection, doc, getDoc, getDocs, limit, orderBy, query } from 'firebas
 import { useAuth, useFirestore, useUser } from '@/firebase';
 import { RequireAuth } from '@/components/require-auth';
 import './dashboard.css';
+import '@/app/profile/profile.css';
 import { Pic, Wordmark } from '@/components/ui';
 import { CountUp, WordsReveal } from '@/components/motion';
 import { PLAN_PRICES, planLabel, planOf } from '@/lib/plans';
@@ -79,18 +80,19 @@ function Dashboard() {
           <p>Tests</p>
           <Link href="/mocks"><span className="nl"><Pic name="mocks" />Mock tests</span><small>${PLAN_PRICES.mock}</small></Link>
           <p>Account</p>
+          <Link href="/profile"><span className="nl"><Pic name={badge} />My profile</span></Link>
           <Link className="no-app" href="/?plans"><span className="nl"><Pic name="credits" />Plans</span></Link>
           <ThemeToggle className="nav-button" withLabel />
           <button type="button" className="nav-button" onClick={() => signOut(auth).then(() => router.replace('/login'))}><span className="nl"><Pic name="signout" />Sign out</span></button>
         </nav>
         <div className="me">
-          <div className="me-row"><Pic name={badge} className="me-badge" alt={`${planLabel[plan]} plan`} /><div>{profile?.displayName || user?.email}<span>{profile?.ieltsModule === 'general' ? 'General Training' : 'Academic'}{target ? ` · target ${band(target)}` : ''}</span></div></div>
+          <div className="me-row"><Pic name={badge} className="me-badge" alt={`${planLabel[plan]} plan`} /><div><Link href="/profile">{profile?.displayName || user?.email}</Link><span>{profile?.ieltsModule === 'general' ? 'General Training' : 'Academic'}{target ? ` · target ${band(target)}` : ''}</span></div></div>
           <Link className={`plan-chip no-app${plan === 'free' ? ' free' : ''}`} href="/?plans">{plan === 'free' ? 'Free plan · Upgrade' : `${planLabel[plan]} plan`}</Link>
         </div>
       </aside>
 
       <div>
-        <div className="topbar"><Wordmark badge={false} /><span className="top-right"><ThemeToggle /><Pic name={badge} className="top-badge" alt={`${planLabel[plan]} plan`} /><Link className="btn secondary small" href="/?plans">Plans</Link></span></div>
+        <div className="topbar"><Wordmark badge={false} /><span className="top-right"><ThemeToggle /><Link className="btn secondary small" href="/?plans">Plans</Link><Link className="pf-face small" href="/profile" aria-label="My profile">{(name || 'S')[0].toUpperCase()}</Link></span></div>
         <div className="dash-grid">
         <main className="main">
           <section className="greeting" aria-labelledby="hello">
@@ -187,7 +189,7 @@ function Dashboard() {
               <p className="label">Test day</p>
               {countdown !== null
                 ? <><h3><span className="num big"><CountUp value={countdown} /></span> {countdown === 1 ? 'day' : 'days'} to go</h3><p>A mock test every week or two shows how close you are to {target ? `band ${band(target)}` : 'your target'}.</p></>
-                : <><h3>No test date yet</h3><p>Booked your IELTS? Add the date to your Smart Labs profile and we will count down with you.</p></>}
+                : <><h3>No test date yet</h3><p>Booked your IELTS? Add the date to <Link href="/profile">your profile</Link> and we will count down with you.</p></>}
             </div>
           </div>
           <div className="rail-card tip">
