@@ -1,0 +1,1576 @@
+{
+  "id": "cambridge-19-test-3",
+  "title": "Cambridge IELTS 19 · Listening Test 3",
+  "version": 1,
+  "endpoint": "/api/ielts-listening/cambridge-19-test-3",
+  "sections": [
+    {
+      "part": 1,
+      "title": "Part 1",
+      "subtitle": "Local food shops",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-19%2Ftest-3%2Fpart-1.mp3?alt=media"
+    },
+    {
+      "part": 2,
+      "title": "Part 2",
+      "subtitle": "Festival workshops for children",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-19%2Ftest-3%2Fpart-2.mp3?alt=media"
+    },
+    {
+      "part": 3,
+      "title": "Part 3",
+      "subtitle": "Science experiment for Year 12 students",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-19%2Ftest-3%2Fpart-3.mp3?alt=media"
+    },
+    {
+      "part": 4,
+      "title": "Part 4",
+      "subtitle": "Microplastics",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-19%2Ftest-3%2Fpart-4.mp3?alt=media"
+    }
+  ],
+  "groups": {
+    "1": {
+      "title": "Questions 1–6 · Note completion",
+      "instructions": "Complete the notes below (Local food shops). Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    "7": {
+      "title": "Questions 7–10 · Table completion",
+      "instructions": "Complete the table below (Shopping). Write ONE WORD ONLY for each answer."
+    },
+    "11": {
+      "title": "Questions 11–16 · Matching",
+      "instructions": "What information is given about each of the following festival workshops? Choose SIX answers from the box and drag the correct letter, A–H, onto each workshop — or tap a workshop, then tap an option.",
+      "matchOptions": [
+        {
+          "letter": "A",
+          "text": "involves painting and drawing"
+        },
+        {
+          "letter": "B",
+          "text": "will be led by a prize-winning author"
+        },
+        {
+          "letter": "C",
+          "text": "is aimed at children with a disability"
+        },
+        {
+          "letter": "D",
+          "text": "involves a drama activity"
+        },
+        {
+          "letter": "E",
+          "text": "focuses on new relationships"
+        },
+        {
+          "letter": "F",
+          "text": "is aimed at a specific age group"
+        },
+        {
+          "letter": "G",
+          "text": "explores an unhappy feeling"
+        },
+        {
+          "letter": "H",
+          "text": "raises awareness of a particular culture"
+        }
+      ]
+    },
+    "17": {
+      "title": "Questions 17–18 · Choose TWO letters",
+      "instructions": "Which TWO reasons does the speaker give for recommending Alive and Kicking? Choose TWO letters, A–E.  A: It will appeal to both boys and girls · B: The author is well known · C: It has colourful illustrations · D: It is funny · E: It deals with an important topic."
+    },
+    "19": {
+      "title": "Questions 19–20 · Choose TWO letters",
+      "instructions": "Which TWO pieces of advice does the speaker give to parents about reading? Choose TWO letters, A–E.  A: Encourage children to write down new vocabulary · B: Allow children to listen to audio books · C: Get recommendations from librarians · D: Give children a choice about what they read · E: Only read aloud to children until they can read independently."
+    },
+    "21": {
+      "title": "Questions 21–25 · Multiple choice",
+      "instructions": "Choose the correct letter, A, B or C. (Science experiment for Year 12 students)"
+    },
+    "26": {
+      "title": "Questions 26–30 · Flowchart completion",
+      "instructions": "Complete the flowchart below. Choose FIVE answers from the box and drag the correct letter, A–H, onto each gap — or tap a gap, then tap an option.",
+      "matchOptions": [
+        {
+          "letter": "A",
+          "text": "size"
+        },
+        {
+          "letter": "B",
+          "text": "escape"
+        },
+        {
+          "letter": "C",
+          "text": "age"
+        },
+        {
+          "letter": "D",
+          "text": "water"
+        },
+        {
+          "letter": "E",
+          "text": "cereal"
+        },
+        {
+          "letter": "F",
+          "text": "calculations"
+        },
+        {
+          "letter": "G",
+          "text": "changes"
+        },
+        {
+          "letter": "H",
+          "text": "colour"
+        }
+      ]
+    },
+    "31": {
+      "title": "Questions 31–40 · Note completion",
+      "instructions": "Complete the notes below (Microplastics). Write ONE WORD ONLY for each answer."
+    }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Kite Place: near the …",
+      "wordLimit": 1
+    },
+    {
+      "id": 2,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Fish market: cross the … and turn right",
+      "wordLimit": 1
+    },
+    {
+      "id": 3,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Fish market: best to go before … pm, earlier than closing time",
+      "wordLimit": 3
+    },
+    {
+      "id": 4,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Organic shop: called …",
+      "wordLimit": 1
+    },
+    {
+      "id": 5,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Organic shop: look for the large … outside",
+      "wordLimit": 1
+    },
+    {
+      "id": 6,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Supermarket: take a … minibus, number 289",
+      "wordLimit": 1
+    },
+    {
+      "id": 7,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Fish market: a handful of … (type of seaweed)",
+      "wordLimit": 1
+    },
+    {
+      "id": 8,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Organic shop: beans and a … for dessert",
+      "wordLimit": 1
+    },
+    {
+      "id": 9,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Organic shop: spices and …",
+      "wordLimit": 1
+    },
+    {
+      "id": 10,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Bakery: a … tart",
+      "wordLimit": 1
+    },
+    {
+      "id": 11,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Superheroes",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 12,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Just do it",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 13,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Count on me",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 14,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Speak up",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 15,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Jump for joy",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 16,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Sticks and stones",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 17,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Reason for recommending Alive and Kicking (first)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 18,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Reason for recommending Alive and Kicking (second)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 19,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Advice to parents about reading (first)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 20,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Advice to parents about reading (second)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 21,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "How does Clare feel about the students in her Year 12 science class?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "worried that they are not making progress"
+        },
+        {
+          "letter": "B",
+          "text": "challenged by their poor behaviour in class"
+        },
+        {
+          "letter": "C",
+          "text": "frustrated at their lack of interest in the subject"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "How does Jake react to Clare's suggestion about an experiment based on children's diet?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "He is concerned that the results might not be meaningful."
+        },
+        {
+          "letter": "B",
+          "text": "He feels some of the data might be difficult to obtain."
+        },
+        {
+          "letter": "C",
+          "text": "He suspects that the conclusions might be upsetting."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "What problem do they agree may be involved in an experiment involving animals?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Any results may not apply to humans."
+        },
+        {
+          "letter": "B",
+          "text": "It may be complicated to get permission."
+        },
+        {
+          "letter": "C",
+          "text": "Students may not be happy about animal experiments."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "What question do they decide the experiment should address?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Are mice capable of controlling their food intake?"
+        },
+        {
+          "letter": "B",
+          "text": "Does an increase in sugar lead to health problems?"
+        },
+        {
+          "letter": "C",
+          "text": "How much do supplements of different kinds affect health?"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Clare might also consider doing another experiment involving",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "other types of food supplement."
+        },
+        {
+          "letter": "B",
+          "text": "different genetic strains of mice."
+        },
+        {
+          "letter": "C",
+          "text": "varying amounts of exercise."
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Choose mice which are all the same …",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 27,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Divide the mice into two groups, each with a different …",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 28,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Feed group B the same, but also sugar contained in …",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 29,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Place them in a weighing chamber to prevent …",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 30,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Do all necessary …",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 31,
+      "part": 4,
+      "kind": "text",
+      "prompt": "fibres from some … during washing",
+      "wordLimit": 1
+    },
+    {
+      "id": 32,
+      "part": 4,
+      "kind": "text",
+      "prompt": "They cause injuries to the … of wildlife and affect their digestive systems",
+      "wordLimit": 1
+    },
+    {
+      "id": 33,
+      "part": 4,
+      "kind": "text",
+      "prompt": "They enter the food chain, e.g., in bottled and tap water, … and seafood",
+      "wordLimit": 1
+    },
+    {
+      "id": 34,
+      "part": 4,
+      "kind": "text",
+      "prompt": "They are already banned in skin cleaning products and … in some countries",
+      "wordLimit": 1
+    },
+    {
+      "id": 35,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Microplastics enter the soil through the air, rain and …",
+      "wordLimit": 1
+    },
+    {
+      "id": 36,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Earthworms are important because they add … to the soil",
+      "wordLimit": 1
+    },
+    {
+      "id": 37,
+      "part": 4,
+      "kind": "text",
+      "prompt": "The study aimed to find whether microplastics in earthworms affect the … of plants",
+      "wordLimit": 1
+    },
+    {
+      "id": 38,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Microplastics caused … loss in earthworms",
+      "wordLimit": 1
+    },
+    {
+      "id": 39,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Microplastics caused a rise in the level of … in the soil",
+      "wordLimit": 1
+    },
+    {
+      "id": 40,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Changes to soil damage both ecosystems and …",
+      "wordLimit": 1
+    }
+  ],
+  "layout": [
+    {
+      "part": 0,
+      "from": 1,
+      "to": 6,
+      "nodes": [
+        [
+          "p",
+          "Complete the notes below."
+        ],
+        [
+          "p",
+          "Write ",
+          [
+            "strong",
+            "ONE WORD AND/OR A NUMBER"
+          ],
+          " for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Local food shops"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Where to go"
+          ]
+        ],
+        [
+          "ul",
+          [
+            "li",
+            "Kite Place – near the ",
+            {
+              "gap": 1
+            }
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Fish market"
+          ]
+        ],
+        [
+          "ul",
+          [
+            "li",
+            "cross the ",
+            {
+              "gap": 2
+            },
+            " and turn right"
+          ],
+          [
+            "li",
+            "best to go before ",
+            {
+              "gap": 3
+            },
+            " pm, earlier than closing time"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Organic shop"
+          ]
+        ],
+        [
+          "ul",
+          [
+            "li",
+            "called ",
+            {
+              "gap": 4
+            }
+          ],
+          [
+            "li",
+            "below a restaurant in the large, grey building"
+          ],
+          [
+            "li",
+            "look for the large ",
+            {
+              "gap": 5
+            },
+            " outside"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Supermarket"
+          ]
+        ],
+        [
+          "ul",
+          [
+            "li",
+            "take a ",
+            {
+              "gap": 6
+            },
+            " minibus, number 289"
+          ]
+        ]
+      ]
+    },
+    {
+      "part": 0,
+      "from": 7,
+      "to": 10,
+      "nodes": [
+        [
+          "p",
+          "Complete the table below."
+        ],
+        [
+          "p",
+          "Write ",
+          [
+            "strong",
+            "ONE WORD ONLY"
+          ],
+          " for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Shopping"
+          ]
+        ],
+        [
+          "table",
+          [
+            "tbody",
+            [
+              "tr",
+              [
+                "td",
+                " "
+              ],
+              [
+                "td",
+                [
+                  "strong",
+                  "To buy"
+                ]
+              ],
+              [
+                "td",
+                [
+                  "strong",
+                  "Other ideas"
+                ]
+              ]
+            ],
+            [
+              "tr",
+              [
+                "td",
+                [
+                  "strong",
+                  "Fish market"
+                ]
+              ],
+              [
+                "td",
+                "a dozen prawns"
+              ],
+              [
+                "td",
+                "a handful of ",
+                {
+                  "gap": 7
+                },
+                " (type of seaweed)"
+              ]
+            ],
+            [
+              "tr",
+              [
+                "td",
+                [
+                  "strong",
+                  "Organic shop"
+                ]
+              ],
+              [
+                "td",
+                "beans and a ",
+                {
+                  "gap": 8
+                },
+                " for dessert"
+              ],
+              [
+                "td",
+                "spices and ",
+                {
+                  "gap": 9
+                }
+              ]
+            ],
+            [
+              "tr",
+              [
+                "td",
+                [
+                  "strong",
+                  "Bakery"
+                ]
+              ],
+              [
+                "td",
+                "a brown loaf"
+              ],
+              [
+                "td",
+                "a ",
+                {
+                  "gap": 10
+                },
+                " tart"
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "part": 1,
+      "from": 11,
+      "to": 16,
+      "nodes": [
+        [
+          "p",
+          "What information is given about each of the following festival workshops?"
+        ],
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "SIX"
+          ],
+          " answers from the box and write the correct letter, ",
+          [
+            "strong",
+            "A-H"
+          ],
+          "."
+        ],
+        {
+          "cards": [
+            {
+              "v": "A",
+              "t": "involves painting and drawing"
+            },
+            {
+              "v": "B",
+              "t": "will be led by a prize-winning author"
+            },
+            {
+              "v": "C",
+              "t": "is aimed at children with a disability"
+            },
+            {
+              "v": "D",
+              "t": "involves a drama activity"
+            },
+            {
+              "v": "E",
+              "t": "focuses on new relationships"
+            },
+            {
+              "v": "F",
+              "t": "is aimed at a specific age group"
+            },
+            {
+              "v": "G",
+              "t": "explores an unhappy feeling"
+            },
+            {
+              "v": "H",
+              "t": "raises awareness of a particular culture"
+            }
+          ]
+        },
+        [
+          "p",
+          " • Superheroes",
+          {
+            "drop": 11
+          }
+        ],
+        [
+          "p",
+          " • Just do it",
+          {
+            "drop": 12
+          }
+        ],
+        [
+          "p",
+          " • Count on me",
+          {
+            "drop": 13
+          }
+        ],
+        [
+          "p",
+          " • Speak up",
+          {
+            "drop": 14
+          }
+        ],
+        [
+          "p",
+          " • Jump for joy",
+          {
+            "drop": 15
+          }
+        ],
+        [
+          "p",
+          " • Sticks and stones",
+          {
+            "drop": 16
+          }
+        ]
+      ]
+    },
+    {
+      "part": 1,
+      "from": 17,
+      "to": 18,
+      "nodes": [
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "TWO"
+          ],
+          " letters, ",
+          [
+            "strong",
+            "A-E"
+          ],
+          "."
+        ],
+        {
+          "choice": {
+            "q": [
+              17,
+              18
+            ],
+            "multi": true,
+            "text": [
+              "Which ",
+              [
+                "strong",
+                "TWO"
+              ],
+              " reasons does the speaker give for recommending ",
+              [
+                "em",
+                "Alive and Kicking"
+              ],
+              "?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "It will appeal to both boys and girls."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "The author is well known."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "It has colourful illustrations."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "It is funny."
+              },
+              {
+                "l": "E",
+                "v": "E",
+                "t": "It deals with an important topic."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 19,
+      "to": 20,
+      "nodes": [
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "TWO"
+          ],
+          " letters, ",
+          [
+            "strong",
+            "A-E"
+          ],
+          "."
+        ],
+        {
+          "choice": {
+            "q": [
+              19,
+              20
+            ],
+            "multi": true,
+            "text": [
+              "Which ",
+              [
+                "strong",
+                "TWO"
+              ],
+              " pieces of advice does the speaker give to parents about reading?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Encourage children to write down new vocabulary."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Allow children to listen to audio books."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Get recommendations from librarians."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "Give children a choice about what they read."
+              },
+              {
+                "l": "E",
+                "v": "E",
+                "t": "Only read aloud to children until they can read independently."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 21,
+      "to": 25,
+      "nodes": [
+        [
+          "p",
+          "Choose the correct letter, ",
+          [
+            "strong",
+            "A"
+          ],
+          ", ",
+          [
+            "strong",
+            "B"
+          ],
+          " or ",
+          [
+            "strong",
+            "C"
+          ],
+          "."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Science experiment for Year 12 students"
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              21
+            ],
+            "multi": false,
+            "text": [
+              "How does Clare feel about the students in her Year 12 science class?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "worried that they are not making progress"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "challenged by their poor behaviour in class"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "frustrated at their lack of interest in the subject"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              22
+            ],
+            "multi": false,
+            "text": [
+              "How does Jake react to Clare's suggestion about an experiment based on children's diet?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "He is concerned that the results might not be meaningful."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "He feels some of the data might be difficult to obtain."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "He suspects that the conclusions might be upsetting."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              23
+            ],
+            "multi": false,
+            "text": [
+              "What problem do they agree may be involved in an experiment involving animals?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Any results may not apply to humans."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "It may be complicated to get permission."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Students may not be happy about animal experiments."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              24
+            ],
+            "multi": false,
+            "text": [
+              "What question do they decide the experiment should address?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Are mice capable of controlling their food intake?"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Does an increase in sugar lead to health problems?"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "How much do supplements of different kinds affect health?"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              25
+            ],
+            "multi": false,
+            "text": [
+              "Clare might also consider doing another experiment involving"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "other types of food supplement."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "different genetic strains of mice."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "varying amounts of exercise."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 26,
+      "to": 30,
+      "nodes": [
+        [
+          "p",
+          "Complete the flowchart below."
+        ],
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "FIVE"
+          ],
+          " answers from the box and write the correct letter, ",
+          [
+            "strong",
+            "A-H"
+          ],
+          "."
+        ],
+        {
+          "cards": [
+            {
+              "v": "A",
+              "t": "size"
+            },
+            {
+              "v": "B",
+              "t": "escape"
+            },
+            {
+              "v": "C",
+              "t": "age"
+            },
+            {
+              "v": "D",
+              "t": "water"
+            },
+            {
+              "v": "E",
+              "t": "cereal"
+            },
+            {
+              "v": "F",
+              "t": "calculations"
+            },
+            {
+              "v": "G",
+              "t": "changes"
+            },
+            {
+              "v": "H",
+              "t": "colour"
+            }
+          ]
+        },
+        [
+          "p",
+          "Choose mice which are all the same ",
+          {
+            "drop": 26
+          }
+        ],
+        [
+          "p",
+          "↓"
+        ],
+        [
+          "p",
+          "Divide the mice into two groups, each with a different ",
+          {
+            "drop": 27
+          }
+        ],
+        [
+          "p",
+          "↓"
+        ],
+        [
+          "p",
+          "Put each group in a separate cage."
+        ],
+        [
+          "p",
+          "Feed group A commercial mouse food."
+        ],
+        [
+          "p",
+          "Feed group B the same, but also sugar contained in ",
+          {
+            "drop": 28
+          }
+        ],
+        [
+          "p",
+          "↓"
+        ],
+        [
+          "p",
+          "Take measurements using an electronic scale."
+        ],
+        [
+          "p",
+          "Place them in a weighing chamber to prevent ",
+          {
+            "drop": 29
+          }
+        ],
+        [
+          "p",
+          "↓"
+        ],
+        [
+          "p",
+          "Do all necessary ",
+          {
+            "drop": 30
+          }
+        ]
+      ]
+    },
+    {
+      "part": 3,
+      "from": 31,
+      "to": 40,
+      "nodes": [
+        [
+          "p",
+          "Complete the notes below."
+        ],
+        [
+          "p",
+          "Write ",
+          [
+            "strong",
+            "ONE WORD ONLY"
+          ],
+          " for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Microplastics"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Where microplastics come from"
+          ]
+        ],
+        [
+          "ul",
+          [
+            "li",
+            "fibres from some ",
+            {
+              "gap": 31
+            },
+            " during washing"
+          ],
+          [
+            "li",
+            "the breakdown of large pieces of plastic"
+          ],
+          [
+            "li",
+            "waste from industry"
+          ],
+          [
+            "li",
+            "the action of vehicle tyres on roads"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Effects of microplastics"
+          ]
+        ],
+        [
+          "ul",
+          [
+            "li",
+            "They cause injuries to the ",
+            {
+              "gap": 32
+            },
+            " of wildlife and affect their digestive systems."
+          ],
+          [
+            "li",
+            "They enter the food chain, e.g., in bottled and tap water, ",
+            {
+              "gap": 33
+            },
+            " and seafood."
+          ],
+          [
+            "li",
+            "They may not affect human health, but they are already banned in skin cleaning products and ",
+            {
+              "gap": 34
+            },
+            " in some countries."
+          ],
+          [
+            "li",
+            "Microplastics enter the soil through the air, rain and ",
+            {
+              "gap": 35
+            },
+            "."
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Microplastics in the soil – a study by Anglia Ruskin University"
+          ]
+        ],
+        [
+          "ul",
+          [
+            "li",
+            "Earthworms are important because they add ",
+            {
+              "gap": 36
+            },
+            " to the soil."
+          ],
+          [
+            "li",
+            "The study aimed to find whether microplastics in earthworms affect the ",
+            {
+              "gap": 37
+            },
+            " of plants."
+          ],
+          [
+            "li",
+            "The study found that microplastics caused:",
+            [
+              "ul",
+              [
+                "li",
+                {
+                  "gap": 38
+                },
+                " loss in earthworms"
+              ],
+              [
+                "li",
+                "fewer seeds to germinate"
+              ],
+              [
+                "li",
+                "a rise in the level of ",
+                {
+                  "gap": 39
+                },
+                " in the soil."
+              ]
+            ]
+          ],
+          [
+            "li",
+            "The study concluded:",
+            [
+              "ul",
+              [
+                "li",
+                "soil should be seen as an important natural process."
+              ],
+              [
+                "li",
+                "changes to soil damage both ecosystems and ",
+                {
+                  "gap": 40
+                },
+                "."
+              ]
+            ]
+          ]
+        ]
+      ]
+    }
+  ]
+}

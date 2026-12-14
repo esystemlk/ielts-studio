@@ -1,0 +1,1593 @@
+{
+  "id": "cambridge-19-test-4",
+  "title": "Cambridge IELTS 19 · Listening Test 4",
+  "version": 1,
+  "endpoint": "/api/ielts-listening/cambridge-19-test-4",
+  "sections": [
+    {
+      "part": 1,
+      "title": "Part 1",
+      "subtitle": "First day at work",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-19%2Ftest-4%2Fpart-1.mp3?alt=media"
+    },
+    {
+      "part": 2,
+      "title": "Part 2",
+      "subtitle": "Compton Park Runners Club",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-19%2Ftest-4%2Fpart-2.mp3?alt=media"
+    },
+    {
+      "part": 3,
+      "title": "Part 3",
+      "subtitle": "Jane's grandfather's bookshop",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-19%2Ftest-4%2Fpart-3.mp3?alt=media"
+    },
+    {
+      "part": 4,
+      "title": "Part 4",
+      "subtitle": "Tree planting",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-19%2Ftest-4%2Fpart-4.mp3?alt=media"
+    }
+  ],
+  "groups": {
+    "1": {
+      "title": "Questions 1–6 · Note completion",
+      "instructions": "Complete the notes below (First day at work). Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    "7": {
+      "title": "Questions 7–10 · Table completion",
+      "instructions": "Complete the table below (Responsibilities). Write ONE WORD ONLY for each answer."
+    },
+    "11": {
+      "title": "Questions 11–12 · Choose TWO letters",
+      "instructions": "Which TWO problems with some training programmes for new runners does Liz mention? Choose TWO letters, A–E.  A: There is a risk of serious injury · B: They are unsuitable for certain age groups · C: They are unsuitable for people with health issues · D: It is difficult to stay motivated · E: There is a lack of individual support."
+    },
+    "13": {
+      "title": "Questions 13–14 · Choose TWO letters",
+      "instructions": "Which TWO tips does Liz recommend for new runners? Choose TWO letters, A–E.  A: doing two runs a week · B: running in the evening · C: going on runs with a friend · D: listening to music during runs · E: running very slowly."
+    },
+    "15": {
+      "title": "Questions 15–18 · Matching",
+      "instructions": "What reason prevented each of the following members of the Compton Park Runners Club from joining until recently? Drag the correct letter, A, B or C, onto each club member — or tap a member, then tap an option.",
+      "matchOptions": [
+        {
+          "letter": "A",
+          "text": "a lack of confidence"
+        },
+        {
+          "letter": "B",
+          "text": "a dislike of running"
+        },
+        {
+          "letter": "C",
+          "text": "a lack of time"
+        }
+      ]
+    },
+    "19": {
+      "title": "Questions 19–20 · Multiple choice",
+      "instructions": "Choose the correct letter, A, B or C."
+    },
+    "21": {
+      "title": "Questions 21–25 · Multiple choice",
+      "instructions": "Choose the correct letter, A, B or C."
+    },
+    "26": {
+      "title": "Questions 26–30 · Matching",
+      "instructions": "Where does Jane's grandfather keep each of the following types of books in his shop? Choose FIVE answers from the box and drag the correct letter, A–G, onto each type of book — or tap a type, then tap an option.",
+      "matchOptions": [
+        {
+          "letter": "A",
+          "text": "near the entrance"
+        },
+        {
+          "letter": "B",
+          "text": "in the attic"
+        },
+        {
+          "letter": "C",
+          "text": "at the back of the shop"
+        },
+        {
+          "letter": "D",
+          "text": "on a high shelf"
+        },
+        {
+          "letter": "E",
+          "text": "near the stairs"
+        },
+        {
+          "letter": "F",
+          "text": "in a specially designed space"
+        },
+        {
+          "letter": "G",
+          "text": "within the cafe"
+        }
+      ]
+    },
+    "31": {
+      "title": "Questions 31–40 · Note completion",
+      "instructions": "Complete the notes below (Tree planting). Write ONE WORD ONLY for each answer."
+    }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Name of supervisor: …",
+      "wordLimit": 1
+    },
+    {
+      "id": 2,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Where to leave coat and bag: use … in staffroom",
+      "wordLimit": 1
+    },
+    {
+      "id": 3,
+      "part": 1,
+      "kind": "text",
+      "prompt": "See Tiffany in HR: to give … number",
+      "wordLimit": 1
+    },
+    {
+      "id": 4,
+      "part": 1,
+      "kind": "text",
+      "prompt": "See Tiffany in HR: to collect …",
+      "wordLimit": 1
+    },
+    {
+      "id": 5,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Location of HR office: on … floor",
+      "wordLimit": 1
+    },
+    {
+      "id": 6,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Supervisor's mobile number: …",
+      "wordLimit": 3
+    },
+    {
+      "id": 7,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Bakery section: use … labels",
+      "wordLimit": 1
+    },
+    {
+      "id": 8,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Sushi takeaway counter: re-stock with … boxes if needed",
+      "wordLimit": 1
+    },
+    {
+      "id": 9,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Meat and fish counters: collect … for the fish from the cold-room",
+      "wordLimit": 1
+    },
+    {
+      "id": 10,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Meat and fish counters: must wear special …",
+      "wordLimit": 1
+    },
+    {
+      "id": 11,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Problem with some training programmes for new runners (first)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 12,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Problem with some training programmes for new runners (second)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 13,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Tip Liz recommends for new runners (first)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 14,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Tip Liz recommends for new runners (second)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 15,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Ceri",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": 16,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "James",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": 17,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Leo",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": 18,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Mark",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": 19,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "What does Liz say about running her first marathon?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "It had always been her ambition."
+        },
+        {
+          "letter": "B",
+          "text": "Her husband persuaded her to do it."
+        },
+        {
+          "letter": "C",
+          "text": "She nearly gave up before the end."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Liz says new runners should sign up for a race",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "every six months."
+        },
+        {
+          "letter": "B",
+          "text": "within a few weeks of taking up running."
+        },
+        {
+          "letter": "C",
+          "text": "after completing several practice runs."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Kieran thinks the packing advice given by Jane's grandfather is",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "common sense."
+        },
+        {
+          "letter": "B",
+          "text": "hard to follow."
+        },
+        {
+          "letter": "C",
+          "text": "over-protective."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "How does Jane feel about the books her grandfather has given her?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "They are not worth keeping."
+        },
+        {
+          "letter": "B",
+          "text": "They should go to a collector."
+        },
+        {
+          "letter": "C",
+          "text": "They have sentimental value for her."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Jane and Kieran agree that hardback books should be",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "put out on display."
+        },
+        {
+          "letter": "B",
+          "text": "given as gifts to visitors."
+        },
+        {
+          "letter": "C",
+          "text": "more attractively designed."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "While talking about taking a book from a shelf, Jane",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "describes the mistakes other people make doing it."
+        },
+        {
+          "letter": "B",
+          "text": "reflects on a significant childhood experience."
+        },
+        {
+          "letter": "C",
+          "text": "explains why some books are easier to remove than others."
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "What do Jane and Kieran suggest about new books?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Their parents liked buying them as presents."
+        },
+        {
+          "letter": "B",
+          "text": "They would like to buy more of them."
+        },
+        {
+          "letter": "C",
+          "text": "Not everyone can afford them."
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "rare books",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ]
+    },
+    {
+      "id": 27,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "children's books",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ]
+    },
+    {
+      "id": 28,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "unwanted books",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ]
+    },
+    {
+      "id": 29,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "requested books",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ]
+    },
+    {
+      "id": 30,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "coursebooks",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ]
+    },
+    {
+      "id": 31,
+      "part": 4,
+      "kind": "text",
+      "prompt": "not include invasive species because of possible … with native species",
+      "wordLimit": 1
+    },
+    {
+      "id": 32,
+      "part": 4,
+      "kind": "text",
+      "prompt": "provide sustainable sources of … for local people",
+      "wordLimit": 1
+    },
+    {
+      "id": 33,
+      "part": 4,
+      "kind": "text",
+      "prompt": "use tree seeds with a high genetic diversity to increase resistance to … and climate change",
+      "wordLimit": 1
+    },
+    {
+      "id": 34,
+      "part": 4,
+      "kind": "text",
+      "prompt": "not select land which is being used for …",
+      "wordLimit": 1
+    },
+    {
+      "id": 35,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Base planning decisions on information from accurate …",
+      "wordLimit": 1
+    },
+    {
+      "id": 36,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Drones are useful for identifying areas in Brazil which are endangered by keeping … and illegal logging",
+      "wordLimit": 1
+    },
+    {
+      "id": 37,
+      "part": 4,
+      "kind": "text",
+      "prompt": "increasing the … of recovery by attracting animals and birds",
+      "wordLimit": 1
+    },
+    {
+      "id": 38,
+      "part": 4,
+      "kind": "text",
+      "prompt": "… were soon attracted to the area",
+      "wordLimit": 1
+    },
+    {
+      "id": 39,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Destruction of mangrove forests in Madagascar made it difficult for people to make a living from …",
+      "wordLimit": 1
+    },
+    {
+      "id": 40,
+      "part": 4,
+      "kind": "text",
+      "prompt": "The mangrove reforestation project protects against the higher risk of …",
+      "wordLimit": 1
+    }
+  ],
+  "layout": [
+    {
+      "part": 0,
+      "from": 1,
+      "to": 6,
+      "nodes": [
+        [
+          "p",
+          "Complete the notes below."
+        ],
+        [
+          "p",
+          "Write ",
+          [
+            "strong",
+            "ONE WORD AND/OR A NUMBER"
+          ],
+          " for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "First day at work"
+          ]
+        ],
+        [
+          "table",
+          [
+            "tbody",
+            [
+              "tr",
+              [
+                "td",
+                "Name of supervisor:"
+              ],
+              [
+                "td",
+                {
+                  "gap": 1
+                }
+              ]
+            ],
+            [
+              "tr",
+              [
+                "td",
+                "Where to leave coat and bag:"
+              ],
+              [
+                "td",
+                "use ",
+                {
+                  "gap": 2
+                },
+                " in staffroom"
+              ]
+            ],
+            [
+              "tr",
+              [
+                "td",
+                "See Tiffany in HR:"
+              ],
+              [
+                "td",
+                "to give ",
+                {
+                  "gap": 3
+                },
+                " number",
+                [
+                  "br"
+                ],
+                "to collect ",
+                {
+                  "gap": 4
+                }
+              ]
+            ],
+            [
+              "tr",
+              [
+                "td",
+                "Location of HR office:"
+              ],
+              [
+                "td",
+                "on ",
+                {
+                  "gap": 5
+                },
+                " floor"
+              ]
+            ],
+            [
+              "tr",
+              [
+                "td",
+                "Supervisor's mobile number:"
+              ],
+              [
+                "td",
+                {
+                  "gap": 6
+                }
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "part": 0,
+      "from": 7,
+      "to": 10,
+      "nodes": [
+        [
+          "p",
+          "Complete the table below."
+        ],
+        [
+          "p",
+          "Write ",
+          [
+            "strong",
+            "ONE WORD ONLY"
+          ],
+          " for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Responsibilities"
+          ]
+        ],
+        [
+          "table",
+          [
+            "tbody",
+            [
+              "tr",
+              [
+                "td",
+                " "
+              ],
+              [
+                "td",
+                [
+                  "strong",
+                  "Task 1"
+                ]
+              ],
+              [
+                "td",
+                [
+                  "strong",
+                  "Task 2"
+                ]
+              ],
+              [
+                "td",
+                [
+                  "strong",
+                  "Notes"
+                ]
+              ]
+            ],
+            [
+              "tr",
+              [
+                "td",
+                "Bakery section"
+              ],
+              [
+                "td",
+                "Check sell by dates"
+              ],
+              [
+                "td",
+                "Change price labels"
+              ],
+              [
+                "td",
+                "Use ",
+                {
+                  "gap": 7
+                },
+                " labels"
+              ]
+            ],
+            [
+              "tr",
+              [
+                "td",
+                "Sushi takeaway counter"
+              ],
+              [
+                "td",
+                "Re-stock with ",
+                {
+                  "gap": 8
+                },
+                " boxes if needed"
+              ],
+              [
+                "td",
+                "Wipe preparation area and clean the sink"
+              ],
+              [
+                "td",
+                "Do not clean any knives"
+              ]
+            ],
+            [
+              "tr",
+              [
+                "td",
+                "Meat and fish counters"
+              ],
+              [
+                "td",
+                "Clean the serving area, including the weighing scales"
+              ],
+              [
+                "td",
+                "Collect ",
+                {
+                  "gap": 9
+                },
+                " for the fish from the cold-room"
+              ],
+              [
+                "td",
+                "Must wear special ",
+                {
+                  "gap": 10
+                }
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "part": 1,
+      "from": 11,
+      "to": 12,
+      "nodes": [
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "TWO"
+          ],
+          " letters, ",
+          [
+            "strong",
+            "A-E"
+          ],
+          "."
+        ],
+        {
+          "choice": {
+            "q": [
+              11,
+              12
+            ],
+            "multi": true,
+            "text": [
+              "Which ",
+              [
+                "strong",
+                "TWO"
+              ],
+              " problems with some training programmes for new runners does Liz mention?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "There is a risk of serious injury."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "They are unsuitable for certain age groups."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "They are unsuitable for people with health issues."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "It is difficult to stay motivated."
+              },
+              {
+                "l": "E",
+                "v": "E",
+                "t": "There is a lack of individual support."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 13,
+      "to": 14,
+      "nodes": [
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "TWO"
+          ],
+          " letters, ",
+          [
+            "strong",
+            "A-E"
+          ],
+          "."
+        ],
+        {
+          "choice": {
+            "q": [
+              13,
+              14
+            ],
+            "multi": true,
+            "text": [
+              "Which ",
+              [
+                "strong",
+                "TWO"
+              ],
+              " tips does Liz recommend for new runners?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "doing two runs a week"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "running in the evening"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "going on runs with a friend"
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "listening to music during runs"
+              },
+              {
+                "l": "E",
+                "v": "E",
+                "t": "running very slowly"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 15,
+      "to": 18,
+      "nodes": [
+        [
+          "p",
+          "What reason prevented each of the following members of the Compton Park Runners Club from joining until recently?"
+        ],
+        [
+          "p",
+          "Write the correct letter, ",
+          [
+            "strong",
+            "A"
+          ],
+          ", ",
+          [
+            "strong",
+            "B"
+          ],
+          " or ",
+          [
+            "strong",
+            "C"
+          ],
+          "."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Reasons"
+          ]
+        ],
+        {
+          "cards": [
+            {
+              "v": "A",
+              "t": "a lack of confidence"
+            },
+            {
+              "v": "B",
+              "t": "a dislike of running"
+            },
+            {
+              "v": "C",
+              "t": "a lack of time"
+            }
+          ]
+        },
+        [
+          "p",
+          [
+            "strong",
+            "Club members"
+          ]
+        ],
+        [
+          "p",
+          " • Ceri",
+          {
+            "drop": 15
+          }
+        ],
+        [
+          "p",
+          " • James",
+          {
+            "drop": 16
+          }
+        ],
+        [
+          "p",
+          " • Leo",
+          {
+            "drop": 17
+          }
+        ],
+        [
+          "p",
+          " • Mark",
+          {
+            "drop": 18
+          }
+        ]
+      ]
+    },
+    {
+      "part": 1,
+      "from": 19,
+      "to": 20,
+      "nodes": [
+        [
+          "p",
+          "Choose the correct letter, ",
+          [
+            "strong",
+            "A"
+          ],
+          ", ",
+          [
+            "strong",
+            "B"
+          ],
+          " or ",
+          [
+            "strong",
+            "C"
+          ],
+          "."
+        ],
+        {
+          "choice": {
+            "q": [
+              19
+            ],
+            "multi": false,
+            "text": [
+              "What does Liz say about running her first marathon?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "It had always been her ambition."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Her husband persuaded her to do it."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "She nearly gave up before the end."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              20
+            ],
+            "multi": false,
+            "text": [
+              "Liz says new runners should sign up for a race"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "every six months."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "within a few weeks of taking up running."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "after completing several practice runs."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 21,
+      "to": 25,
+      "nodes": [
+        [
+          "p",
+          "Choose the correct letter, ",
+          [
+            "strong",
+            "A"
+          ],
+          ", ",
+          [
+            "strong",
+            "B"
+          ],
+          " or ",
+          [
+            "strong",
+            "C"
+          ],
+          "."
+        ],
+        {
+          "choice": {
+            "q": [
+              21
+            ],
+            "multi": false,
+            "text": [
+              "Kieran thinks the packing advice given by Jane's grandfather is"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "common sense."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "hard to follow."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "over-protective."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              22
+            ],
+            "multi": false,
+            "text": [
+              "How does Jane feel about the books her grandfather has given her?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "They are not worth keeping."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "They should go to a collector."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "They have sentimental value for her."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              23
+            ],
+            "multi": false,
+            "text": [
+              "Jane and Kieran agree that hardback books should be"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "put out on display."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "given as gifts to visitors."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "more attractively designed."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              24
+            ],
+            "multi": false,
+            "text": [
+              "While talking about taking a book from a shelf, Jane"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "describes the mistakes other people make doing it."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "reflects on a significant childhood experience."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "explains why some books are easier to remove than others."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              25
+            ],
+            "multi": false,
+            "text": [
+              "What do Jane and Kieran suggest about new books?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Their parents liked buying them as presents."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "They would like to buy more of them."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "Not everyone can afford them."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 26,
+      "to": 30,
+      "nodes": [
+        [
+          "p",
+          "Where does Jane's grandfather keep each of the following types of books in his shop?"
+        ],
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "FIVE"
+          ],
+          " answers from the box and write the correct letter, ",
+          [
+            "strong",
+            "A-G"
+          ],
+          "."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Location of books"
+          ]
+        ],
+        {
+          "cards": [
+            {
+              "v": "A",
+              "t": "near the entrance"
+            },
+            {
+              "v": "B",
+              "t": "in the attic"
+            },
+            {
+              "v": "C",
+              "t": "at the back of the shop"
+            },
+            {
+              "v": "D",
+              "t": "on a high shelf"
+            },
+            {
+              "v": "E",
+              "t": "near the stairs"
+            },
+            {
+              "v": "F",
+              "t": "in a specially designed space"
+            },
+            {
+              "v": "G",
+              "t": "within the cafe"
+            }
+          ]
+        },
+        [
+          "p",
+          [
+            "strong",
+            "Types of books"
+          ]
+        ],
+        [
+          "p",
+          " • rare books",
+          {
+            "drop": 26
+          }
+        ],
+        [
+          "p",
+          " • children's books",
+          {
+            "drop": 27
+          }
+        ],
+        [
+          "p",
+          " • unwanted books",
+          {
+            "drop": 28
+          }
+        ],
+        [
+          "p",
+          " • requested books",
+          {
+            "drop": 29
+          }
+        ],
+        [
+          "p",
+          " • coursebooks",
+          {
+            "drop": 30
+          }
+        ]
+      ]
+    },
+    {
+      "part": 3,
+      "from": 31,
+      "to": 40,
+      "nodes": [
+        [
+          "p",
+          "Complete the notes below."
+        ],
+        [
+          "p",
+          "Write ",
+          [
+            "strong",
+            "ONE WORD ONLY"
+          ],
+          " for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Tree planting"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Reforestation projects should:"
+          ]
+        ],
+        [
+          "ul",
+          [
+            "li",
+            "include a range of tree species"
+          ],
+          [
+            "li",
+            "not include invasive species because of possible ",
+            {
+              "gap": 31
+            },
+            " with native species"
+          ],
+          [
+            "li",
+            "aim to capture carbon, protect the environment and provide sustainable sources of ",
+            {
+              "gap": 32
+            },
+            " for local people"
+          ],
+          [
+            "li",
+            "use tree seeds with a high genetic diversity to increase resistance to ",
+            {
+              "gap": 33
+            },
+            " and climate change"
+          ],
+          [
+            "li",
+            "plant trees on previously forested land which is in a bad condition, not select land which is being used for ",
+            {
+              "gap": 34
+            }
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Large-scale reforestation projects"
+          ]
+        ],
+        [
+          "ul",
+          [
+            "li",
+            "Base planning decisions on information from accurate ",
+            {
+              "gap": 35
+            }
+          ],
+          [
+            "li",
+            "Drones are useful for identifying areas in Brazil which are endangered by keeping ",
+            {
+              "gap": 36
+            },
+            " and illegal logging."
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Lampang Province, Northern Thailand"
+          ]
+        ],
+        [
+          "ul",
+          [
+            "li",
+            "A forest was restored in an area damaged by mining."
+          ],
+          [
+            "li",
+            "A variety of native fig trees were planted, which are important for",
+            [
+              "ul",
+              [
+                "li",
+                "supporting many wildlife species"
+              ],
+              [
+                "li",
+                "increasing the ",
+                {
+                  "gap": 37
+                },
+                " of recovery by attracting animals and birds, e.g., ",
+                {
+                  "gap": 38
+                },
+                " were soon attracted to the area."
+              ]
+            ]
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Involving local communities"
+          ]
+        ],
+        [
+          "ul",
+          [
+            "li",
+            "Destruction of mangrove forests in Madagascar made it difficult for people to make a living from ",
+            {
+              "gap": 39
+            }
+          ],
+          [
+            "li",
+            "The mangrove reforestation project:",
+            [
+              "ul",
+              [
+                "li",
+                "provided employment for local people"
+              ],
+              [
+                "li",
+                "restored a healthy ecosystem"
+              ],
+              [
+                "li",
+                "protects against the higher risk of ",
+                {
+                  "gap": 40
+                }
+              ]
+            ]
+          ]
+        ]
+      ]
+    }
+  ]
+}

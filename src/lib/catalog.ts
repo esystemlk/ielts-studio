@@ -1,12 +1,12 @@
 // Practice tests available in IELTS Studio: the question files copied from smartlabs.lk,
-// limited to the free books (15–21). Listening books 16–19 do not exist in the source data.
+// limited to the free books (15–21). Listening books 16–18 are not added yet.
 import { FREE_BOOKS } from './plans';
 
 export type Skill = 'reading' | 'listening';
 export const SKILLS: Skill[] = ['listening', 'reading'];
 export const SKILL_NAMES: Record<Skill, string> = { listening: 'Listening', reading: 'Reading' };
 
-const LISTENING_BOOKS = [15, 20, 21];
+const LISTENING_BOOKS = [15, 19, 20, 21];
 const READING_BOOKS = [15, 16, 17, 18, 19, 20, 21];
 
 export interface CatalogTest { id: string; skill: Skill; book: number; test: number }

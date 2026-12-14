@@ -1,0 +1,1695 @@
+{
+  "id": "cambridge-19-test-2",
+  "title": "Cambridge IELTS 19 · Listening Test 2",
+  "version": 1,
+  "endpoint": "/api/ielts-listening/cambridge-19-test-2",
+  "sections": [
+    {
+      "part": 1,
+      "title": "Part 1",
+      "subtitle": "Guitar Group",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-19%2Ftest-2%2Fpart-1.mp3?alt=media"
+    },
+    {
+      "part": 2,
+      "title": "Part 2",
+      "subtitle": "Working as a lifeboat volunteer",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-19%2Ftest-2%2Fpart-2.mp3?alt=media"
+    },
+    {
+      "part": 3,
+      "title": "Part 3",
+      "subtitle": "Recycling footwear",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-19%2Ftest-2%2Fpart-3.mp3?alt=media"
+    },
+    {
+      "part": 4,
+      "title": "Part 4",
+      "subtitle": "Tardigrades",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-19%2Ftest-2%2Fpart-4.mp3?alt=media"
+    }
+  ],
+  "groups": {
+    "1": {
+      "title": "Questions 1–6 · Form completion",
+      "instructions": "Complete the form below (Guitar Group). Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    "7": {
+      "title": "Questions 7–10 · Table completion",
+      "instructions": "Complete the table below (A typical 45-minute guitar lesson). Write ONE WORD ONLY for each answer."
+    },
+    "11": {
+      "title": "Questions 11–16 · Multiple choice",
+      "instructions": "Choose the correct letter, A, B or C. (Working as a lifeboat volunteer)"
+    },
+    "17": {
+      "title": "Questions 17–18 · Choose TWO letters",
+      "instructions": "Which TWO things does David say about the lifeboat volunteer training? Choose TWO letters, A–E.  A: The residential course developed his leadership skills · B: The training in use of ropes and knots was quite brief · C: The training exercises have built up his mental strength · D: The casualty care activities were particularly challenging for him · E: The wave tank activities provided practice in survival techniques."
+    },
+    "19": {
+      "title": "Questions 19–20 · Choose TWO letters",
+      "instructions": "Which TWO things does David find most motivating about the work he does? Choose TWO letters, A–E.  A: working as part of a team · B: experiences when working in winter · C: being thanked by those he has helped · D: the fact that it keeps him fit · E: the chance to develop new equipment."
+    },
+    "21": {
+      "title": "Questions 21–24 · Multiple choice",
+      "instructions": "Choose the correct letter, A, B or C."
+    },
+    "25": {
+      "title": "Questions 25–28 · Matching",
+      "instructions": "What reasons did the recycling manager give for rejecting footwear, according to the students? Choose FOUR answers from the box and drag the correct letter, A–F, onto each item — or tap an item, then tap an option.",
+      "matchOptions": [
+        {
+          "letter": "A",
+          "text": "one shoe was missing"
+        },
+        {
+          "letter": "B",
+          "text": "the colour of one shoe had faded"
+        },
+        {
+          "letter": "C",
+          "text": "one shoe had a hole in it"
+        },
+        {
+          "letter": "D",
+          "text": "the shoes were brand new"
+        },
+        {
+          "letter": "E",
+          "text": "the shoes were too dirty"
+        },
+        {
+          "letter": "F",
+          "text": "the stitching on the shoes was broken"
+        }
+      ]
+    },
+    "29": {
+      "title": "Questions 29–30 · Multiple choice",
+      "instructions": "Choose the correct letter, A, B or C."
+    },
+    "31": {
+      "title": "Questions 31–40 · Note completion",
+      "instructions": "Complete the notes below (Tardigrades). Write ONE WORD ONLY for each answer."
+    }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Coordinator: Gary …",
+      "wordLimit": 1
+    },
+    {
+      "id": 2,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Level: …",
+      "wordLimit": 1
+    },
+    {
+      "id": 3,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Place: the …",
+      "wordLimit": 1
+    },
+    {
+      "id": 4,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Address: … Street",
+      "wordLimit": 1
+    },
+    {
+      "id": 5,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Time: Thursday morning at …",
+      "wordLimit": 1
+    },
+    {
+      "id": 6,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Recommended website: ‘The perfect …’",
+      "wordLimit": 1
+    },
+    {
+      "id": 7,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Tuning guitars: using an app or by …",
+      "wordLimit": 1
+    },
+    {
+      "id": 8,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Strumming chords: keeping time while the teacher is …",
+      "wordLimit": 1
+    },
+    {
+      "id": 9,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Playing songs: often listening to a … of a song",
+      "wordLimit": 1
+    },
+    {
+      "id": 10,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Playing single notes and simple tunes: playing together, then …",
+      "wordLimit": 1
+    },
+    {
+      "id": 11,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "What made David leave London and move to Northsea?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "He was eager to develop a hobby."
+        },
+        {
+          "letter": "B",
+          "text": "He wanted to work shorter hours."
+        },
+        {
+          "letter": "C",
+          "text": "He found his job in website design unsatisfying."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "The Lifeboat Institution in Northsea was built with money provided by",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "a local organisation."
+        },
+        {
+          "letter": "B",
+          "text": "a local resident."
+        },
+        {
+          "letter": "C",
+          "text": "the local council."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "In his health assessment, the doctor was concerned about the fact that David",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "might be colour blind."
+        },
+        {
+          "letter": "B",
+          "text": "was rather short-sighted."
+        },
+        {
+          "letter": "C",
+          "text": "had undergone eye surgery."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "After arriving at the lifeboat station, they aim to launch the boat within",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "five minutes."
+        },
+        {
+          "letter": "B",
+          "text": "six to eight minutes."
+        },
+        {
+          "letter": "C",
+          "text": "eight and a half minutes."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "As a ‘helmsman’, David has the responsibility of deciding",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "who will be the members of his crew."
+        },
+        {
+          "letter": "B",
+          "text": "what equipment it will be necessary to take."
+        },
+        {
+          "letter": "C",
+          "text": "if the lifeboat should be launched."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "As well as going out on the lifeboat, David",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "gives talks on safety at sea."
+        },
+        {
+          "letter": "B",
+          "text": "helps with fundraising."
+        },
+        {
+          "letter": "C",
+          "text": "recruits new volunteers."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "What David says about the lifeboat volunteer training (first)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 18,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "What David says about the lifeboat volunteer training (second)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 19,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "What David finds most motivating about the work he does (first)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 20,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "What David finds most motivating about the work he does (second)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 21,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "At first, Don thought the topic of recycling footwear might be too",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "limited in scope."
+        },
+        {
+          "letter": "B",
+          "text": "hard to research."
+        },
+        {
+          "letter": "C",
+          "text": "boring for listeners."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "When discussing trainers, Bella and Don disagree about",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "how popular they are among young people."
+        },
+        {
+          "letter": "B",
+          "text": "how suitable they are for school."
+        },
+        {
+          "letter": "C",
+          "text": "how quickly they wear out."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Bella says that she sometimes recycles shoes because",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "they no longer fit."
+        },
+        {
+          "letter": "B",
+          "text": "she no longer likes them."
+        },
+        {
+          "letter": "C",
+          "text": "they are no longer in fashion."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "What did the article say that confused Don?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "Public consumption of footwear has risen."
+        },
+        {
+          "letter": "B",
+          "text": "Less footwear is recycled now than in the past."
+        },
+        {
+          "letter": "C",
+          "text": "People dispose of more footwear than they used to."
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "the high-heeled shoes",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    {
+      "id": 26,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "the ankle boots",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    {
+      "id": 27,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "the baby shoes",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    {
+      "id": 28,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "the trainers",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    {
+      "id": 29,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Why did the project to make ‘new’ shoes out of old shoes fail?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "People believed the ‘new’ pairs of shoes were unhygienic."
+        },
+        {
+          "letter": "B",
+          "text": "There were not enough good parts to use in the old shoes."
+        },
+        {
+          "letter": "C",
+          "text": "The shoes in the ‘new’ pairs were not completely alike."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Bella and Don agree that they can present their topic",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "from a new angle."
+        },
+        {
+          "letter": "B",
+          "text": "with relevant images."
+        },
+        {
+          "letter": "C",
+          "text": "in a straightforward way."
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "part": 4,
+      "kind": "text",
+      "prompt": "also known as water ‘bears’ (due to how they …) and ‘moss piglets’",
+      "wordLimit": 1
+    },
+    {
+      "id": 32,
+      "part": 4,
+      "kind": "text",
+      "prompt": "a … round body and four pairs of legs",
+      "wordLimit": 1
+    },
+    {
+      "id": 33,
+      "part": 4,
+      "kind": "text",
+      "prompt": "claws or … for gripping",
+      "wordLimit": 1
+    },
+    {
+      "id": 34,
+      "part": 4,
+      "kind": "text",
+      "prompt": "body filled with a liquid that carries both … and blood",
+      "wordLimit": 1
+    },
+    {
+      "id": 35,
+      "part": 4,
+      "kind": "text",
+      "prompt": "mouth shaped like a … with teeth called stylets",
+      "wordLimit": 1
+    },
+    {
+      "id": 36,
+      "part": 4,
+      "kind": "text",
+      "prompt": "very resilient and can exist in very low or high …",
+      "wordLimit": 1
+    },
+    {
+      "id": 37,
+      "part": 4,
+      "kind": "text",
+      "prompt": "A type of … ensures their DNA is not damaged",
+      "wordLimit": 1
+    },
+    {
+      "id": 38,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Research is underway to find out how many days they can stay alive in …",
+      "wordLimit": 1
+    },
+    {
+      "id": 39,
+      "part": 4,
+      "kind": "text",
+      "prompt": "consume liquids, e.g., those found in moss or …",
+      "wordLimit": 1
+    },
+    {
+      "id": 40,
+      "part": 4,
+      "kind": "text",
+      "prompt": "They are not considered to be …",
+      "wordLimit": 1
+    }
+  ],
+  "layout": [
+    {
+      "part": 0,
+      "from": 1,
+      "to": 6,
+      "nodes": [
+        [
+          "p",
+          "Complete the form below."
+        ],
+        [
+          "p",
+          "Write ",
+          [
+            "strong",
+            "ONE WORD AND/OR A NUMBER"
+          ],
+          " for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Guitar Group"
+          ]
+        ],
+        [
+          "p",
+          "Coordinator: Gary ",
+          {
+            "gap": 1
+          }
+        ],
+        [
+          "p",
+          "Level: ",
+          {
+            "gap": 2
+          }
+        ],
+        [
+          "p",
+          "Place: the ",
+          {
+            "gap": 3
+          }
+        ],
+        [
+          "p",
+          {
+            "gap": 4
+          },
+          " Street"
+        ],
+        [
+          "p",
+          "First floor, Room T347"
+        ],
+        [
+          "p",
+          "Time: Thursday morning at ",
+          {
+            "gap": 5
+          }
+        ],
+        [
+          "p",
+          "Recommended website: ‘The perfect ",
+          {
+            "gap": 6
+          },
+          "’"
+        ]
+      ]
+    },
+    {
+      "part": 0,
+      "from": 7,
+      "to": 10,
+      "nodes": [
+        [
+          "p",
+          "Complete the table below."
+        ],
+        [
+          "p",
+          "Write ",
+          [
+            "strong",
+            "ONE WORD ONLY"
+          ],
+          " for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "A typical 45-minute guitar lesson"
+          ]
+        ],
+        [
+          "table",
+          [
+            "tbody",
+            [
+              "tr",
+              [
+                "td",
+                [
+                  "strong",
+                  "Time"
+                ]
+              ],
+              [
+                "td",
+                [
+                  "strong",
+                  "Activity"
+                ]
+              ],
+              [
+                "td",
+                [
+                  "strong",
+                  "Notes"
+                ]
+              ]
+            ],
+            [
+              "tr",
+              [
+                "td",
+                "5 minutes"
+              ],
+              [
+                "td",
+                "tuning guitars"
+              ],
+              [
+                "td",
+                "using an app or by ",
+                {
+                  "gap": 7
+                }
+              ]
+            ],
+            [
+              "tr",
+              [
+                "td",
+                "10 minutes"
+              ],
+              [
+                "td",
+                "strumming chords using our thumbs"
+              ],
+              [
+                "td",
+                "keeping time while the teacher is ",
+                {
+                  "gap": 8
+                }
+              ]
+            ],
+            [
+              "tr",
+              [
+                "td",
+                "15 minutes"
+              ],
+              [
+                "td",
+                "playing songs"
+              ],
+              [
+                "td",
+                "often listening to a ",
+                {
+                  "gap": 9
+                },
+                " of a song"
+              ]
+            ],
+            [
+              "tr",
+              [
+                "td",
+                "10 minutes"
+              ],
+              [
+                "td",
+                "playing single notes and simple tunes"
+              ],
+              [
+                "td",
+                "playing together, then ",
+                {
+                  "gap": 10
+                }
+              ]
+            ],
+            [
+              "tr",
+              [
+                "td",
+                "5 minutes"
+              ],
+              [
+                "td",
+                "noting things to practise at home"
+              ],
+              [
+                "td",
+                " "
+              ]
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "part": 1,
+      "from": 11,
+      "to": 16,
+      "nodes": [
+        [
+          "p",
+          "Choose the correct letter, ",
+          [
+            "strong",
+            "A"
+          ],
+          ", ",
+          [
+            "strong",
+            "B"
+          ],
+          " or ",
+          [
+            "strong",
+            "C"
+          ],
+          "."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Working as a lifeboat volunteer"
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              11
+            ],
+            "multi": false,
+            "text": [
+              "What made David leave London and move to Northsea?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "He was eager to develop a hobby."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "He wanted to work shorter hours."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "He found his job in website design unsatisfying."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              12
+            ],
+            "multi": false,
+            "text": [
+              "The Lifeboat Institution in Northsea was built with money provided by"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "a local organisation."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "a local resident."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "the local council."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              13
+            ],
+            "multi": false,
+            "text": [
+              "In his health assessment, the doctor was concerned about the fact that David"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "might be colour blind."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "was rather short-sighted."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "had undergone eye surgery."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              14
+            ],
+            "multi": false,
+            "text": [
+              "After arriving at the lifeboat station, they aim to launch the boat within"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "five minutes."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "six to eight minutes."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "eight and a half minutes."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              15
+            ],
+            "multi": false,
+            "text": [
+              "As a ‘helmsman’, David has the responsibility of deciding"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "who will be the members of his crew."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "what equipment it will be necessary to take."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "if the lifeboat should be launched."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              16
+            ],
+            "multi": false,
+            "text": [
+              "As well as going out on the lifeboat, David"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "gives talks on safety at sea."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "helps with fundraising."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "recruits new volunteers."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 17,
+      "to": 18,
+      "nodes": [
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "TWO"
+          ],
+          " letters, ",
+          [
+            "strong",
+            "A-E"
+          ],
+          "."
+        ],
+        {
+          "choice": {
+            "q": [
+              17,
+              18
+            ],
+            "multi": true,
+            "text": [
+              "Which ",
+              [
+                "strong",
+                "TWO"
+              ],
+              " things does David say about the lifeboat volunteer training?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "The residential course developed his leadership skills."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "The training in use of ropes and knots was quite brief."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "The training exercises have built up his mental strength."
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "The casualty care activities were particularly challenging for him."
+              },
+              {
+                "l": "E",
+                "v": "E",
+                "t": "The wave tank activities provided practice in survival techniques."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 19,
+      "to": 20,
+      "nodes": [
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "TWO"
+          ],
+          " letters, ",
+          [
+            "strong",
+            "A-E"
+          ],
+          "."
+        ],
+        {
+          "choice": {
+            "q": [
+              19,
+              20
+            ],
+            "multi": true,
+            "text": [
+              "Which ",
+              [
+                "strong",
+                "TWO"
+              ],
+              " things does David find most motivating about the work he does?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "working as part of a team"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "experiences when working in winter"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "being thanked by those he has helped"
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "the fact that it keeps him fit"
+              },
+              {
+                "l": "E",
+                "v": "E",
+                "t": "the chance to develop new equipment"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 21,
+      "to": 24,
+      "nodes": [
+        [
+          "p",
+          "Choose the correct letter, ",
+          [
+            "strong",
+            "A"
+          ],
+          ", ",
+          [
+            "strong",
+            "B"
+          ],
+          " or ",
+          [
+            "strong",
+            "C"
+          ],
+          "."
+        ],
+        {
+          "choice": {
+            "q": [
+              21
+            ],
+            "multi": false,
+            "text": [
+              "At first, Don thought the topic of recycling footwear might be too"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "limited in scope."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "hard to research."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "boring for listeners."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              22
+            ],
+            "multi": false,
+            "text": [
+              "When discussing trainers, Bella and Don disagree about"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "how popular they are among young people."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "how suitable they are for school."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "how quickly they wear out."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              23
+            ],
+            "multi": false,
+            "text": [
+              "Bella says that she sometimes recycles shoes because"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "they no longer fit."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "she no longer likes them."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "they are no longer in fashion."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              24
+            ],
+            "multi": false,
+            "text": [
+              "What did the article say that confused Don?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "Public consumption of footwear has risen."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "Less footwear is recycled now than in the past."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "People dispose of more footwear than they used to."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 25,
+      "to": 28,
+      "nodes": [
+        [
+          "p",
+          "What reasons did the recycling manager give for rejecting footwear, according to the students?"
+        ],
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "FOUR"
+          ],
+          " answers from the box and write the correct letter, ",
+          [
+            "strong",
+            "A-F"
+          ],
+          "."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Reasons"
+          ]
+        ],
+        {
+          "cards": [
+            {
+              "v": "A",
+              "t": "one shoe was missing"
+            },
+            {
+              "v": "B",
+              "t": "the colour of one shoe had faded"
+            },
+            {
+              "v": "C",
+              "t": "one shoe had a hole in it"
+            },
+            {
+              "v": "D",
+              "t": "the shoes were brand new"
+            },
+            {
+              "v": "E",
+              "t": "the shoes were too dirty"
+            },
+            {
+              "v": "F",
+              "t": "the stitching on the shoes was broken"
+            }
+          ]
+        },
+        [
+          "p",
+          [
+            "strong",
+            "Footwear"
+          ]
+        ],
+        [
+          "p",
+          " • the high-heeled shoes",
+          {
+            "drop": 25
+          }
+        ],
+        [
+          "p",
+          " • the ankle boots",
+          {
+            "drop": 26
+          }
+        ],
+        [
+          "p",
+          " • the baby shoes",
+          {
+            "drop": 27
+          }
+        ],
+        [
+          "p",
+          " • the trainers",
+          {
+            "drop": 28
+          }
+        ]
+      ]
+    },
+    {
+      "part": 2,
+      "from": 29,
+      "to": 30,
+      "nodes": [
+        [
+          "p",
+          "Choose the correct letter, ",
+          [
+            "strong",
+            "A"
+          ],
+          ", ",
+          [
+            "strong",
+            "B"
+          ],
+          " or ",
+          [
+            "strong",
+            "C"
+          ],
+          "."
+        ],
+        {
+          "choice": {
+            "q": [
+              29
+            ],
+            "multi": false,
+            "text": [
+              "Why did the project to make ‘new’ shoes out of old shoes fail?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "People believed the ‘new’ pairs of shoes were unhygienic."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "There were not enough good parts to use in the old shoes."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "The shoes in the ‘new’ pairs were not completely alike."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              30
+            ],
+            "multi": false,
+            "text": [
+              "Bella and Don agree that they can present their topic"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "from a new angle."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "with relevant images."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "in a straightforward way."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "from": 31,
+      "to": 40,
+      "nodes": [
+        [
+          "p",
+          "Complete the notes below."
+        ],
+        [
+          "p",
+          "Write ",
+          [
+            "strong",
+            "ONE WORD ONLY"
+          ],
+          " for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Tardigrades"
+          ]
+        ],
+        [
+          "ul",
+          [
+            "li",
+            "more than 1,000 species, 0.05–1.2 millimetres long"
+          ],
+          [
+            "li",
+            "also known as water ‘bears’ (due to how they ",
+            {
+              "gap": 31
+            },
+            ") and ‘moss piglets’"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Physical appearance"
+          ]
+        ],
+        [
+          "ul",
+          [
+            "li",
+            "a ",
+            {
+              "gap": 32
+            },
+            " round body and four pairs of legs"
+          ],
+          [
+            "li",
+            "claws or ",
+            {
+              "gap": 33
+            },
+            " for gripping"
+          ],
+          [
+            "li",
+            "absence of respiratory organs"
+          ],
+          [
+            "li",
+            "body filled with a liquid that carries both ",
+            {
+              "gap": 34
+            },
+            " and blood"
+          ],
+          [
+            "li",
+            "mouth shaped like a ",
+            {
+              "gap": 35
+            },
+            " with teeth called stylets"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Habitat"
+          ]
+        ],
+        [
+          "ul",
+          [
+            "li",
+            "often found at the bottom of a lake or on plants"
+          ],
+          [
+            "li",
+            "very resilient and can exist in very low or high ",
+            {
+              "gap": 36
+            }
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Cryptobiosis"
+          ]
+        ],
+        [
+          "ul",
+          [
+            "li",
+            "In dry conditions, they roll into a ball called a ‘tun’."
+          ],
+          [
+            "li",
+            "They stay alive with a much lower metabolism than usual."
+          ],
+          [
+            "li",
+            "A type of ",
+            {
+              "gap": 37
+            },
+            " ensures their DNA is not damaged."
+          ],
+          [
+            "li",
+            "Research is underway to find out how many days they can stay alive in ",
+            {
+              "gap": 38
+            },
+            "."
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Feeding"
+          ]
+        ],
+        [
+          "ul",
+          [
+            "li",
+            "consume liquids, e.g., those found in moss or ",
+            {
+              "gap": 39
+            }
+          ],
+          [
+            "li",
+            "may eat other tardigrades"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Conservation status"
+          ]
+        ],
+        [
+          "ul",
+          [
+            "li",
+            "They are not considered to be ",
+            {
+              "gap": 40
+            },
+            "."
+          ]
+        ]
+      ]
+    }
+  ]
+}

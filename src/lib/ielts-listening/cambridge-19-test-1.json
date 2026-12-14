@@ -1,0 +1,1419 @@
+{
+  "id": "cambridge-19-test-1",
+  "title": "Cambridge IELTS 19 · Listening Test 1",
+  "version": 1,
+  "endpoint": "/api/ielts-listening/cambridge-19-test-1",
+  "sections": [
+    {
+      "part": 1,
+      "title": "Part 1",
+      "subtitle": "Hinchingbrooke Country Park",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-19%2Ftest-1%2Fpart-1.mp3?alt=media"
+    },
+    {
+      "part": 2,
+      "title": "Part 2",
+      "subtitle": "Stanthorpe Twinning Association",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-19%2Ftest-1%2Fpart-2.mp3?alt=media"
+    },
+    {
+      "part": 3,
+      "title": "Part 3",
+      "subtitle": "Food trends",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-19%2Ftest-1%2Fpart-3.mp3?alt=media"
+    },
+    {
+      "part": 4,
+      "title": "Part 4",
+      "subtitle": "Céide Fields",
+      "audio": "https://firebasestorage.googleapis.com/v0/b/smart-labs-ekk8j.firebasestorage.app/o/ielts-listening%2Fcambridge-19%2Ftest-1%2Fpart-4.mp3?alt=media"
+    }
+  ],
+  "groups": {
+    "1": {
+      "title": "Questions 1–10 · Note completion",
+      "instructions": "Complete the notes below (Hinchingbrooke Country Park). Write ONE WORD AND/OR A NUMBER for each answer."
+    },
+    "11": {
+      "title": "Questions 11–15 · Multiple choice",
+      "instructions": "Choose the correct letter, A, B or C. (Stanthorpe Twinning Association)"
+    },
+    "16": {
+      "title": "Questions 16–20 · Map labelling",
+      "instructions": "Label the map of Farley House below. Drag the correct letter, A–H, onto each question — or tap a question, then tap a letter."
+    },
+    "21": {
+      "title": "Questions 21–22 · Choose TWO letters",
+      "instructions": "Which TWO things did Colin find most satisfying about his bread reuse project? Choose TWO letters, A–E.  A: receiving support from local restaurants · B: finding a good way to prevent waste · C: overcoming problems in a basic process · D: experimenting with designs and colours · E: learning how to apply 3-D printing."
+    },
+    "23": {
+      "title": "Questions 23–24 · Choose TWO letters",
+      "instructions": "Which TWO ways do the students agree that touch-sensitive sensors for food labels could be developed in future? Choose TWO letters, A–E.  A: for use on medical products · B: to show that food is no longer fit to eat · C: for use with drinks as well as foods · D: to provide applications for blind people · E: to indicate the weight of certain foods."
+    },
+    "25": {
+      "title": "Questions 25–30 · Matching",
+      "instructions": "What is the students’ opinion about each of the following food trends? Choose SIX answers from the box and drag the correct letter, A–H, onto each food trend — or tap a trend, then tap an option.",
+      "matchOptions": [
+        {
+          "letter": "A",
+          "text": "This is only relevant to young people."
+        },
+        {
+          "letter": "B",
+          "text": "This may have disappointing results."
+        },
+        {
+          "letter": "C",
+          "text": "This already seems to be widespread."
+        },
+        {
+          "letter": "D",
+          "text": "Retailers should do more to encourage this."
+        },
+        {
+          "letter": "E",
+          "text": "More financial support is needed for this."
+        },
+        {
+          "letter": "F",
+          "text": "Most people know little about this."
+        },
+        {
+          "letter": "G",
+          "text": "There should be stricter regulations about this."
+        },
+        {
+          "letter": "H",
+          "text": "This could be dangerous."
+        }
+      ]
+    },
+    "31": {
+      "title": "Questions 31–40 · Note completion",
+      "instructions": "Complete the notes below (Céide Fields). Write ONE WORD ONLY for each answer."
+    }
+  },
+  "blocks": [
+    {
+      "type": "map",
+      "startId": 16,
+      "endId": 20,
+      "image": "/images/ielts/listening/cambridge-19-test-1-map.png",
+      "alt": "Map of Farley House with the car park to the south, the old stables between the car park and the house, a lake to the west and another to the north-east, woods to the north and south-east, and lettered locations A to H."
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Area: … hectares",
+      "wordLimit": 1
+    },
+    {
+      "id": 2,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Wetland: lakes, ponds and a …",
+      "wordLimit": 1
+    },
+    {
+      "id": 3,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Science: Children look at … about plants, etc.",
+      "wordLimit": 1
+    },
+    {
+      "id": 4,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Geography: includes learning to use a … and compass",
+      "wordLimit": 1
+    },
+    {
+      "id": 5,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Leisure and tourism: mostly concentrates on the park’s …",
+      "wordLimit": 1
+    },
+    {
+      "id": 6,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Music: Children make … with natural materials, and experiment with rhythm and speed",
+      "wordLimit": 1
+    },
+    {
+      "id": 7,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Outdoor visits give children a feeling of … that they may not have elsewhere",
+      "wordLimit": 1
+    },
+    {
+      "id": 8,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Children learn new … and gain self-confidence",
+      "wordLimit": 1
+    },
+    {
+      "id": 9,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Cost per child: £…",
+      "wordLimit": 1
+    },
+    {
+      "id": 10,
+      "part": 1,
+      "kind": "text",
+      "prompt": "Adults, such as …, free",
+      "wordLimit": 1
+    },
+    {
+      "id": 11,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "During the visit to Malatte, in France, members especially enjoyed",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "going to a theme park."
+        },
+        {
+          "letter": "B",
+          "text": "experiencing a river trip."
+        },
+        {
+          "letter": "C",
+          "text": "visiting a cheese factory."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "What will happen in Stanthorpe to mark the 25th anniversary of the Twinning Association?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "A tree will be planted."
+        },
+        {
+          "letter": "B",
+          "text": "A garden seat will be bought."
+        },
+        {
+          "letter": "C",
+          "text": "A footbridge will be built."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Which event raised most funds this year?",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "the film show"
+        },
+        {
+          "letter": "B",
+          "text": "the pancake evening"
+        },
+        {
+          "letter": "C",
+          "text": "the cookery demonstration"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "For the first evening with the French visitors host families are advised to",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "take them for a walk round the town."
+        },
+        {
+          "letter": "B",
+          "text": "go to a local restaurant."
+        },
+        {
+          "letter": "C",
+          "text": "have a meal at home."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "On Saturday evening there will be the chance to",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "choices": [
+        {
+          "letter": "A",
+          "text": "listen to a concert."
+        },
+        {
+          "letter": "B",
+          "text": "watch a match."
+        },
+        {
+          "letter": "C",
+          "text": "take part in a competition."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Farm shop",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 17,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Disabled entry",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 18,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Adventure playground",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 19,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "Kitchen gardens",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 20,
+      "part": 2,
+      "kind": "choice",
+      "prompt": "The Temple of the Four Winds",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 21,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "What Colin found most satisfying about his bread reuse project (first)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 22,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "What Colin found most satisfying about his bread reuse project (second)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 23,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "How touch-sensitive sensors for food labels could be developed (first)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 24,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "How touch-sensitive sensors for food labels could be developed (second)",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ]
+    },
+    {
+      "id": 25,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Use of local products",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 26,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Reduction in unnecessary packaging",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 27,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Gluten-free and lactose-free food",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 28,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Use of branded products related to celebrity chefs",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 29,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Development of ‘ghost kitchens’ for takeaway food",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 30,
+      "part": 3,
+      "kind": "choice",
+      "prompt": "Use of mushrooms for common health concerns",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ]
+    },
+    {
+      "id": 31,
+      "part": 4,
+      "kind": "text",
+      "prompt": "stones beneath the bog surface were once …",
+      "wordLimit": 1
+    },
+    {
+      "id": 32,
+      "part": 4,
+      "kind": "text",
+      "prompt": "His … became an archaeologist and undertook an investigation of the site",
+      "wordLimit": 1
+    },
+    {
+      "id": 33,
+      "part": 4,
+      "kind": "text",
+      "prompt": "a traditional method used by local people to dig for … was used to identify where stones were located",
+      "wordLimit": 1
+    },
+    {
+      "id": 34,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Items are well preserved in the bog because of a lack of …",
+      "wordLimit": 1
+    },
+    {
+      "id": 35,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Houses were … in shape and had a hole in the roof",
+      "wordLimit": 1
+    },
+    {
+      "id": 36,
+      "part": 4,
+      "kind": "text",
+      "prompt": "pots used for storage and to make …",
+      "wordLimit": 1
+    },
+    {
+      "id": 37,
+      "part": 4,
+      "kind": "text",
+      "prompt": "Each field at Céide was large enough to support a big …",
+      "wordLimit": 1
+    },
+    {
+      "id": 38,
+      "part": 4,
+      "kind": "text",
+      "prompt": "no evidence of structures to house them during …",
+      "wordLimit": 1
+    },
+    {
+      "id": 39,
+      "part": 4,
+      "kind": "text",
+      "prompt": "a decline in … quality",
+      "wordLimit": 1
+    },
+    {
+      "id": 40,
+      "part": 4,
+      "kind": "text",
+      "prompt": "an increase in …",
+      "wordLimit": 1
+    }
+  ],
+  "layout": [
+    {
+      "part": 0,
+      "from": 1,
+      "to": 10,
+      "nodes": [
+        [
+          "p",
+          "Complete the notes below."
+        ],
+        [
+          "p",
+          "Write ",
+          [
+            "strong",
+            "ONE WORD AND/OR A NUMBER"
+          ],
+          " for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Hinchingbrooke Country Park"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "The park"
+          ]
+        ],
+        [
+          "ul",
+          [
+            "li",
+            "Area: ",
+            {
+              "gap": 1
+            },
+            " hectares"
+          ],
+          [
+            "li",
+            "Habitats: wetland, grassland and woodland"
+          ],
+          [
+            "li",
+            "Wetland: lakes, ponds and a ",
+            {
+              "gap": 2
+            }
+          ],
+          [
+            "li",
+            "Wildlife includes birds, insects and animals"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Subjects studied in educational visits include"
+          ]
+        ],
+        [
+          "ul",
+          [
+            "li",
+            "Science: Children look at ",
+            {
+              "gap": 3
+            },
+            " about plants, etc."
+          ],
+          [
+            "li",
+            "Geography: includes learning to use a ",
+            {
+              "gap": 4
+            },
+            " and compass"
+          ],
+          [
+            "li",
+            "History: changes in land use"
+          ],
+          [
+            "li",
+            "Leisure and tourism: mostly concentrates on the park’s ",
+            {
+              "gap": 5
+            }
+          ],
+          [
+            "li",
+            "Music: Children make ",
+            {
+              "gap": 6
+            },
+            " with natural materials, and experiment with rhythm and speed."
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Benefits of outdoor educational visits"
+          ]
+        ],
+        [
+          "ul",
+          [
+            "li",
+            "They give children a feeling of ",
+            {
+              "gap": 7
+            },
+            " that they may not have elsewhere."
+          ],
+          [
+            "li",
+            "Children learn new ",
+            {
+              "gap": 8
+            },
+            " and gain self-confidence."
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Practical issues"
+          ]
+        ],
+        [
+          "ul",
+          [
+            "li",
+            "Cost per child: £ ",
+            {
+              "gap": 9
+            }
+          ],
+          [
+            "li",
+            "Adults, such as ",
+            {
+              "gap": 10
+            },
+            ", free"
+          ]
+        ]
+      ]
+    },
+    {
+      "part": 1,
+      "from": 11,
+      "to": 15,
+      "nodes": [
+        [
+          "p",
+          "Choose the correct letter, ",
+          [
+            "strong",
+            "A"
+          ],
+          ", ",
+          [
+            "strong",
+            "B"
+          ],
+          " or ",
+          [
+            "strong",
+            "C"
+          ],
+          "."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Stanthorpe Twinning Association"
+          ]
+        ],
+        {
+          "choice": {
+            "q": [
+              11
+            ],
+            "multi": false,
+            "text": [
+              "During the visit to Malatte, in France, members especially enjoyed"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "going to a theme park."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "experiencing a river trip."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "visiting a cheese factory."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              12
+            ],
+            "multi": false,
+            "text": [
+              "What will happen in Stanthorpe to mark the 25th anniversary of the Twinning Association?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "A tree will be planted."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "A garden seat will be bought."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "A footbridge will be built."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              13
+            ],
+            "multi": false,
+            "text": [
+              "Which event raised most funds this year?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "the film show"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "the pancake evening"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "the cookery demonstration"
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              14
+            ],
+            "multi": false,
+            "text": [
+              "For the first evening with the French visitors host families are advised to"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "take them for a walk round the town."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "go to a local restaurant."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "have a meal at home."
+              }
+            ]
+          }
+        },
+        {
+          "choice": {
+            "q": [
+              15
+            ],
+            "multi": false,
+            "text": [
+              "On Saturday evening there will be the chance to"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "listen to a concert."
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "watch a match."
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "take part in a competition."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 1,
+      "from": 16,
+      "to": 20,
+      "nodes": [
+        [
+          "p",
+          "Label the map below."
+        ],
+        [
+          "p",
+          "Write the correct letter, ",
+          [
+            "strong",
+            "A-H"
+          ],
+          "."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Farley House"
+          ]
+        ],
+        [
+          "p",
+          {
+            "img": "/images/ielts/listening/cambridge-19-test-1-map.png",
+            "alt": "Map of Farley House with the car park to the south, the old stables between the car park and the house, a lake to the west and another to the north-east, woods to the north and south-east, and lettered locations A to H."
+          }
+        ],
+        {
+          "match": {
+            "letters": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "G",
+              "H"
+            ],
+            "rows": [
+              {
+                "q": 16,
+                "text": [
+                  "Farm shop"
+                ]
+              },
+              {
+                "q": 17,
+                "text": [
+                  "Disabled entry"
+                ]
+              },
+              {
+                "q": 18,
+                "text": [
+                  "Adventure playground"
+                ]
+              },
+              {
+                "q": 19,
+                "text": [
+                  "Kitchen gardens"
+                ]
+              },
+              {
+                "q": 20,
+                "text": [
+                  "The Temple of the Four Winds"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 21,
+      "to": 22,
+      "nodes": [
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "TWO"
+          ],
+          " letters, ",
+          [
+            "strong",
+            "A-E"
+          ],
+          "."
+        ],
+        {
+          "choice": {
+            "q": [
+              21,
+              22
+            ],
+            "multi": true,
+            "text": [
+              "Which ",
+              [
+                "strong",
+                "TWO"
+              ],
+              " things did Colin find most satisfying about his bread reuse project?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "receiving support from local restaurants"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "finding a good way to prevent waste"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "overcoming problems in a basic process"
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "experimenting with designs and colours"
+              },
+              {
+                "l": "E",
+                "v": "E",
+                "t": "learning how to apply 3-D printing"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 23,
+      "to": 24,
+      "nodes": [
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "TWO"
+          ],
+          " letters, ",
+          [
+            "strong",
+            "A-E"
+          ],
+          "."
+        ],
+        {
+          "choice": {
+            "q": [
+              23,
+              24
+            ],
+            "multi": true,
+            "text": [
+              "Which ",
+              [
+                "strong",
+                "TWO"
+              ],
+              " ways do the students agree that touch-sensitive sensors for food labels could be developed in future?"
+            ],
+            "opts": [
+              {
+                "l": "A",
+                "v": "A",
+                "t": "for use on medical products"
+              },
+              {
+                "l": "B",
+                "v": "B",
+                "t": "to show that food is no longer fit to eat"
+              },
+              {
+                "l": "C",
+                "v": "C",
+                "t": "for use with drinks as well as foods"
+              },
+              {
+                "l": "D",
+                "v": "D",
+                "t": "to provide applications for blind people"
+              },
+              {
+                "l": "E",
+                "v": "E",
+                "t": "to indicate the weight of certain foods"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "from": 25,
+      "to": 30,
+      "nodes": [
+        [
+          "p",
+          "What is the students’ opinion about each of the following food trends?"
+        ],
+        [
+          "p",
+          "Choose ",
+          [
+            "strong",
+            "SIX"
+          ],
+          " answers from the box and write the correct letter, ",
+          [
+            "strong",
+            "A-H"
+          ],
+          "."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Opinions"
+          ]
+        ],
+        {
+          "cards": [
+            {
+              "v": "A",
+              "t": "This is only relevant to young people."
+            },
+            {
+              "v": "B",
+              "t": "This may have disappointing results."
+            },
+            {
+              "v": "C",
+              "t": "This already seems to be widespread."
+            },
+            {
+              "v": "D",
+              "t": "Retailers should do more to encourage this."
+            },
+            {
+              "v": "E",
+              "t": "More financial support is needed for this."
+            },
+            {
+              "v": "F",
+              "t": "Most people know little about this."
+            },
+            {
+              "v": "G",
+              "t": "There should be stricter regulations about this."
+            },
+            {
+              "v": "H",
+              "t": "This could be dangerous."
+            }
+          ]
+        },
+        [
+          "p",
+          [
+            "strong",
+            "Food trends"
+          ]
+        ],
+        [
+          "p",
+          " • Use of local products",
+          {
+            "drop": 25
+          }
+        ],
+        [
+          "p",
+          " • Reduction in unnecessary packaging",
+          {
+            "drop": 26
+          }
+        ],
+        [
+          "p",
+          " • Gluten-free and lactose-free food",
+          {
+            "drop": 27
+          }
+        ],
+        [
+          "p",
+          " • Use of branded products related to celebrity chefs",
+          {
+            "drop": 28
+          }
+        ],
+        [
+          "p",
+          " • Development of ‘ghost kitchens’ for takeaway food",
+          {
+            "drop": 29
+          }
+        ],
+        [
+          "p",
+          " • Use of mushrooms for common health concerns",
+          {
+            "drop": 30
+          }
+        ]
+      ]
+    },
+    {
+      "part": 3,
+      "from": 31,
+      "to": 40,
+      "nodes": [
+        [
+          "p",
+          "Complete the notes below."
+        ],
+        [
+          "p",
+          "Write ",
+          [
+            "strong",
+            "ONE WORD ONLY"
+          ],
+          " for each answer."
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Céide Fields"
+          ]
+        ],
+        [
+          "ul",
+          [
+            "li",
+            "an important Neolithic archaeological site in the northwest of Ireland"
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Discovery"
+          ]
+        ],
+        [
+          "ul",
+          [
+            "li",
+            "In the 1930s, a local teacher realised that stones beneath the bog surface were once ",
+            {
+              "gap": 31
+            },
+            "."
+          ],
+          [
+            "li",
+            "His ",
+            {
+              "gap": 32
+            },
+            " became an archaeologist and undertook an investigation of the site:",
+            [
+              "ul",
+              [
+                "li",
+                "a traditional method used by local people to dig for ",
+                {
+                  "gap": 33
+                },
+                " was used to identify where stones were located"
+              ],
+              [
+                "li",
+                "carbon dating later proved the site was Neolithic."
+              ]
+            ]
+          ],
+          [
+            "li",
+            "Items are well preserved in the bog because of a lack of ",
+            {
+              "gap": 34
+            },
+            "."
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Neolithic farmers"
+          ]
+        ],
+        [
+          "ul",
+          [
+            "li",
+            "Houses were ",
+            {
+              "gap": 35
+            },
+            " in shape and had a hole in the roof."
+          ],
+          [
+            "li",
+            "Neolithic innovations include:",
+            [
+              "ul",
+              [
+                "li",
+                "cooking indoors"
+              ],
+              [
+                "li",
+                "pots used for storage and to make ",
+                {
+                  "gap": 36
+                },
+                "."
+              ]
+            ]
+          ],
+          [
+            "li",
+            "Each field at Céide was large enough to support a big ",
+            {
+              "gap": 37
+            },
+            "."
+          ],
+          [
+            "li",
+            "The fields were probably used to restrict the grazing of animals – no evidence of structures to house them during ",
+            {
+              "gap": 38
+            },
+            "."
+          ]
+        ],
+        [
+          "p",
+          [
+            "strong",
+            "Reasons for the decline in farming"
+          ]
+        ],
+        [
+          "ul",
+          [
+            "li",
+            "a decline in ",
+            {
+              "gap": 39
+            },
+            " quality"
+          ],
+          [
+            "li",
+            "an increase in ",
+            {
+              "gap": 40
+            }
+          ]
+        ]
+      ]
+    }
+  ]
+}
