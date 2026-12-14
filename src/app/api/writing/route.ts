@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server';
 import { FieldValue } from 'firebase-admin/firestore';
 import { adminDb, uidFrom } from '@/lib/admin.server';
 import { planOf } from '@/lib/plans';
-import { getCambridge21WritingTest } from '@/lib/ielts-writing/cambridge-21';
+import { getWritingTest } from '@/lib/ielts-writing/tests';
 import { writingAllowance, writingDay, type WritingUsage } from '@/lib/writing/limits';
 import { scoreWriting } from '@/lib/writing/score.server';
 import { AiBusyError } from '@/lib/writing/gemini.server';
@@ -38,7 +38,7 @@ export async function POST(request: Request) {
   if (!who) return NextResponse.json({ error: 'Please sign in.', code: 'UNAUTHENTICATED' }, { status: 401 });
   const body = await request.json().catch(() => ({}));
   const task = body.task === 1 ? 1 : body.task === 2 ? 2 : null;
-  const test = getCambridge21WritingTest(Number(body.testN));
+  const test = getWritingTest(Number(body.testN));
   const response = String(body.response ?? '').trim();
   const targetBand = typeof body.targetBand === 'number' ? body.targetBand : undefined;
   if (!task || !test) return NextResponse.json({ error: 'Unknown Writing task.' }, { status: 400 });

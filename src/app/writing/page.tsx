@@ -7,7 +7,7 @@ import { useFirestore, useUser } from '@/firebase';
 import { RequireAuth } from '@/components/require-auth';
 import { Wordmark } from '@/components/ui';
 import { ThemeToggle } from '@/components/theme-toggle';
-import { CAMBRIDGE_21_WRITING } from '@/lib/ielts-writing/cambridge-21';
+import { WRITING_TESTS, writingTestName } from '@/lib/ielts-writing/tests';
 import type { Allowance } from '@/lib/writing/limits';
 import '@/components/mock/mock.css';
 import './writing.css';
@@ -51,7 +51,7 @@ function Writing() {
         </section>
 
         <div className="wr-grid">
-          {CAMBRIDGE_21_WRITING.map(t => (
+          {WRITING_TESTS.map(t => (
             <article key={t.n} className="mk-card wr-test">
               <h3>Cambridge {t.book} · {t.title}</h3>
               <Link className="wr-task spot" href={`/writing/${t.n}/1`}>
@@ -72,7 +72,7 @@ function Writing() {
           <div className="mk-head"><h3>Your marked answers</h3></div>
           {past === null ? <p className="muted">Loading…</p> : past.length === 0 ? <p className="muted">Nothing marked yet. Your answers and bands will appear here.</p> : (
             <ul>{past.map(p => (
-              <li key={p.id}><Link href={`/writing/${p.testN}/${p.task}?r=${p.id}`}><span>Cambridge 21 · Test {p.testN} · Task {p.task}</span><span className="muted">{p.at?.toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })}</span><b className="num">{p.band}</b></Link></li>
+              <li key={p.id}><Link href={`/writing/${p.testN}/${p.task}?r=${p.id}`}><span>{writingTestName(p.testN)} · Task {p.task}</span><span className="muted">{p.at?.toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })}</span><b className="num">{p.band}</b></Link></li>
             ))}</ul>
           )}
         </section>
